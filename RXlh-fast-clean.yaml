@@ -1,10 +1,10 @@
 # RXlh-fast-clean.yaml - 干净节点订阅 (Clash 格式,小火箭可直接订阅)
 # 筛选标准:走节点能打开 https://www.google.com/search?q=q,且下载速度 > 3 MB/s;cleanip.io 评分只测来命名,不再过滤
 # 评分测试 2026-11-23 21:34/21:57;速度测试 2026-11-23 22:50,每节点 5 秒上限
-# 共 29 个节点(30 个旧节点 - 复测删 6 个 + sublink15 新加 5 个;29<30,无需评分前 30 截断)
+# 共 30 个节点(58 个合并后 - 复测删 12 个 - 评分前 30 删 16 个,截止分 36)
 # 2026-11-23 23:30 新订阅 MIJQvT8 共 85 个节点,2 个三项全过;日本与已有日本 01 同节点(103.248.150.50:42000)重复,未重复加
 # 2026-11-24 14:16 GitHub 订阅 zhuhaiuk/free-nodes 共 33 个节点,4 个三项全过;US - zhuhai.uk 05 (172.64.69.89:443)与已有美国节点重复,未重复加
-# 节点命名:地区|评分|速度|编号;地区为 cleanip 实测出口国家;编号按速度从高到低 01-29
+# 节点命名:地区|评分|速度|编号;地区为 cleanip 实测出口国家;编号按速度从高到低 01-30
 # 注意:原名英国 05 实测出口是墨西哥,已按实测命名为墨西哥|62|3.7|29
 # 2026-11-24 14:41 按新门槛(连通+速度,不再筛 60 分)把上次测试里评分不够但达标的 13 个节点加进来
 # 2026-11-24 14:53 推前用 Google 搜索链接复测 30 个节点,21 个通、9 个不通(Google 返回 429 或 TLS 报错,不是节点死了,之前 delay 测试都通);删掉:香港|95|7.4|08、香港|62|4.5|16、俄罗斯|20|4.4|17、俄罗斯|20|4.3|18、俄罗斯|20|4.2|19、日本|63|4.0|21、芬兰|65|3.7|24、俄罗斯|20|3.3|27、新加坡|68|3.2|29
@@ -56,6 +56,10 @@ proxies:
 # 2026-11-30 16:40 sublink15(clash.theconsole.top/atomic/sub/clash,22 个,已是 Clash 格式):22 个全是新的,连通 22、速度>3 5 个、两关都过 5 个,无同服务器重复
 proxies:
 # 2026-11-30 16:58 sublink15 推前复测:第一遍 29 通/6 不通,第二遍 0 恢复,删两次不通的 6 个旧节点(美国|68|18.7、日本|62|5.9、芬兰|20|5.5、新加坡|28|4.5、瑞典|36|4.2、美国|35|3.7;4 个 SSL、2 个 Google 429)
+proxies:
+# 2026-12-02 19:53 sublink16(zhuhai.uk TG-@dns68-848bc02de5d1.txt,209 个):202 个新测,连通 117、速度>3 44 个、两关都过 37 个(复核订正:初报名单 4 处贴错,实为塞浦路斯 01/02、英国 04、荷兰 05),同服务器重复 8 个,实际新加 29 个
+proxies:
+# 2026-12-02 20:13 sublink16 推前复测:第一遍 46 通/12 不通,第二遍 0 恢复,删两次不通的 12 个(9 旧+3 新;6 个 SSL、6 个 Google 429);评分前 30 截止分 36,又删 16 个
 proxies:
 - name: 美国|69|33.9|01
   type: http
@@ -129,69 +133,82 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 香港|96|12.1|10
+- name: 美国|91|14.5|10 # cleanip 91 A+ · 14.5 MB/s
+  type: socks5
+  server: disp.oxylabs.io
+  port: 8001
+  udp: true
+  username: user-disp_7bfce1e5
+  password: Elysia20009=
+- name: 香港|96|12.1|11
   type: anytls
   server: 5641sdds.df6h451rh.xin
   port: 443
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 越南|94|11.1|11
+- name: 越南|94|11.1|12
   type: socks5
   server: 221.133.22.195
   port: 62000
   username: KUs4xRXd
   password: 480w0Yy4
-- name: 美国|78|10.4|12 # cleanip 78 B · 10.4 MB/s
-  type: anytls
-  server: gg.hua74.ggff.net
-  port: 8443
-  password: a6b0621c-92e2-4146-866a-8d59e419c494
+- name: 法国|36|8.4|13 # cleanip 36 D · 8.4 MB/s
+  type: vless
+  server: 194.87.242.41
+  port: 443
+  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
   udp: true
-  sni: gg.hua74.ggff.net
-- name: 意大利|20|8.1|13 #cleanip 20 F · 8.1 MB/s
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU
+    short-id: b0f839d2a5c7e146
+  servername: stream.selectus.ru
+  client-fingerprint: firefox
+- name: 美国|68|8.0|14 # cleanip 68 B · 8.0 MB/s
+  type: vmess
+  server: US032012.westmgreen.com
+  port: 443
+  uuid: 1f371cc0-5ff1-484b-a79b-aa76feb7de77
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 意大利|20|8.1|14 # cleanip 20 F · 8.1 MB/s
+  tls: true
+  servername: US032012.westmgreen.com
+  network: ws
+  ws-opts:
+    path: /wes
+- name: 美国|62|7.2|15 # cleanip 62 C · 7.2 MB/s
   type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利|20|4.9|15 # cleanip 20 F · 4.9 MB/s
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 英国|63|4.5|16 # cleanip 63 C · 4.5 MB/s
-  type: ss
-  server: 35.176.163.173
-  port: 12771
+  server: 68.164.50.198
+  port: 44326
   cipher: 2022-blake3-aes-128-gcm
-  password: OT6NLI1UuF7eV17wc+1ATQ==
+  password: 1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==
   udp: true
-- name: 英国|63|4.5|17 # cleanip 63 C · 4.5 MB/s
-  type: ss
-  server: 18.170.58.17
-  port: 12688
-  cipher: 2022-blake3-aes-128-gcm
-  password: UBDrxcJaBSeGqpZ6W6otwQ==
+- name: 香港|73|4.3|16 # cleanip 73 B · 4.3 MB/s
+  type: vless
+  server: 187.54.52.254
+  port: 39730
+  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
   udp: true
-- name: 日本|61|4.3|18
+  tls: true
+  reality-opts:
+    public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
+    short-id: d405e0cb146f67f2
+  servername: www.lovelive-anime.jp
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 日本|61|4.3|17
   type: socks5
   server: 103.248.150.66
   port: 42000
   udp: true
   username: paZFN3JA
   password: EGJDy5Kg
-- name: 台湾|67|3.9|19
+- name: 台湾|67|3.9|18
   type: anytls
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -199,77 +216,95 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 墨西哥|62|3.7|20
+- name: 墨西哥|62|3.7|19
   type: socks5
   server: 94.194.165.32
   port: 62000
   udp: true
   username: QyVdo5ks
   password: lcFa8dTH
-- name: 美国|72|3.6|21 # cleanip 72 B · 3.6 MB/s
+- name: 香港|73|3.5|20 # cleanip 73 B · 3.5 MB/s
   type: ss
-  server: 100.54.130.2
-  port: 12749
-  cipher: 2022-blake3-aes-128-gcm
-  password: GIxcD1QgYaBmJc9M9VKKHA==
+  server: 187.54.52.254
+  port: 30115
+  cipher: 2022-blake3-aes-256-gcm
+  password: bm0OMtdY8v/SOYzAqxukrpdVELY5HyuGwyw5kc4MsDI=
   udp: true
-- name: 美国|78|3.5|22 # cleanip 78 B · 3.5 MB/s
-  type: ss
-  server: 44.213.105.10
-  port: 12514
-  cipher: 2022-blake3-aes-128-gcm
-  password: wmWHD9TiQUCBMyQ9eknfyA==
+- name: 香港|73|3.4|21 # cleanip 73 B · 3.4 MB/s
+  type: anytls
+  server: 187.54.52.254
+  port: 16575
+  password: XiGiYxegklqVtxCyWtIvVPyn5dv/QZDD7QKO5hvFy34=
   udp: true
-- name: 新加坡|65|3.5|23 # cleanip 65 C · 3.5 MB/s
-  type: vless
-  server: sg.075661.xyz
-  port: 47776
-  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
-    short-id: d819a4be9016
-  servername: yahoo.com
-  client-fingerprint: firefox
-- name: 印度尼西亚|71|3.4|24 # cleanip 71 B · 3.4 MB/s
+  sni: www.lovelive-anime.jp
+  skip-cert-verify: true
+- name: 印度尼西亚|71|3.4|22 # cleanip 71 B · 3.4 MB/s
   type: socks5
   server: 202.155.99.222
   port: 62000
   udp: true
   username: gebHTLF6
   password: APJ7RmY9
-- name: 菲律宾|61|3.4|25 # cleanip 61 C · 3.4 MB/s
+- name: 菲律宾|61|3.4|23 # cleanip 61 C · 3.4 MB/s
   type: socks5
   server: 103.18.230.167
   port: 42000
   udp: true
   username: upnti4lz
   password: 1ivrel5u
-- name: 泰国|61|3.4|26 # cleanip 61 C · 3.4 MB/s
+- name: 泰国|61|3.4|24 # cleanip 61 C · 3.4 MB/s
   type: socks5
   server: 151.246.90.253
   port: 42000
   udp: true
   username: q0LB0jjF
   password: zku3Z7LD
-- name: 泰国|92|3.3|27 # cleanip 92 A+ · 3.3 MB/s
+- name: 巴西|50|3.4|25 # cleanip 50 C · 3.4 MB/s
+  type: socks5
+  server: 186.233.6.210
+  port: 44000
+  udp: true
+  username: u5b8terq
+  password: vvz1ivmx
+- name: 泰国|92|3.3|26 # cleanip 92 A+ · 3.3 MB/s
   type: socks5
   server: 103.14.164.126
   port: 42000
   udp: true
   username: route164JIa2CBPxfy
   password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 法国|73|3.2|28 # cleanip 73 B · 3.2 MB/s
-  type: hysteria2
-  server: 51.159.185.92
-  port: 12823
-  password: wtj9h7sGbHardsFnC993KA==
-  sni: n.wtzaxuamm.xyz
-  obfs: salamander
-  obfs-password: 6NGMSUWrrMDa
-- name: 泰国|62|3.1|29 # cleanip 62 C · 3.1 MB/s
+- name: 菲律宾|61|3.3|27 # cleanip 61 C · 3.3 MB/s
+  type: socks5
+  server: 103.18.230.166
+  port: 42000
+  udp: true
+  username: um3v8zkl
+  password: jpmqsctc
+- name: 香港|73|3.2|28 # cleanip 73 B · 3.2 MB/s
+  type: vless
+  server: 187.54.52.254
+  port: 15670
+  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
+    short-id: d405e0cb146f67f2
+  servername: www.lovelive-anime.jp
+  client-fingerprint: ios
+- name: 香港|73|3.2|29 # cleanip 73 B · 3.2 MB/s
+  type: vmess
+  server: 187.54.52.254
+  port: 14455
+  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vm
+- name: 泰国|62|3.1|30 # cleanip 62 C · 3.1 MB/s
   type: socks5
   server: 87.84.49.245
   port: 62000
@@ -289,23 +324,24 @@ proxy-groups:
   - 美国|57|26.6|07
   - 美国|69|21.2|08
   - 美国|54|16.5|09
-  - 香港|96|12.1|10
-  - 越南|94|11.1|11
-  - 美国|78|10.4|12
-  - 意大利|20|8.1|13
-  - 意大利|20|8.1|14
-  - 意大利|20|4.9|15
-  - 英国|63|4.5|16
-  - 英国|63|4.5|17
-  - 日本|61|4.3|18
-  - 台湾|67|3.9|19
-  - 墨西哥|62|3.7|20
-  - 美国|72|3.6|21
-  - 美国|78|3.5|22
-  - 新加坡|65|3.5|23
-  - 印度尼西亚|71|3.4|24
-  - 菲律宾|61|3.4|25
-  - 泰国|61|3.4|26
-  - 泰国|92|3.3|27
-  - 法国|73|3.2|28
-  - 泰国|62|3.1|29
+  - 美国|91|14.5|10
+  - 香港|96|12.1|11
+  - 越南|94|11.1|12
+  - 法国|36|8.4|13
+  - 美国|68|8.0|14
+  - 美国|62|7.2|15
+  - 香港|73|4.3|16
+  - 日本|61|4.3|17
+  - 台湾|67|3.9|18
+  - 墨西哥|62|3.7|19
+  - 香港|73|3.5|20
+  - 香港|73|3.4|21
+  - 印度尼西亚|71|3.4|22
+  - 菲律宾|61|3.4|23
+  - 泰国|61|3.4|24
+  - 巴西|50|3.4|25
+  - 泰国|92|3.3|26
+  - 菲律宾|61|3.3|27
+  - 香港|73|3.2|28
+  - 香港|73|3.2|29
+  - 泰国|62|3.1|30
