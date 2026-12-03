@@ -1,7 +1,7 @@
 # RXlh-fast-clean.yaml - 干净节点订阅 (Clash 格式,小火箭可直接订阅)
 # 筛选标准:走节点能打开 https://www.google.com/search?q=q,且下载速度 > 3 MB/s;cleanip.io 评分只测来命名,不再过滤
 # 评分测试 2026-11-23 21:34/21:57;速度测试 2026-11-23 22:50,每节点 5 秒上限
-# 共 30 个节点(58 个合并后 - 复测删 12 个 - 评分前 30 删 16 个,截止分 36)
+# 共 30 个节点(43 个合并后 - 复测删 10 个 - 评分前 30 删 3 个,截止分 3)
 # 2026-11-23 23:30 新订阅 MIJQvT8 共 85 个节点,2 个三项全过;日本与已有日本 01 同节点(103.248.150.50:42000)重复,未重复加
 # 2026-11-24 14:16 GitHub 订阅 zhuhaiuk/free-nodes 共 33 个节点,4 个三项全过;US - zhuhai.uk 05 (172.64.69.89:443)与已有美国节点重复,未重复加
 # 节点命名:地区|评分|速度|编号;地区为 cleanip 实测出口国家;编号按速度从高到低 01-30
@@ -60,6 +60,10 @@ proxies:
 # 2026-12-02 19:53 sublink16(zhuhai.uk TG-@dns68-848bc02de5d1.txt,209 个):202 个新测,连通 117、速度>3 44 个、两关都过 37 个(复核订正:初报名单 4 处贴错,实为塞浦路斯 01/02、英国 04、荷兰 05),同服务器重复 8 个,实际新加 29 个
 proxies:
 # 2026-12-02 20:13 sublink16 推前复测:第一遍 46 通/12 不通,第二遍 0 恢复,删两次不通的 12 个(9 旧+3 新;6 个 SSL、6 个 Google 429);评分前 30 截止分 36,又删 16 个
+proxies:
+# 2026-12-04 01:01 sublink17(zhuhai.uk TG-@dns68-848bc02de5d1.txt,56 个):55 个新测,连通 24、速度>3 20 个、两关都过 15 个,同服务器重复 2 个,实际新加 13 个
+proxies:
+# 2026-12-04 01:23 sublink17 推前复测:第一遍 33 通/10 不通,第二遍 0 恢复,删两次不通的 10 个(9 旧+1 新;7 个 SSL、2 个超时、1 个 Google 429);评分前 30 截止分 3,又删 3 个
 proxies:
 - name: 美国|69|33.9|01
   type: http
@@ -153,62 +157,76 @@ proxies:
   port: 62000
   username: KUs4xRXd
   password: 480w0Yy4
-- name: 法国|36|8.4|13 # cleanip 36 D · 8.4 MB/s
+- name: 意大利|20|5.7|13 # cleanip 20 F · 5.7 MB/s
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 意大利|4|5.7|14 # cleanip 4 F · 5.7 MB/s
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 意大利|4|5.7|15 # cleanip 4 F · 5.7 MB/s
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 意大利|20|5.6|16 # cleanip 20 F · 5.6 MB/s
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 意大利|3|5.6|17 # cleanip 3 F · 5.6 MB/s
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 意大利|4|5.4|18 # cleanip 4 F · 5.4 MB/s
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 荷兰|18|5.3|19 # cleanip 18 F · 5.3 MB/s
   type: vless
-  server: 194.87.242.41
+  server: 185.134.203.106
   port: 443
-  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
+  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
   udp: true
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU
-    short-id: b0f839d2a5c7e146
-  servername: stream.selectus.ru
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: api.vk.me
   client-fingerprint: firefox
-- name: 美国|68|8.0|14 # cleanip 68 B · 8.0 MB/s
-  type: vmess
-  server: US032012.westmgreen.com
-  port: 443
-  uuid: 1f371cc0-5ff1-484b-a79b-aa76feb7de77
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: US032012.westmgreen.com
-  network: ws
-  ws-opts:
-    path: /wes
-- name: 美国|62|7.2|15 # cleanip 62 C · 7.2 MB/s
-  type: ss
-  server: 68.164.50.198
-  port: 44326
-  cipher: 2022-blake3-aes-128-gcm
-  password: 1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==
-  udp: true
-- name: 香港|73|4.3|16 # cleanip 73 B · 4.3 MB/s
-  type: vless
-  server: 187.54.52.254
-  port: 39730
-  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
-    short-id: d405e0cb146f67f2
-  servername: www.lovelive-anime.jp
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 日本|61|4.3|17
+- name: 日本|61|4.3|20
   type: socks5
   server: 103.248.150.66
   port: 42000
   udp: true
   username: paZFN3JA
   password: EGJDy5Kg
-- name: 台湾|67|3.9|18
+- name: 意大利|5|4.3|21 # cleanip 5 F · 4.3 MB/s
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 台湾|67|3.9|22
   type: anytls
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -216,94 +234,61 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 墨西哥|62|3.7|19
-  type: socks5
-  server: 94.194.165.32
-  port: 62000
-  udp: true
-  username: QyVdo5ks
-  password: lcFa8dTH
-- name: 香港|73|3.5|20 # cleanip 73 B · 3.5 MB/s
-  type: ss
-  server: 187.54.52.254
-  port: 30115
-  cipher: 2022-blake3-aes-256-gcm
-  password: bm0OMtdY8v/SOYzAqxukrpdVELY5HyuGwyw5kc4MsDI=
-  udp: true
-- name: 香港|73|3.4|21 # cleanip 73 B · 3.4 MB/s
-  type: anytls
-  server: 187.54.52.254
-  port: 16575
-  password: XiGiYxegklqVtxCyWtIvVPyn5dv/QZDD7QKO5hvFy34=
-  udp: true
-  sni: www.lovelive-anime.jp
-  skip-cert-verify: true
-- name: 印度尼西亚|71|3.4|22 # cleanip 71 B · 3.4 MB/s
+- name: 印度尼西亚|71|3.4|23 # cleanip 71 B · 3.4 MB/s
   type: socks5
   server: 202.155.99.222
   port: 62000
   udp: true
   username: gebHTLF6
   password: APJ7RmY9
-- name: 菲律宾|61|3.4|23 # cleanip 61 C · 3.4 MB/s
+- name: 菲律宾|61|3.4|24 # cleanip 61 C · 3.4 MB/s
   type: socks5
   server: 103.18.230.167
   port: 42000
   udp: true
   username: upnti4lz
   password: 1ivrel5u
-- name: 泰国|61|3.4|24 # cleanip 61 C · 3.4 MB/s
+- name: 泰国|61|3.4|25 # cleanip 61 C · 3.4 MB/s
   type: socks5
   server: 151.246.90.253
   port: 42000
   udp: true
   username: q0LB0jjF
   password: zku3Z7LD
-- name: 巴西|50|3.4|25 # cleanip 50 C · 3.4 MB/s
+- name: 巴西|50|3.4|26 # cleanip 50 C · 3.4 MB/s
   type: socks5
   server: 186.233.6.210
   port: 44000
   udp: true
   username: u5b8terq
   password: vvz1ivmx
-- name: 泰国|92|3.3|26 # cleanip 92 A+ · 3.3 MB/s
+- name: 印度|36|3.4|27 # cleanip 36 D · 3.4 MB/s
+  type: vmess
+  server: rpn83.linuxlh.xin
+  port: 16626
+  uuid: ee7c184a-8064-41dd-af7a-858486fab5f4
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: c1682350af636007589540de36b65402.mobgslb.tbcache.com
+- name: 泰国|92|3.3|28 # cleanip 92 A+ · 3.3 MB/s
   type: socks5
   server: 103.14.164.126
   port: 42000
   udp: true
   username: route164JIa2CBPxfy
   password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 菲律宾|61|3.3|27 # cleanip 61 C · 3.3 MB/s
+- name: 菲律宾|61|3.3|29 # cleanip 61 C · 3.3 MB/s
   type: socks5
   server: 103.18.230.166
   port: 42000
   udp: true
   username: um3v8zkl
   password: jpmqsctc
-- name: 香港|73|3.2|28 # cleanip 73 B · 3.2 MB/s
-  type: vless
-  server: 187.54.52.254
-  port: 15670
-  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
-    short-id: d405e0cb146f67f2
-  servername: www.lovelive-anime.jp
-  client-fingerprint: ios
-- name: 香港|73|3.2|29 # cleanip 73 B · 3.2 MB/s
-  type: vmess
-  server: 187.54.52.254
-  port: 14455
-  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vm
 - name: 泰国|62|3.1|30 # cleanip 62 C · 3.1 MB/s
   type: socks5
   server: 87.84.49.245
@@ -327,21 +312,21 @@ proxy-groups:
   - 美国|91|14.5|10
   - 香港|96|12.1|11
   - 越南|94|11.1|12
-  - 法国|36|8.4|13
-  - 美国|68|8.0|14
-  - 美国|62|7.2|15
-  - 香港|73|4.3|16
-  - 日本|61|4.3|17
-  - 台湾|67|3.9|18
-  - 墨西哥|62|3.7|19
-  - 香港|73|3.5|20
-  - 香港|73|3.4|21
-  - 印度尼西亚|71|3.4|22
-  - 菲律宾|61|3.4|23
-  - 泰国|61|3.4|24
-  - 巴西|50|3.4|25
-  - 泰国|92|3.3|26
-  - 菲律宾|61|3.3|27
-  - 香港|73|3.2|28
-  - 香港|73|3.2|29
+  - 意大利|20|5.7|13
+  - 意大利|4|5.7|14
+  - 意大利|4|5.7|15
+  - 意大利|20|5.6|16
+  - 意大利|3|5.6|17
+  - 意大利|4|5.4|18
+  - 荷兰|18|5.3|19
+  - 日本|61|4.3|20
+  - 意大利|5|4.3|21
+  - 台湾|67|3.9|22
+  - 印度尼西亚|71|3.4|23
+  - 菲律宾|61|3.4|24
+  - 泰国|61|3.4|25
+  - 巴西|50|3.4|26
+  - 印度|36|3.4|27
+  - 泰国|92|3.3|28
+  - 菲律宾|61|3.3|29
   - 泰国|62|3.1|30
