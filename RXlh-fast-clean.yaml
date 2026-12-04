@@ -1,7 +1,7 @@
 # RXlh-fast-clean.yaml - 干净节点订阅 (Clash 格式,小火箭可直接订阅)
 # 筛选标准:走节点能打开 https://www.google.com/search?q=q,且下载速度 > 3 MB/s;cleanip.io 评分只测来命名,不再过滤
 # 评分测试 2026-11-23 21:34/21:57;速度测试 2026-11-23 22:50,每节点 5 秒上限
-# 共 30 个节点(43 个合并后 - 复测删 10 个 - 评分前 30 删 3 个,截止分 3)
+# 共 30 个节点(38 个合并后 - 复测删 2 个 - 评分前 30 删 6 个,截止分 8)
 # 2026-11-23 23:30 新订阅 MIJQvT8 共 85 个节点,2 个三项全过;日本与已有日本 01 同节点(103.248.150.50:42000)重复,未重复加
 # 2026-11-24 14:16 GitHub 订阅 zhuhaiuk/free-nodes 共 33 个节点,4 个三项全过;US - zhuhai.uk 05 (172.64.69.89:443)与已有美国节点重复,未重复加
 # 节点命名:地区|评分|速度|编号;地区为 cleanip 实测出口国家;编号按速度从高到低 01-30
@@ -65,6 +65,10 @@ proxies:
 proxies:
 # 2026-12-04 01:23 sublink17 推前复测:第一遍 33 通/10 不通,第二遍 0 恢复,删两次不通的 10 个(9 旧+1 新;7 个 SSL、2 个超时、1 个 Google 429);评分前 30 截止分 3,又删 3 个
 proxies:
+# 2026-12-04 19:29 sublink18(zhuhai.uk TG-@dns68-848bc02de5d1.txt,71 个):51 个新测,连通 32、速度>3 26 个、两关都过 17 个,同服务器重复 9 个,实际新加 8 个
+proxies:
+# 2026-12-04 20:08 sublink18 推前复测:第一遍 34 通/4 不通,第二遍 2 恢复,删两次不通的 2 个(2 旧;1 个 429、1 个 SSL);评分前 30 截止分 8,又删 6 个(含最快节点 意大利|1|42.1,评分 1 被截)
+proxies:
 - name: 美国|69|33.9|01
   type: http
   server: 172.64.69.89
@@ -79,7 +83,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|51|32.6|03
+- name: 意大利|17|32.7|03 # cleanip 17 F · 32.7 MB/s
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国|51|32.6|04
   type: vmess
   server: 38.128.66.249
   port: 1270
@@ -89,28 +100,28 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 美国|60|30.0|04
+- name: 美国|60|30.0|05
   type: http
   server: 23.133.176.14
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|69|28.2|05
+- name: 美国|69|28.2|06
   type: http
   server: 172.64.68.89
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|69|27.0|06
+- name: 美国|69|27.0|07
   type: http
   server: 172.64.68.89
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|57|26.6|07
+- name: 美国|57|26.6|08
   type: vmess
   server: 38.128.66.241
   port: 1270
@@ -120,14 +131,20 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 美国|69|21.2|08
+- name: 美国|69|21.2|09
   type: http
   server: 172.64.68.89
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|54|16.5|09
+- name: 意大利|26|19.5|10 # cleanip 26 D · 19.5 MB/s
+  type: hysteria2
+  server: genshin-v4-italy.damaoooo.com
+  port: 40000
+  password: 2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a
+  sni: genshin-v4-italy.damaoooo.com
+- name: 美国|54|16.5|11
   type: vmess
   server: 38.128.66.212
   port: 1270
@@ -137,69 +154,55 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 美国|91|14.5|10 # cleanip 91 A+ · 14.5 MB/s
+- name: 美国|91|14.5|12 # cleanip 91 A+ · 14.5 MB/s
   type: socks5
   server: disp.oxylabs.io
   port: 8001
   udp: true
   username: user-disp_7bfce1e5
   password: Elysia20009=
-- name: 香港|96|12.1|11
+- name: 香港|96|12.1|13
   type: anytls
   server: 5641sdds.df6h451rh.xin
   port: 443
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 越南|94|11.1|12
+- name: 越南|94|11.1|14
   type: socks5
   server: 221.133.22.195
   port: 62000
   username: KUs4xRXd
   password: 480w0Yy4
-- name: 意大利|20|5.7|13 # cleanip 20 F · 5.7 MB/s
+- name: 美国|8|7.2|15 # cleanip 8 F · 7.2 MB/s
+  type: vless
+  server: guessable-turnpikes.cdn-content.com
+  port: 443
+  uuid: 2a436524-4dd2-49bc-a5f4-3a22d313c6e8
+  udp: true
+  tls: true
+  servername: guessable-turnpikes.cdn-content.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+- name: 意大利|20|5.7|16 # cleanip 20 F · 5.7 MB/s
   type: ss
   server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 意大利|4|5.7|14 # cleanip 4 F · 5.7 MB/s
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利|4|5.7|15 # cleanip 4 F · 5.7 MB/s
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利|20|5.6|16 # cleanip 20 F · 5.6 MB/s
+- name: 意大利|20|5.6|17 # cleanip 20 F · 5.6 MB/s
   type: ss
   server: 202.50.253.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 意大利|3|5.6|17 # cleanip 3 F · 5.6 MB/s
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利|4|5.4|18 # cleanip 4 F · 5.4 MB/s
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 荷兰|18|5.3|19 # cleanip 18 F · 5.3 MB/s
+- name: 荷兰|18|5.3|18 # cleanip 18 F · 5.3 MB/s
   type: vless
   server: 185.134.203.106
   port: 443
@@ -212,21 +215,56 @@ proxies:
     short-id: db04ce8bdb8900f1
   servername: api.vk.me
   client-fingerprint: firefox
-- name: 日本|61|4.3|20
+- name: 美国|33|5.2|19 # cleanip 33 D · 5.2 MB/s
+  type: vless
+  server: api.videobereg.cc
+  port: 443
+  uuid: a5848112-56cc-432b-83b5-9f00e2064c4b
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+  servername: api.videobereg.cc
+  client-fingerprint: firefox
+- name: 美国|35|4.6|20 # cleanip 35 D · 4.6 MB/s
+  type: vless
+  server: 144.34.171.49
+  port: 443
+  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
+  udp: true
+  tls: true
+  servername: vpn.pokertool.site
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /ws-70a22f9c78d4cfa9
+    headers:
+      Host: vpn.pokertool.site
+- name: 日本|61|4.3|21
   type: socks5
   server: 103.248.150.66
   port: 42000
   udp: true
   username: paZFN3JA
   password: EGJDy5Kg
-- name: 意大利|5|4.3|21 # cleanip 5 F · 4.3 MB/s
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 美国|35|4.2|22 # cleanip 35 D · 4.2 MB/s
+  type: vmess
+  server: US032010.westmgreen.com
+  port: 443
+  uuid: 9fbdc725-5523-457c-a6f6-923073237162
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 台湾|67|3.9|22
+  tls: true
+  servername: US032010.westmgreen.com
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032010.westmgreen.com
+- name: 台湾|67|3.9|23
   type: anytls
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -234,47 +272,34 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 印度尼西亚|71|3.4|23 # cleanip 71 B · 3.4 MB/s
+- name: 印度尼西亚|71|3.4|24 # cleanip 71 B · 3.4 MB/s
   type: socks5
   server: 202.155.99.222
   port: 62000
   udp: true
   username: gebHTLF6
   password: APJ7RmY9
-- name: 菲律宾|61|3.4|24 # cleanip 61 C · 3.4 MB/s
+- name: 菲律宾|61|3.4|25 # cleanip 61 C · 3.4 MB/s
   type: socks5
   server: 103.18.230.167
   port: 42000
   udp: true
   username: upnti4lz
   password: 1ivrel5u
-- name: 泰国|61|3.4|25 # cleanip 61 C · 3.4 MB/s
+- name: 泰国|61|3.4|26 # cleanip 61 C · 3.4 MB/s
   type: socks5
   server: 151.246.90.253
   port: 42000
   udp: true
   username: q0LB0jjF
   password: zku3Z7LD
-- name: 巴西|50|3.4|26 # cleanip 50 C · 3.4 MB/s
+- name: 巴西|50|3.4|27 # cleanip 50 C · 3.4 MB/s
   type: socks5
   server: 186.233.6.210
   port: 44000
   udp: true
   username: u5b8terq
   password: vvz1ivmx
-- name: 印度|36|3.4|27 # cleanip 36 D · 3.4 MB/s
-  type: vmess
-  server: rpn83.linuxlh.xin
-  port: 16626
-  uuid: ee7c184a-8064-41dd-af7a-858486fab5f4
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: c1682350af636007589540de36b65402.mobgslb.tbcache.com
 - name: 泰国|92|3.3|28 # cleanip 92 A+ · 3.3 MB/s
   type: socks5
   server: 103.14.164.126
@@ -302,31 +327,31 @@ proxy-groups:
   proxies:
   - 美国|69|33.9|01
   - 美国|69|33.6|02
-  - 美国|51|32.6|03
-  - 美国|60|30.0|04
-  - 美国|69|28.2|05
-  - 美国|69|27.0|06
-  - 美国|57|26.6|07
-  - 美国|69|21.2|08
-  - 美国|54|16.5|09
-  - 美国|91|14.5|10
-  - 香港|96|12.1|11
-  - 越南|94|11.1|12
-  - 意大利|20|5.7|13
-  - 意大利|4|5.7|14
-  - 意大利|4|5.7|15
-  - 意大利|20|5.6|16
-  - 意大利|3|5.6|17
-  - 意大利|4|5.4|18
-  - 荷兰|18|5.3|19
-  - 日本|61|4.3|20
-  - 意大利|5|4.3|21
-  - 台湾|67|3.9|22
-  - 印度尼西亚|71|3.4|23
-  - 菲律宾|61|3.4|24
-  - 泰国|61|3.4|25
-  - 巴西|50|3.4|26
-  - 印度|36|3.4|27
+  - 意大利|17|32.7|03
+  - 美国|51|32.6|04
+  - 美国|60|30.0|05
+  - 美国|69|28.2|06
+  - 美国|69|27.0|07
+  - 美国|57|26.6|08
+  - 美国|69|21.2|09
+  - 意大利|26|19.5|10
+  - 美国|54|16.5|11
+  - 美国|91|14.5|12
+  - 香港|96|12.1|13
+  - 越南|94|11.1|14
+  - 美国|8|7.2|15
+  - 意大利|20|5.7|16
+  - 意大利|20|5.6|17
+  - 荷兰|18|5.3|18
+  - 美国|33|5.2|19
+  - 美国|35|4.6|20
+  - 日本|61|4.3|21
+  - 美国|35|4.2|22
+  - 台湾|67|3.9|23
+  - 印度尼西亚|71|3.4|24
+  - 菲律宾|61|3.4|25
+  - 泰国|61|3.4|26
+  - 巴西|50|3.4|27
   - 泰国|92|3.3|28
   - 菲律宾|61|3.3|29
   - 泰国|62|3.1|30
