@@ -1,10 +1,10 @@
 # RXlh-fast-clean.yaml - 干净节点订阅 (Clash 格式,小火箭可直接订阅)
 # 筛选标准:走节点能打开 https://www.google.com/search?q=q,且下载速度 > 3 MB/s;cleanip.io 评分只测来命名,不再过滤
 # 评分测试 2026-11-23 21:34/21:57;速度测试 2026-11-23 22:50,每节点 5 秒上限
-# 共 30 个节点
+# 共 31 个节点(30 个 + 评分 90 以上破格保留的香港|96|12.1)
 # 2026-11-23 23:30 新订阅 MIJQvT8 共 85 个节点,2 个三项全过;日本与已有日本 01 同节点(103.248.150.50:42000)重复,未重复加
 # 2026-11-24 14:16 GitHub 订阅 zhuhaiuk/free-nodes 共 33 个节点,4 个三项全过;US - zhuhai.uk 05 (172.64.69.89:443)与已有美国节点重复,未重复加
-# 节点命名:地区|评分|速度|编号;地区为 cleanip 实测出口国家;编号按速度从高到低 01-30
+# 节点命名:地区|评分|速度|编号;地区为 cleanip 实测出口国家;编号按速度从高到低 01-31
 # 注意:原名英国 05 实测出口是墨西哥,已按实测命名为墨西哥|62|3.7|29
 # 2026-11-24 14:41 按新门槛(连通+速度,不再筛 60 分)把上次测试里评分不够但达标的 13 个节点加进来
 # 2026-11-24 14:53 推前用 Google 搜索链接复测 30 个节点,21 个通、9 个不通(Google 返回 429 或 TLS 报错,不是节点死了,之前 delay 测试都通);删掉:香港|95|7.4|08、香港|62|4.5|16、俄罗斯|20|4.4|17、俄罗斯|20|4.3|18、俄罗斯|20|4.2|19、日本|63|4.0|21、芬兰|65|3.7|24、俄罗斯|20|3.3|27、新加坡|68|3.2|29
@@ -82,6 +82,8 @@ proxies:
 # 2026-12-05 13:35 推前复测 32 个节点,31 个通、1 个不通,第二遍还是不通;删掉:香港|96|12.1|13(Google 429 两次)
 proxies:
 # 2026-12-05 13:35 评分前 30 截断(截止分 18),删掉 1 个:新加坡|8|3.7|23
+proxies:
+# 2026-12-05 13:38 mo 决定评分 90 以上的节点保留:香港|96|12.1(评分 96,复测两次 Google 429被删)加回来;以后复测两次不通也不删评分 90 以上的节点
 proxies:
 - name: 美国|69|33.9|01
   type: http
@@ -174,13 +176,20 @@ proxies:
   port: 8444
   password: self:x6uDCwbYrdqPUcmotDvuGXOi
   sni: vps.wannian.fun
-- name: 越南|94|11.1|13
+- name: 香港|96|12.1|13
+  type: anytls
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- name: 越南|94|11.1|14
   type: socks5
   server: 221.133.22.195
   port: 62000
   username: KUs4xRXd
   password: 480w0Yy4
-- name: 美国|18|9.2|14 # cleanip 18 F · 9.2 MB/s
+- name: 美国|18|9.2|15 # cleanip 18 F · 9.2 MB/s
   type: vmess
   server: US032024.ssgreen.org
   port: 443
@@ -193,7 +202,7 @@ proxies:
   network: ws
   ws-opts:
     path: /wes
-- name: 美国|18|8.7|15 # cleanip 18 F · 8.7 MB/s
+- name: 美国|18|8.7|16 # cleanip 18 F · 8.7 MB/s
   type: vmess
   server: US032019.ssgreen.org
   port: 443
@@ -206,7 +215,7 @@ proxies:
   network: ws
   ws-opts:
     path: /wes
-- name: 美国|28|8.5|16 # cleanip 28 D · 8.5 MB/s
+- name: 美国|28|8.5|17 # cleanip 28 D · 8.5 MB/s
   type: vmess
   server: US122204.ssgreen.org
   port: 443
@@ -219,7 +228,7 @@ proxies:
   network: ws
   ws-opts:
     path: /wes
-- name: 美国|31|8.3|17 # cleanip 31 D · 8.3 MB/s
+- name: 美国|31|8.3|18 # cleanip 31 D · 8.3 MB/s
   type: vmess
   server: US032013.ssgreen.org
   port: 443
@@ -232,7 +241,7 @@ proxies:
   network: ws
   ws-opts:
     path: /wes
-- name: 美国|30|7.1|18 # cleanip 30 D · 7.1 MB/s
+- name: 美国|30|7.1|19 # cleanip 30 D · 7.1 MB/s
   type: vmess
   server: US122201.ssgreen.org
   port: 443
@@ -245,14 +254,14 @@ proxies:
   network: ws
   ws-opts:
     path: /wes
-- name: 意大利|20|5.7|19 # cleanip 20 F · 5.7 MB/s
+- name: 意大利|20|5.7|20 # cleanip 20 F · 5.7 MB/s
   type: ss
   server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国|35|4.6|20 # cleanip 35 D · 4.6 MB/s
+- name: 美国|35|4.6|21 # cleanip 35 D · 4.6 MB/s
   type: vless
   server: 144.34.171.49
   port: 443
@@ -266,14 +275,14 @@ proxies:
     path: /ws-70a22f9c78d4cfa9
     headers:
       Host: vpn.pokertool.site
-- name: 日本|61|4.3|21
+- name: 日本|61|4.3|22
   type: socks5
   server: 103.248.150.66
   port: 42000
   udp: true
   username: paZFN3JA
   password: EGJDy5Kg
-- name: 台湾|67|3.9|22
+- name: 台湾|67|3.9|23
   type: anytls
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -281,56 +290,56 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 印度尼西亚|71|3.4|23 # cleanip 71 B · 3.4 MB/s
+- name: 印度尼西亚|71|3.4|24 # cleanip 71 B · 3.4 MB/s
   type: socks5
   server: 202.155.99.222
   port: 62000
   udp: true
   username: gebHTLF6
   password: APJ7RmY9
-- name: 菲律宾|61|3.4|24 # cleanip 61 C · 3.4 MB/s
+- name: 菲律宾|61|3.4|25 # cleanip 61 C · 3.4 MB/s
   type: socks5
   server: 103.18.230.167
   port: 42000
   udp: true
   username: upnti4lz
   password: 1ivrel5u
-- name: 泰国|61|3.4|25 # cleanip 61 C · 3.4 MB/s
+- name: 泰国|61|3.4|26 # cleanip 61 C · 3.4 MB/s
   type: socks5
   server: 151.246.90.253
   port: 42000
   udp: true
   username: q0LB0jjF
   password: zku3Z7LD
-- name: 巴西|50|3.4|26 # cleanip 50 C · 3.4 MB/s
+- name: 巴西|50|3.4|27 # cleanip 50 C · 3.4 MB/s
   type: socks5
   server: 186.233.6.210
   port: 44000
   udp: true
   username: u5b8terq
   password: vvz1ivmx
-- name: 泰国|92|3.3|27 # cleanip 92 A+ · 3.3 MB/s
+- name: 泰国|92|3.3|28 # cleanip 92 A+ · 3.3 MB/s
   type: socks5
   server: 103.14.164.126
   port: 42000
   udp: true
   username: route164JIa2CBPxfy
   password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 菲律宾|61|3.3|28 # cleanip 61 C · 3.3 MB/s
+- name: 菲律宾|61|3.3|29 # cleanip 61 C · 3.3 MB/s
   type: socks5
   server: 103.18.230.166
   port: 42000
   udp: true
   username: um3v8zkl
   password: jpmqsctc
-- name: 泰国|62|3.1|29 # cleanip 62 C · 3.1 MB/s
+- name: 泰国|62|3.1|30 # cleanip 62 C · 3.1 MB/s
   type: socks5
   server: 87.84.49.245
   port: 62000
   udp: true
   username: ks878449260d
   password: YlRoWvE0dL_cUqS94wPeKnA4
-- name: 墨西哥|36|3.0|30 # cleanip 36 D · 3.0 MB/s
+- name: 墨西哥|36|3.0|31 # cleanip 36 D · 3.0 MB/s
   type: socks5
   server: 94.194.165.32
   port: 62000
@@ -353,21 +362,22 @@ proxy-groups:
   - 美国|54|16.5|10
   - 美国|91|14.5|11
   - 美国|73|13.5|12
-  - 越南|94|11.1|13
-  - 美国|18|9.2|14
-  - 美国|18|8.7|15
-  - 美国|28|8.5|16
-  - 美国|31|8.3|17
-  - 美国|30|7.1|18
-  - 意大利|20|5.7|19
-  - 美国|35|4.6|20
-  - 日本|61|4.3|21
-  - 台湾|67|3.9|22
-  - 印度尼西亚|71|3.4|23
-  - 菲律宾|61|3.4|24
-  - 泰国|61|3.4|25
-  - 巴西|50|3.4|26
-  - 泰国|92|3.3|27
-  - 菲律宾|61|3.3|28
-  - 泰国|62|3.1|29
-  - 墨西哥|36|3.0|30
+  - 香港|96|12.1|13
+  - 越南|94|11.1|14
+  - 美国|18|9.2|15
+  - 美国|18|8.7|16
+  - 美国|28|8.5|17
+  - 美国|31|8.3|18
+  - 美国|30|7.1|19
+  - 意大利|20|5.7|20
+  - 美国|35|4.6|21
+  - 日本|61|4.3|22
+  - 台湾|67|3.9|23
+  - 印度尼西亚|71|3.4|24
+  - 菲律宾|61|3.4|25
+  - 泰国|61|3.4|26
+  - 巴西|50|3.4|27
+  - 泰国|92|3.3|28
+  - 菲律宾|61|3.3|29
+  - 泰国|62|3.1|30
+  - 墨西哥|36|3.0|31
