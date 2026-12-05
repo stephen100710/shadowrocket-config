@@ -1,10 +1,10 @@
 # RXlh-fast-clean.yaml - 干净节点订阅 (Clash 格式,小火箭可直接订阅)
 # 筛选标准:走节点能打开 https://www.google.com/search?q=q,且下载速度 > 3 MB/s;cleanip.io 评分只测来命名,不再过滤
 # 评分测试 2026-11-23 21:34/21:57;速度测试 2026-11-23 22:50,每节点 5 秒上限
-# 共 34 个节点(30 个 + 香港|96|12.1 + 新加坡|8|3.7 + 日本|26|3.7 + 新加坡|0|3.6)
+# 共 33 个节点
 # 2026-11-23 23:30 新订阅 MIJQvT8 共 85 个节点,2 个三项全过;日本与已有日本 01 同节点(103.248.150.50:42000)重复,未重复加
 # 2026-11-24 14:16 GitHub 订阅 zhuhaiuk/free-nodes 共 33 个节点,4 个三项全过;US - zhuhai.uk 05 (172.64.69.89:443)与已有美国节点重复,未重复加
-# 节点命名:地区|评分|速度|编号;地区为 cleanip 实测出口国家;编号按速度从高到低 01-34
+# 节点命名:地区|评分|速度|编号;地区为 cleanip 实测出口国家;编号按速度从高到低 01-33
 # 注意:原名英国 05 实测出口是墨西哥,已按实测命名为墨西哥|62|3.7|29
 # 2026-11-24 14:41 按新门槛(连通+速度,不再筛 60 分)把上次测试里评分不够但达标的 13 个节点加进来
 # 2026-11-24 14:53 推前用 Google 搜索链接复测 30 个节点,21 个通、9 个不通(Google 返回 429 或 TLS 报错,不是节点死了,之前 delay 测试都通);删掉:香港|95|7.4|08、香港|62|4.5|16、俄罗斯|20|4.4|17、俄罗斯|20|4.3|18、俄罗斯|20|4.2|19、日本|63|4.0|21、芬兰|65|3.7|24、俄罗斯|20|3.3|27、新加坡|68|3.2|29
@@ -88,6 +88,8 @@ proxies:
 # 2026-12-05 13:40 mo 决定新加坡、香港、澳门、日本的节点保留,评分低也可以:新加坡|8|3.7(评分 8,本被评分前 30 截掉)加回来;以后这四个地区的节点不受评分前 30 截断
 proxies:
 # 2026-12-05 13:42 mo 同意把更早被评分前 30 截掉的两个也加回来:日本|26|3.7(2026-12-02 sublink16 截掉)、新加坡|0|3.6(2026-12-04 sublink17 截掉)
+proxies:
+# 2026-12-05 13:58 复测 34 个节点(带 --fallback-204),33 个通、1 个两次超时;删掉:新加坡|0|3.6|26(第一遍 204 返回 502,第二遍本地代理读超时);2 个节点靠 204 兜底通过:香港|96|12.1|13、意大利|20|5.7|20
 proxies:
 - name: 美国|69|33.9|01
   type: http
@@ -314,69 +316,56 @@ proxies:
   udp: true
   username: x0dM1dTw
   password: ZWCdC3C1
-- name: 新加坡|0|3.6|26 # cleanip 0 F · 3.6 MB/s
-  type: vmess
-  server: rpn83.linuxlh.xin
-  port: 16618
-  uuid: ee7c184a-8064-41dd-af7a-858486fab5f4
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: c1682350af636007589540de36b65402.mobgslb.tbcache.com
-- name: 印度尼西亚|71|3.4|27 # cleanip 71 B · 3.4 MB/s
+- name: 印度尼西亚|71|3.4|26 # cleanip 71 B · 3.4 MB/s
   type: socks5
   server: 202.155.99.222
   port: 62000
   udp: true
   username: gebHTLF6
   password: APJ7RmY9
-- name: 菲律宾|61|3.4|28 # cleanip 61 C · 3.4 MB/s
+- name: 菲律宾|61|3.4|27 # cleanip 61 C · 3.4 MB/s
   type: socks5
   server: 103.18.230.167
   port: 42000
   udp: true
   username: upnti4lz
   password: 1ivrel5u
-- name: 泰国|61|3.4|29 # cleanip 61 C · 3.4 MB/s
+- name: 泰国|61|3.4|28 # cleanip 61 C · 3.4 MB/s
   type: socks5
   server: 151.246.90.253
   port: 42000
   udp: true
   username: q0LB0jjF
   password: zku3Z7LD
-- name: 巴西|50|3.4|30 # cleanip 50 C · 3.4 MB/s
+- name: 巴西|50|3.4|29 # cleanip 50 C · 3.4 MB/s
   type: socks5
   server: 186.233.6.210
   port: 44000
   udp: true
   username: u5b8terq
   password: vvz1ivmx
-- name: 泰国|92|3.3|31 # cleanip 92 A+ · 3.3 MB/s
+- name: 泰国|92|3.3|30 # cleanip 92 A+ · 3.3 MB/s
   type: socks5
   server: 103.14.164.126
   port: 42000
   udp: true
   username: route164JIa2CBPxfy
   password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 菲律宾|61|3.3|32 # cleanip 61 C · 3.3 MB/s
+- name: 菲律宾|61|3.3|31 # cleanip 61 C · 3.3 MB/s
   type: socks5
   server: 103.18.230.166
   port: 42000
   udp: true
   username: um3v8zkl
   password: jpmqsctc
-- name: 泰国|62|3.1|33 # cleanip 62 C · 3.1 MB/s
+- name: 泰国|62|3.1|32 # cleanip 62 C · 3.1 MB/s
   type: socks5
   server: 87.84.49.245
   port: 62000
   udp: true
   username: ks878449260d
   password: YlRoWvE0dL_cUqS94wPeKnA4
-- name: 墨西哥|36|3.0|34 # cleanip 36 D · 3.0 MB/s
+- name: 墨西哥|36|3.0|33 # cleanip 36 D · 3.0 MB/s
   type: socks5
   server: 94.194.165.32
   port: 62000
@@ -412,12 +401,11 @@ proxy-groups:
   - 台湾|67|3.9|23
   - 新加坡|8|3.7|24
   - 日本|26|3.7|25
-  - 新加坡|0|3.6|26
-  - 印度尼西亚|71|3.4|27
-  - 菲律宾|61|3.4|28
-  - 泰国|61|3.4|29
-  - 巴西|50|3.4|30
-  - 泰国|92|3.3|31
-  - 菲律宾|61|3.3|32
-  - 泰国|62|3.1|33
-  - 墨西哥|36|3.0|34
+  - 印度尼西亚|71|3.4|26
+  - 菲律宾|61|3.4|27
+  - 泰国|61|3.4|28
+  - 巴西|50|3.4|29
+  - 泰国|92|3.3|30
+  - 菲律宾|61|3.3|31
+  - 泰国|62|3.1|32
+  - 墨西哥|36|3.0|33
