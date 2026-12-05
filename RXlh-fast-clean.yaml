@@ -77,6 +77,12 @@ proxies:
 proxies:
 # 2026-12-05 13:03 评分前 30 截断(截止分 18),删掉 18 个:美国|18|7.9|30、荷兰|18|5.3|36、意大利|17|32.7|03、美国|17|9.3|16、美国|15|8.4|25、美国|13|9.6|15、美国|13|8.9|18、美国|13|8.7|21、美国|13|8.6|22、美国|13|8.5|24、美国|13|8.3|27、美国|13|8.0|29、美国|13|7.4|32、美国|13|7.1|33、墨西哥|8|3.0|48、西班牙|5|7.7|31、意大利|3|8.9|19、荷兰|0|8.4|26
 proxies:
+# 2026-12-05 13:11 blog.kuaiyu.cc/tree/rZG5.txt 共 23 个节点,2 个老版 hysteria 转换器不支持跳过,2 个重复未加,19 个新测,连通 3、速度 3MB/s 以上 2、两关都过 2 个;其余 16 个 SSL 报错
+proxies:
+# 2026-12-05 13:35 推前复测 32 个节点,31 个通、1 个不通,第二遍还是不通;删掉:香港|96|12.1|13(Google 429 两次)
+proxies:
+# 2026-12-05 13:35 评分前 30 截断(截止分 18),删掉 1 个:新加坡|8|3.7|23
+proxies:
 - name: 美国|69|33.9|01
   type: http
   server: 172.64.69.89
@@ -162,13 +168,12 @@ proxies:
   udp: true
   username: user-disp_7bfce1e5
   password: Elysia20009=
-- name: 香港|96|12.1|12
-  type: anytls
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
+- name: 美国|73|13.5|12 # cleanip 73 B · 13.5 MB/s
+  type: hysteria2
+  server: vps.wannian.fun
+  port: 8444
+  password: self:x6uDCwbYrdqPUcmotDvuGXOi
+  sni: vps.wannian.fun
 - name: 越南|94|11.1|13
   type: socks5
   server: 221.133.22.195
@@ -347,7 +352,7 @@ proxy-groups:
   - 意大利|26|19.5|09
   - 美国|54|16.5|10
   - 美国|91|14.5|11
-  - 香港|96|12.1|12
+  - 美国|73|13.5|12
   - 越南|94|11.1|13
   - 美国|18|9.2|14
   - 美国|18|8.7|15
