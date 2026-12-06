@@ -42,29 +42,33 @@
 # 2026-12-05 21:11 新订阅 pastee.dev/r/IaXzDn63/0 (zhuhai.uk) 共 190 个节点,连通 164、速度>3MB/s 48、两关都过 48;去重:7 个已在干净订阅、4 对站内重复,新加 48 个;48 个过关节点实测出口全部是美国(108.181.4.213/.215、108.181.5.183/.213),名义国家与实测不符的已按实测命名为美国;GPT 不可用(Apikey Casa 503),分析按确定性计算
 # 2026-12-05 21:24 推前复测 82 个:第一遍 82 通、0 不通,无第二遍;无删
 # 2026-12-05 21:24 按评分取前 30(cutoff 62 分,评分相同快的优先):删掉 44 个,最终 38 个(30 个 + 豁免 8 个:日本|61|4.3、香港|55|4.6、香港|55|4.6、香港|55|4.5、日本|26|3.7、新加坡|14|3.8、日本|8|3.3、日本|7|4.0);新进 11 个:美国|63|14.8|10、美国|63|13.4|13、美国|69|12.1|15、美国|63|11.9|16、美国|63|10.6|18、美国|63|10.6|19、美国|63|10.4|20、美国|63|9.6|21、美国|63|9.3|22、美国|63|7.7|23、美国|63|3.9|31
+# 2026-12-06 13:10 新订阅 pastee.dev/r/Bc5V88fj/0 (zhuhai.uk) 共 60 个节点,连通 38、速度>3MB/s 28、两关都过 20;去重:3 个已在干净订阅(美国 11、美国 04、荷兰 02),新加 17 个;实测出口与名义国家不符的 2 个已按实测命名(德国 02->美国、德国 04->香港);GPT 不可用(Apikey Casa 503),分析按确定性计算
+# 2026-12-06 14:42 老节点重测评分(Colab --fallback-204):35 个里 34 通、1 超时(台湾|90|4.0|28,20 分钟前复测第二遍通过,保留原分 90);63 分那批跌到 23、香港 96 跌到 37、泰国 92 跌到 49、美国 91 跌到 53,台湾 67 升到 83、台湾 90 升到 94、越南 94 降到 76
+# 2026-12-06 14:16 推前复测 55 个:第一遍 51 通、4 超时;第二遍 1 个恢复(台湾|90|4.0|28);两次不过删 3 个(美国|63|9.6|21、日本|7|4.0|29、日本|8|3.3|37),剩 52 个
+# 2026-12-06 14:42 按新评分取前 30(cutoff 23 分,评分相同快的优先):删掉 21 个,最终 31 个(30 个 + 豁免 1 个:新加坡|14|3.8);新进 2 个:美国|35|7.7|19、香港|55|3.1|30
 proxies:
-- name: 美国|69|33.9|01
+- name: 美国|67|33.9|01 # cleanip 67 B · 33.9 MB/s
   type: http
   server: 172.64.69.89
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|69|33.6|02
+- name: 美国|67|33.6|02 # cleanip 67 B · 33.6 MB/s
   type: http
   server: 172.64.69.89
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|69|28.2|03
+- name: 美国|67|28.2|03 # cleanip 67 B · 28.2 MB/s
   type: http
   server: 172.64.68.89
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|69|27.0|04
+- name: 美国|67|27.0|04 # cleanip 67 B · 27.0 MB/s
   type: http
   server: 172.64.68.89
   port: 443
@@ -79,14 +83,14 @@ proxies:
   udp: true
   sni: bing.com
   skip-cert-verify: true
-- name: 美国|69|21.2|06
+- name: 美国|67|21.2|06 # cleanip 67 B · 21.2 MB/s
   type: http
   server: 172.64.68.89
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|63|20.1|07 # cleanip 63 C · 20.1 MB/s
+- name: 美国|23|20.1|07 # cleanip 23 D · 20.1 MB/s
   type: trojan
   server: 56y1r.cf.877774.xyz
   port: 443
@@ -98,7 +102,7 @@ proxies:
     path: /images
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 美国|63|16.5|08 # cleanip 63 C · 16.5 MB/s
+- name: 美国|23|16.5|08 # cleanip 23 D · 16.5 MB/s
   type: trojan
   server: 44tgt5.cloudflare.182682.xyz
   port: 443
@@ -110,7 +114,7 @@ proxies:
     path: /images
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 美国|63|16.3|09 # cleanip 63 C · 16.3 MB/s
+- name: 美国|23|16.3|09 # cleanip 23 D · 16.3 MB/s
   type: trojan
   server: 23.227.38.99
   port: 443
@@ -122,7 +126,7 @@ proxies:
     path: /images
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 美国|63|14.8|10 # cleanip 63 C · 14.8 MB/s
+- name: 美国|23|14.8|10 # cleanip 23 D · 14.8 MB/s
   type: trojan
   server: 137.184.191.160
   port: 443
@@ -134,7 +138,7 @@ proxies:
     path: /images
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 美国|91|14.5|11 # cleanip 91 A+ · 14.5 MB/s
+- name: 美国|53|14.5|11 # cleanip 53 C · 14.5 MB/s
   type: socks5
   server: disp.oxylabs.io
   port: 8001
@@ -147,7 +151,7 @@ proxies:
   port: 8444
   password: self:x6uDCwbYrdqPUcmotDvuGXOi
   sni: vps.wannian.fun
-- name: 美国|63|13.4|13 # cleanip 63 C · 13.4 MB/s
+- name: 美国|23|13.4|13 # cleanip 23 D · 13.4 MB/s
   type: trojan
   server: 172.86.126.128
   port: 443
@@ -159,14 +163,14 @@ proxies:
     path: /images
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 香港|96|12.1|14
+- name: 香港|37|12.1|14 # cleanip 37 D · 12.1 MB/s
   type: anytls
   server: 5641sdds.df6h451rh.xin
   port: 443
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 美国|69|12.1|15 # cleanip 69 C · 12.1 MB/s
+- name: 美国|23|12.1|15 # cleanip 23 D · 12.1 MB/s
   type: trojan
   server: 188.164.248.143
   port: 443
@@ -178,7 +182,7 @@ proxies:
     path: /images
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 美国|63|11.9|16 # cleanip 63 C · 11.9 MB/s
+- name: 美国|32|11.9|16 # cleanip 32 D · 11.9 MB/s
   type: vless
   server: try.cloudflare.182682.xyz
   port: 443
@@ -191,13 +195,13 @@ proxies:
     path: /images
     headers:
       Host: uua01.gg9901.uk
-- name: 越南|94|11.1|17
+- name: 越南|76|11.1|17 # cleanip 76 B · 11.1 MB/s
   type: socks5
   server: 221.133.22.195
   port: 62000
   username: KUs4xRXd
   password: 480w0Yy4
-- name: 美国|63|10.6|18 # cleanip 63 C · 10.6 MB/s
+- name: 美国|32|10.6|18 # cleanip 32 D · 10.6 MB/s
   type: vless
   server: 23.227.38.142
   port: 443
@@ -210,69 +214,19 @@ proxies:
     path: /images
     headers:
       Host: uua01.gg9901.uk
-- name: 美国|63|10.6|19 # cleanip 63 C · 10.6 MB/s
+- name: 美国|35|7.7|19 # cleanip 35 D · 7.7 MB/s
   type: vless
-  server: uuc2.cf.877774.xyz
+  server: 104.224.47.81
   port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
   udp: true
+  flow: xtls-rprx-vision
   tls: true
-  servername: uuc01.gg9901.uk
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuc01.gg9901.uk
-- name: 美国|63|10.4|20 # cleanip 63 C · 10.4 MB/s
-  type: trojan
-  server: 162.141.123.231
-  port: 8443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 美国|63|9.6|21 # cleanip 63 C · 9.6 MB/s
-  type: vmess
-  server: US122209.ssgreen.org
-  port: 443
-  uuid: 30308a78-af50-41e5-a26f-3da758a8a72f
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: US122209.ssgreen.org
-  network: ws
-  ws-opts:
-    path: /wes
-- name: 美国|63|9.3|22 # cleanip 63 C · 9.3 MB/s
-  type: trojan
-  server: 162.212.155.85
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 美国|63|7.7|23 # cleanip 63 C · 7.7 MB/s
-  type: trojan
-  server: 107.170.49.53
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 香港|55|4.6|24 # cleanip 55 C · 4.6 MB/s
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
+- name: 香港|55|4.6|20 # cleanip 55 C · 4.6 MB/s
   type: trojan
   server: 23.227.38.10
   port: 443
@@ -284,7 +238,7 @@ proxies:
     path: /images
     headers:
       Host: hkk-2-8hhh.ccc3cosmo.top
-- name: 香港|55|4.6|25 # cleanip 55 C · 4.6 MB/s
+- name: 香港|55|4.6|21 # cleanip 55 C · 4.6 MB/s
   type: trojan
   server: 43651efe.cf.877774.xyz
   port: 443
@@ -296,7 +250,7 @@ proxies:
     path: /images
     headers:
       Host: hkk-2-8hhh.ccc3cosmo.top
-- name: 香港|55|4.5|26 # cleanip 55 C · 4.5 MB/s
+- name: 香港|55|4.5|22 # cleanip 55 C · 4.5 MB/s
   type: trojan
   server: 56e1f.cloudflare.182682.xyz
   port: 443
@@ -308,14 +262,14 @@ proxies:
     path: /images
     headers:
       Host: hkk-2-8hhh.ccc3cosmo.top
-- name: 日本|61|4.3|27
+- name: 日本|46|4.3|23 # cleanip 46 C · 4.3 MB/s
   type: socks5
   server: 103.248.150.66
   port: 42000
   udp: true
   username: paZFN3JA
   password: EGJDy5Kg
-- name: 台湾|90|4.0|28 # cleanip 90 A · 4.0 MB/s
+- name: 台湾|90|4.0|24 # cleanip 90 A · 4.0 MB/s
   type: trojan
   server: zhilegelian444.bpca2026.top
   port: 443
@@ -327,20 +281,7 @@ proxies:
     path: /images
     headers:
       Host: zhilegelian444.bpca2026.top
-- name: 日本|7|4.0|29 # cleanip 7 F · 4.0 MB/s
-  type: vmess
-  server: JP032011.ssgreen.org
-  port: 443
-  uuid: 901145de-ec56-4e5c-babd-44ab7a0b633d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: JP032011.ssgreen.org
-  network: ws
-  ws-opts:
-    path: /wes
-- name: 台湾|67|3.9|30
+- name: 台湾|83|3.9|25 # cleanip 83 A · 3.9 MB/s
   type: anytls
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -348,34 +289,21 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 美国|63|3.9|31 # cleanip 63 C · 3.9 MB/s
-  type: vless
-  server: 94.228.222.89
-  port: 443
-  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  servername: key-master-saver.com
-  client-fingerprint: chrome
-- name: 新加坡|14|3.8|32 # cleanip 14 F · 3.8 MB/s
+- name: 新加坡|14|3.8|26 # cleanip 14 F · 3.8 MB/s
   type: socks5
   server: 66.80.2.252
   port: 62000
   udp: true
   username: usereb7d
   password: c0a34a
-- name: 日本|26|3.7|33 # cleanip 26 D · 3.7 MB/s
+- name: 日本|46|3.7|27 # cleanip 46 C · 3.7 MB/s
   type: socks5
   server: 103.248.150.166
   port: 42000
   udp: true
   username: x0dM1dTw
   password: ZWCdC3C1
-- name: 台湾|90|3.6|34 # cleanip 90 A · 3.6 MB/s
+- name: 台湾|94|3.6|28 # cleanip 94 A+ · 3.6 MB/s
   type: vless
   server: 34y35554.cloudflare.182682.xyz
   port: 443
@@ -388,34 +316,26 @@ proxies:
     path: /images
     headers:
       Host: tw1.bbusxxxh.top
-- name: 印度尼西亚|71|3.4|35 # cleanip 71 B · 3.4 MB/s
-  type: socks5
-  server: 202.155.99.222
-  port: 62000
-  udp: true
-  username: gebHTLF6
-  password: APJ7RmY9
-- name: 泰国|92|3.3|36 # cleanip 92 A+ · 3.3 MB/s
+- name: 泰国|49|3.3|29 # cleanip 49 C · 3.3 MB/s
   type: socks5
   server: 103.14.164.126
   port: 42000
   udp: true
   username: route164JIa2CBPxfy
   password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 日本|8|3.3|37 # cleanip 8 F · 3.3 MB/s
-  type: vmess
-  server: JP032002.ssgreen.org
-  port: 443
-  uuid: 63d383b7-a340-4375-9ba3-4400e26c5910
-  alterId: 0
-  cipher: auto
+- name: 香港|55|3.1|30 # cleanip 55 C · 3.1 MB/s
+  type: trojan
+  server: 152.89.106.156
+  port: 2087
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   udp: true
-  tls: true
-  servername: JP032002.ssgreen.org
+  sni: hkk-2-8hhh.ccc3cosmo.top
   network: ws
   ws-opts:
-    path: /wes
-- name: 泰国|62|3.1|38 # cleanip 62 C · 3.1 MB/s
+    path: /images
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+- name: 泰国|26|3.1|31 # cleanip 26 D · 3.1 MB/s
   type: socks5
   server: 87.84.49.245
   port: 62000
@@ -426,41 +346,34 @@ proxy-groups:
   - name: Fast
     type: select
     proxies:
-      - 美国|69|33.9|01
-      - 美国|69|33.6|02
-      - 美国|69|28.2|03
-      - 美国|69|27.0|04
+      - 美国|67|33.9|01
+      - 美国|67|33.6|02
+      - 美国|67|28.2|03
+      - 美国|67|27.0|04
       - 美国|72|21.6|05
-      - 美国|69|21.2|06
-      - 美国|63|20.1|07
-      - 美国|63|16.5|08
-      - 美国|63|16.3|09
-      - 美国|63|14.8|10
-      - 美国|91|14.5|11
+      - 美国|67|21.2|06
+      - 美国|23|20.1|07
+      - 美国|23|16.5|08
+      - 美国|23|16.3|09
+      - 美国|23|14.8|10
+      - 美国|53|14.5|11
       - 美国|73|13.5|12
-      - 美国|63|13.4|13
-      - 香港|96|12.1|14
-      - 美国|69|12.1|15
-      - 美国|63|11.9|16
-      - 越南|94|11.1|17
-      - 美国|63|10.6|18
-      - 美国|63|10.6|19
-      - 美国|63|10.4|20
-      - 美国|63|9.6|21
-      - 美国|63|9.3|22
-      - 美国|63|7.7|23
-      - 香港|55|4.6|24
-      - 香港|55|4.6|25
-      - 香港|55|4.5|26
-      - 日本|61|4.3|27
-      - 台湾|90|4.0|28
-      - 日本|7|4.0|29
-      - 台湾|67|3.9|30
-      - 美国|63|3.9|31
-      - 新加坡|14|3.8|32
-      - 日本|26|3.7|33
-      - 台湾|90|3.6|34
-      - 印度尼西亚|71|3.4|35
-      - 泰国|92|3.3|36
-      - 日本|8|3.3|37
-      - 泰国|62|3.1|38
+      - 美国|23|13.4|13
+      - 香港|37|12.1|14
+      - 美国|23|12.1|15
+      - 美国|32|11.9|16
+      - 越南|76|11.1|17
+      - 美国|32|10.6|18
+      - 美国|35|7.7|19
+      - 香港|55|4.6|20
+      - 香港|55|4.6|21
+      - 香港|55|4.5|22
+      - 日本|46|4.3|23
+      - 台湾|90|4.0|24
+      - 台湾|83|3.9|25
+      - 新加坡|14|3.8|26
+      - 日本|46|3.7|27
+      - 台湾|94|3.6|28
+      - 泰国|49|3.3|29
+      - 香港|55|3.1|30
+      - 泰国|26|3.1|31
