@@ -49,6 +49,9 @@
 # 2026-12-06 15:33 新订阅 zhuhai.uk/subs/TG-@dns68-848bc02de5d1.txt 共 71 个节点(ss 25、vless 21、vmess 10、socks 10、anytls 3、hysteria2 2),连通 40、速度>3MB/s 28、两关都过 28;去重:1 个已在干净订阅(disp.oxylabs.io 美国 09),订阅内 9 组同节点(24 个名)各留最快 1 个,另 3 个单名,新加 12 个;实测出口与名义国家不符的 8 个已按实测命名(巴西 02->美国、西班牙 18/05/10/12/17/06/15->意大利);GPT 不可用(Apikey Casa 403,分组已删除),分析按确定性计算,去重经全字段比对和 server+port 分组双重核对
 # 2026-12-06 15:54 推前复测 43 个(Colab --fallback-204):第一遍 42 通、1 不通(美国|23|13.4|13);第二遍 1 个还是不通,两次不过删掉;老节点分数基本稳定(63 分那批还是 23、香港还是 37),只动两个:台湾 90->94、台湾 83->80;新节点 12 个分数与首测一致
 # 2026-12-06 15:54 按新评分取前 30(cutoff 23 分,评分相同快的优先):删掉 11 个(老节点美国|23|12.1|15 同分速度最慢被 cut、新节点意大利 10 个分数 0-19),最终 31 个(30 个 + 豁免 1 个:新加坡|14|3.8);新进 2 个:美国|35|11.2|15、菲律宾|61|3.2|29
+# 2026-12-06 19:14 新订阅 pastee.dev/r/9gwv4Hvq/0 (zhuhai.uk) 共 91 个节点(vless 57、socks 15、ss 9、hysteria2 7、anytls 1、vmess 1、wireguard 1)，速度 63 个有读数、>3MB/s 24 个;去重:订阅内 3 组同节点(7 个名)各留最快 1 个,0 个与干净订阅重复,20 个进第二步;两关都过 18 个;最快的两个新节点(美国 12 33.9MB/s、加拿大 03 22.2MB/s)连通两次不过,已删;实测出口与名义国家不符的 4 个已按实测命名(西班牙 01/02->意大利、德国 01->波兰、德国 05->瑞典、荷兰 06->立陶宛);GPT 可用(gpt-6.1-sol),去重与排名经确定性逐行核对
+# 2026-12-06 19:48 推前复测 51 个(Colab --fallback-204):第一遍 35 通、16 不通/超时;第二遍 16 个全部还是不通,0 个恢复,两次不过删 16 个:美国|23|20.1|07、美国|23|16.5|08、美国|23|16.3|09、美国|23|14.8|10、美国|73|13.5|12、美国|32|11.9|14、美国|35|11.2|15、美国|32|10.6|17、香港|55|4.6|19、香港|55|4.6|20、香港|55|4.5|21、台湾|94|4.0|23、台湾|94|3.6|27、香港|55|3.1|30、美国 12、加拿大 03;老节点分数基本稳定,只动两个:台湾 80->97、泰国 26->8;第二步回报的逐行分数曾混入旧数据,经核对 CSV 与测试文件名字集合完全一致后以修正版为准
+# 2026-12-06 19:56 按新评分取前 30(cutoff 11 分,评分相同快的优先):删掉 5 个(泰国|26|3.1|31、美国 10、西班牙 01、西班牙 02、荷兰 07),最终 30 个(豁免节点都在前 30 内,无超额);新进 14 个:美国|77|10.3|10、美国|77|9.6|11、美国|63|9.4|12、荷兰|30|9.0|13、法国|73|7.2|15、瑞典|21|5.8|16、波兰|61|5.6|17、瑞典|32|5.1|18、荷兰|21|4.4|19、日本|65|4.3|20、芬兰|11|4.1|22、日本|67|3.7|26、立陶宛|51|3.6|27、台湾|61|3.2|30
 proxies:
 - name: 美国|67|33.9|01 # cleanip 67 B · 33.9 MB/s
   type: http
@@ -93,121 +96,79 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|23|20.1|07 # cleanip 23 D · 20.1 MB/s
-  type: trojan
-  server: 56y1r.cf.877774.xyz
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 美国|23|16.5|08 # cleanip 23 D · 16.5 MB/s
-  type: trojan
-  server: 44tgt5.cloudflare.182682.xyz
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 美国|23|16.3|09 # cleanip 23 D · 16.3 MB/s
-  type: trojan
-  server: 23.227.38.99
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 美国|23|14.8|10 # cleanip 23 D · 14.8 MB/s
-  type: trojan
-  server: 137.184.191.160
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 美国|53|14.5|11 # cleanip 53 C · 14.5 MB/s
+- name: 美国|53|14.5|07 # cleanip 53 C · 14.5 MB/s
   type: socks5
   server: disp.oxylabs.io
   port: 8001
   udp: true
   username: user-disp_7bfce1e5
   password: Elysia20009=
-- name: 美国|73|13.5|12 # cleanip 73 B · 13.5 MB/s
-  type: hysteria2
-  server: vps.wannian.fun
-  port: 8444
-  password: self:x6uDCwbYrdqPUcmotDvuGXOi
-  sni: vps.wannian.fun
-- name: 香港|37|12.1|13 # cleanip 37 D · 12.1 MB/s
+- name: 香港|37|12.1|08 # cleanip 37 D · 12.1 MB/s
   type: anytls
   server: 5641sdds.df6h451rh.xin
   port: 443
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 美国|32|11.9|14 # cleanip 32 D · 11.9 MB/s
-  type: vless
-  server: try.cloudflare.182682.xyz
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  tls: true
-  servername: uua01.gg9901.uk
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uua01.gg9901.uk
-- name: 美国|35|11.2|15 # cleanip 35 D · 11.2 MB/s
-  type: vless
-  server: 144.34.171.49
-  port: 443
-  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
-  udp: true
-  tls: true
-  servername: vpn.pokertool.site
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /ws-70a22f9c78d4cfa9
-    headers:
-      Host: vpn.pokertool.site
-- name: 越南|76|11.1|16 # cleanip 76 B · 11.1 MB/s
+- name: 越南|76|11.1|09 # cleanip 76 B · 11.1 MB/s
   type: socks5
   server: 221.133.22.195
   port: 62000
   username: KUs4xRXd
   password: 480w0Yy4
-- name: 美国|32|10.6|17 # cleanip 32 D · 10.6 MB/s
+- name: 美国|77|10.3|10 # cleanip 77 B · 10.3 MB/s
   type: vless
-  server: 23.227.38.142
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  server: rak.hdgame.top
+  port: 8443
+  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: rak.hdgame.top
+  client-fingerprint: chrome
+- name: 美国|77|9.6|11 # cleanip 77 B · 9.6 MB/s
+  type: vmess
+  server: rak.hdgame.top
+  port: 2053
+  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
-  servername: uua01.gg9901.uk
+  servername: rak.hdgame.top
   network: ws
   ws-opts:
-    path: /images
+    path: /vmess
     headers:
-      Host: uua01.gg9901.uk
-- name: 美国|35|7.7|18 # cleanip 35 D · 7.7 MB/s
+      Host: rak.hdgame.top
+- name: 美国|63|9.4|12 # cleanip 63 C · 9.4 MB/s
+  type: vless
+  server: u88s.trx166.com
+  port: 443
+  uuid: 23023471-fac2-4ed0-b2d0-7bd3c7d175ad
+  udp: true
+  tls: true
+  servername: u88s.trx166.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: u88s.trx166.com
+- name: 荷兰|30|9.0|13 # cleanip 30 D · 9.0 MB/s
+  type: vless
+  server: nl2.nfnpx.online
+  port: 443
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+    short-id: 76fcb5564b425e62
+  servername: nl2.nfnpx.online
+  client-fingerprint: firefox
+- name: 美国|35|7.7|14 # cleanip 35 D · 7.7 MB/s
   type: vless
   server: 104.224.47.81
   port: 443
@@ -219,62 +180,100 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: crops-video.download
   client-fingerprint: firefox
-- name: 香港|55|4.6|19 # cleanip 55 C · 4.6 MB/s
-  type: trojan
-  server: 23.227.38.10
+- name: 法国|73|7.2|15 # cleanip 73 B · 7.2 MB/s
+  type: vless
+  server: fr3.starmy.store
   port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   udp: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  servername: fr3.starmy.store
+  client-fingerprint: chrome
+- name: 瑞典|21|5.8|16 # cleanip 21 D · 5.8 MB/s
+  type: vless
+  server: 94.185.83.38
+  port: 443
+  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  servername: key-master-saver.com
+  client-fingerprint: chrome
+- name: 波兰|61|5.6|17 # cleanip 61 C · 5.6 MB/s
+  type: vless
+  server: d6ae3ft.pl4.nodegate.club
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0
+    short-id: 187fa174c9540a27
+  servername: d6ae3ft.pl4.nodegate.club
+  client-fingerprint: firefox
+- name: 瑞典|32|5.1|18 # cleanip 32 D · 5.1 MB/s
+  type: vless
+  server: f1a8d9g.se5.hopnode.icu
+  port: 443
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: 69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg
+    short-id: 4a77484861415543
+  servername: f1a8d9g.se5.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5cf02f416c89
+- name: 荷兰|21|4.4|19 # cleanip 21 D · 4.4 MB/s
+  type: vless
+  server: 94.228.222.89
+  port: 443
+  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  servername: key-master-saver.com
+  client-fingerprint: chrome
+- name: 日本|65|4.3|20 # cleanip 65 C · 4.3 MB/s
+  type: vless
+  server: 104.18.32.1
+  port: 443
+  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
+  udp: true
+  tls: true
+  servername: vless.kingdudu.top
   network: ws
   ws-opts:
-    path: /images
+    path: /vless-cf-ws
     headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-- name: 香港|55|4.6|20 # cleanip 55 C · 4.6 MB/s
-  type: trojan
-  server: 43651efe.cf.877774.xyz
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-- name: 香港|55|4.5|21 # cleanip 55 C · 4.5 MB/s
-  type: trojan
-  server: 56e1f.cloudflare.182682.xyz
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-- name: 日本|46|4.3|22 # cleanip 46 C · 4.3 MB/s
+      Host: vless.kingdudu.top
+- name: 日本|46|4.3|21 # cleanip 46 C · 4.3 MB/s
   type: socks5
   server: 103.248.150.66
   port: 42000
   udp: true
   username: paZFN3JA
   password: EGJDy5Kg
-- name: 台湾|94|4.0|23 # cleanip 94 A+ · 4.0 MB/s
-  type: trojan
-  server: zhilegelian444.bpca2026.top
+- name: 芬兰|11|4.1|22 # cleanip 11 F · 4.1 MB/s
+  type: hysteria2
+  server: 138.124.241.81
   port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  sni: zhilegelian444.bpca2026.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: zhilegelian444.bpca2026.top
-- name: 台湾|80|3.9|24 # cleanip 80 B · 3.9 MB/s
+  password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
+  sni: media.embrofree.org
+- name: 台湾|97|3.9|23 # cleanip 97 A+ · 3.9 MB/s
   type: anytls
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -282,33 +281,42 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 新加坡|14|3.8|25 # cleanip 14 F · 3.8 MB/s
+- name: 新加坡|14|3.8|24 # cleanip 14 F · 3.8 MB/s
   type: socks5
   server: 66.80.2.252
   port: 62000
   udp: true
   username: usereb7d
   password: c0a34a
-- name: 日本|46|3.7|26 # cleanip 46 C · 3.7 MB/s
+- name: 日本|46|3.7|25 # cleanip 46 C · 3.7 MB/s
   type: socks5
   server: 103.248.150.166
   port: 42000
   udp: true
   username: x0dM1dTw
   password: ZWCdC3C1
-- name: 台湾|94|3.6|27 # cleanip 94 A+ · 3.6 MB/s
+- name: 日本|67|3.7|26 # cleanip 67 B · 3.7 MB/s
   type: vless
-  server: 34y35554.cloudflare.182682.xyz
+  server: 64.110.117.244
   port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: oracle.hdgame.top
+  client-fingerprint: chrome
+- name: 立陶宛|51|3.6|27 # cleanip 51 C · 3.6 MB/s
+  type: vless
+  server: 13.141.36.121
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
-  servername: tw1.bbusxxxh.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: tw1.bbusxxxh.top
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  servername: bdc5a0t.lt1.h1clayd.click
+  client-fingerprint: firefox
 - name: 泰国|49|3.3|28 # cleanip 49 C · 3.3 MB/s
   type: socks5
   server: 103.14.164.126
@@ -323,25 +331,19 @@ proxies:
   udp: true
   username: upnti4lz
   password: 1ivrel5u
-- name: 香港|55|3.1|30 # cleanip 55 C · 3.1 MB/s
-  type: trojan
-  server: 152.89.106.156
-  port: 2087
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+- name: 台湾|61|3.2|30 # cleanip 61 C · 3.2 MB/s
+  type: vless
+  server: ddixx-1dd1.dankenet.help
+  port: 16895
+  uuid: 82febe8f-7b35-4890-bf1a-b2ce87b87125
   udp: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-- name: 泰国|26|3.1|31 # cleanip 26 D · 3.1 MB/s
-  type: socks5
-  server: 87.84.49.245
-  port: 62000
-  udp: true
-  username: ks878449260d
-  password: YlRoWvE0dL_cUqS94wPeKnA4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: WJzpV_gWmHcWPcnCOZcUiVqameKQZKprSonfDFT4gDw
+    short-id: b1a82dc6
+  servername: www.lamer.com.sg
+  client-fingerprint: chrome
 proxy-groups:
   - name: Fast
     type: select
@@ -377,3 +379,57 @@ proxy-groups:
       - 菲律宾|61|3.2|29
       - 香港|55|3.1|30
       - 泰国|26|3.1|31
+      - zhuhai.uk 🇺🇸美国 12
+      - zhuhai.uk 🇨🇦加拿大 03
+      - zhuhai.uk 🇺🇸美国 10
+      - zhuhai.uk 🇺🇸美国 07
+      - zhuhai.uk 🇺🇸美国 05
+      - zhuhai.uk 🇺🇸美国 04
+      - zhuhai.uk 🇳🇱荷兰 11
+      - zhuhai.uk 🇪🇸西班牙 01
+      - zhuhai.uk 🇪🇸西班牙 02
+      - zhuhai.uk 🇳🇱荷兰 07
+      - zhuhai.uk 🇫🇷法国
+      - zhuhai.uk 🇸🇪瑞典 04
+      - zhuhai.uk 🇩🇪德国 01
+      - zhuhai.uk 🇩🇪德国 05
+      - zhuhai.uk 🇳🇱荷兰 04
+      - zhuhai.uk 🇯🇵日本 02
+      - zhuhai.uk 🇫🇮芬兰 01
+      - zhuhai.uk 🇯🇵日本 03
+      - zhuhai.uk 🇳🇱荷兰 06
+      - zhuhai.uk 🇹🇼台湾 02
+proxy-groups:
+  - name: Fast
+    type: select
+    proxies:
+      - 美国|67|33.9|01
+      - 美国|67|33.6|02
+      - 美国|67|28.2|03
+      - 美国|67|27.0|04
+      - 美国|72|21.6|05
+      - 美国|67|21.2|06
+      - 美国|53|14.5|07
+      - 香港|37|12.1|08
+      - 越南|76|11.1|09
+      - 美国|77|10.3|10
+      - 美国|77|9.6|11
+      - 美国|63|9.4|12
+      - 荷兰|30|9.0|13
+      - 美国|35|7.7|14
+      - 法国|73|7.2|15
+      - 瑞典|21|5.8|16
+      - 波兰|61|5.6|17
+      - 瑞典|32|5.1|18
+      - 荷兰|21|4.4|19
+      - 日本|65|4.3|20
+      - 日本|46|4.3|21
+      - 芬兰|11|4.1|22
+      - 台湾|97|3.9|23
+      - 新加坡|14|3.8|24
+      - 日本|46|3.7|25
+      - 日本|67|3.7|26
+      - 立陶宛|51|3.6|27
+      - 泰国|49|3.3|28
+      - 菲律宾|61|3.2|29
+      - 台湾|61|3.2|30
