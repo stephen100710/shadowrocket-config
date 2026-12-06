@@ -46,6 +46,9 @@
 # 2026-12-06 14:42 老节点重测评分(Colab --fallback-204):35 个里 34 通、1 超时(台湾|90|4.0|28,20 分钟前复测第二遍通过,保留原分 90);63 分那批跌到 23、香港 96 跌到 37、泰国 92 跌到 49、美国 91 跌到 53,台湾 67 升到 83、台湾 90 升到 94、越南 94 降到 76
 # 2026-12-06 14:16 推前复测 55 个:第一遍 51 通、4 超时;第二遍 1 个恢复(台湾|90|4.0|28);两次不过删 3 个(美国|63|9.6|21、日本|7|4.0|29、日本|8|3.3|37),剩 52 个
 # 2026-12-06 14:42 按新评分取前 30(cutoff 23 分,评分相同快的优先):删掉 21 个,最终 31 个(30 个 + 豁免 1 个:新加坡|14|3.8);新进 2 个:美国|35|7.7|19、香港|55|3.1|30
+# 2026-12-06 15:33 新订阅 zhuhai.uk/subs/TG-@dns68-848bc02de5d1.txt 共 71 个节点(ss 25、vless 21、vmess 10、socks 10、anytls 3、hysteria2 2),连通 40、速度>3MB/s 28、两关都过 28;去重:1 个已在干净订阅(disp.oxylabs.io 美国 09),订阅内 9 组同节点(24 个名)各留最快 1 个,另 3 个单名,新加 12 个;实测出口与名义国家不符的 8 个已按实测命名(巴西 02->美国、西班牙 18/05/10/12/17/06/15->意大利);GPT 不可用(Apikey Casa 403,分组已删除),分析按确定性计算,去重经全字段比对和 server+port 分组双重核对
+# 2026-12-06 15:54 推前复测 43 个(Colab --fallback-204):第一遍 42 通、1 不通(美国|23|13.4|13);第二遍 1 个还是不通,两次不过删掉;老节点分数基本稳定(63 分那批还是 23、香港还是 37),只动两个:台湾 90->94、台湾 83->80;新节点 12 个分数与首测一致
+# 2026-12-06 15:54 按新评分取前 30(cutoff 23 分,评分相同快的优先):删掉 11 个(老节点美国|23|12.1|15 同分速度最慢被 cut、新节点意大利 10 个分数 0-19),最终 31 个(30 个 + 豁免 1 个:新加坡|14|3.8);新进 2 个:美国|35|11.2|15、菲律宾|61|3.2|29
 proxies:
 - name: 美国|67|33.9|01 # cleanip 67 B · 33.9 MB/s
   type: http
@@ -151,38 +154,14 @@ proxies:
   port: 8444
   password: self:x6uDCwbYrdqPUcmotDvuGXOi
   sni: vps.wannian.fun
-- name: 美国|23|13.4|13 # cleanip 23 D · 13.4 MB/s
-  type: trojan
-  server: 172.86.126.128
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 香港|37|12.1|14 # cleanip 37 D · 12.1 MB/s
+- name: 香港|37|12.1|13 # cleanip 37 D · 12.1 MB/s
   type: anytls
   server: 5641sdds.df6h451rh.xin
   port: 443
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 美国|23|12.1|15 # cleanip 23 D · 12.1 MB/s
-  type: trojan
-  server: 188.164.248.143
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-- name: 美国|32|11.9|16 # cleanip 32 D · 11.9 MB/s
+- name: 美国|32|11.9|14 # cleanip 32 D · 11.9 MB/s
   type: vless
   server: try.cloudflare.182682.xyz
   port: 443
@@ -195,13 +174,27 @@ proxies:
     path: /images
     headers:
       Host: uua01.gg9901.uk
-- name: 越南|76|11.1|17 # cleanip 76 B · 11.1 MB/s
+- name: 美国|35|11.2|15 # cleanip 35 D · 11.2 MB/s
+  type: vless
+  server: 144.34.171.49
+  port: 443
+  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
+  udp: true
+  tls: true
+  servername: vpn.pokertool.site
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /ws-70a22f9c78d4cfa9
+    headers:
+      Host: vpn.pokertool.site
+- name: 越南|76|11.1|16 # cleanip 76 B · 11.1 MB/s
   type: socks5
   server: 221.133.22.195
   port: 62000
   username: KUs4xRXd
   password: 480w0Yy4
-- name: 美国|32|10.6|18 # cleanip 32 D · 10.6 MB/s
+- name: 美国|32|10.6|17 # cleanip 32 D · 10.6 MB/s
   type: vless
   server: 23.227.38.142
   port: 443
@@ -214,7 +207,7 @@ proxies:
     path: /images
     headers:
       Host: uua01.gg9901.uk
-- name: 美国|35|7.7|19 # cleanip 35 D · 7.7 MB/s
+- name: 美国|35|7.7|18 # cleanip 35 D · 7.7 MB/s
   type: vless
   server: 104.224.47.81
   port: 443
@@ -226,7 +219,7 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: crops-video.download
   client-fingerprint: firefox
-- name: 香港|55|4.6|20 # cleanip 55 C · 4.6 MB/s
+- name: 香港|55|4.6|19 # cleanip 55 C · 4.6 MB/s
   type: trojan
   server: 23.227.38.10
   port: 443
@@ -238,7 +231,7 @@ proxies:
     path: /images
     headers:
       Host: hkk-2-8hhh.ccc3cosmo.top
-- name: 香港|55|4.6|21 # cleanip 55 C · 4.6 MB/s
+- name: 香港|55|4.6|20 # cleanip 55 C · 4.6 MB/s
   type: trojan
   server: 43651efe.cf.877774.xyz
   port: 443
@@ -250,7 +243,7 @@ proxies:
     path: /images
     headers:
       Host: hkk-2-8hhh.ccc3cosmo.top
-- name: 香港|55|4.5|22 # cleanip 55 C · 4.5 MB/s
+- name: 香港|55|4.5|21 # cleanip 55 C · 4.5 MB/s
   type: trojan
   server: 56e1f.cloudflare.182682.xyz
   port: 443
@@ -262,14 +255,14 @@ proxies:
     path: /images
     headers:
       Host: hkk-2-8hhh.ccc3cosmo.top
-- name: 日本|46|4.3|23 # cleanip 46 C · 4.3 MB/s
+- name: 日本|46|4.3|22 # cleanip 46 C · 4.3 MB/s
   type: socks5
   server: 103.248.150.66
   port: 42000
   udp: true
   username: paZFN3JA
   password: EGJDy5Kg
-- name: 台湾|90|4.0|24 # cleanip 90 A · 4.0 MB/s
+- name: 台湾|94|4.0|23 # cleanip 94 A+ · 4.0 MB/s
   type: trojan
   server: zhilegelian444.bpca2026.top
   port: 443
@@ -281,7 +274,7 @@ proxies:
     path: /images
     headers:
       Host: zhilegelian444.bpca2026.top
-- name: 台湾|83|3.9|25 # cleanip 83 A · 3.9 MB/s
+- name: 台湾|80|3.9|24 # cleanip 80 B · 3.9 MB/s
   type: anytls
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -289,21 +282,21 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 新加坡|14|3.8|26 # cleanip 14 F · 3.8 MB/s
+- name: 新加坡|14|3.8|25 # cleanip 14 F · 3.8 MB/s
   type: socks5
   server: 66.80.2.252
   port: 62000
   udp: true
   username: usereb7d
   password: c0a34a
-- name: 日本|46|3.7|27 # cleanip 46 C · 3.7 MB/s
+- name: 日本|46|3.7|26 # cleanip 46 C · 3.7 MB/s
   type: socks5
   server: 103.248.150.166
   port: 42000
   udp: true
   username: x0dM1dTw
   password: ZWCdC3C1
-- name: 台湾|94|3.6|28 # cleanip 94 A+ · 3.6 MB/s
+- name: 台湾|94|3.6|27 # cleanip 94 A+ · 3.6 MB/s
   type: vless
   server: 34y35554.cloudflare.182682.xyz
   port: 443
@@ -316,13 +309,20 @@ proxies:
     path: /images
     headers:
       Host: tw1.bbusxxxh.top
-- name: 泰国|49|3.3|29 # cleanip 49 C · 3.3 MB/s
+- name: 泰国|49|3.3|28 # cleanip 49 C · 3.3 MB/s
   type: socks5
   server: 103.14.164.126
   port: 42000
   udp: true
   username: route164JIa2CBPxfy
   password: VAwyJQX0iKMJiyCw5UVK9wGH
+- name: 菲律宾|61|3.2|29 # cleanip 61 C · 3.2 MB/s
+  type: socks5
+  server: 103.18.230.167
+  port: 42000
+  udp: true
+  username: upnti4lz
+  password: 1ivrel5u
 - name: 香港|55|3.1|30 # cleanip 55 C · 3.1 MB/s
   type: trojan
   server: 152.89.106.156
@@ -358,22 +358,22 @@ proxy-groups:
       - 美国|23|14.8|10
       - 美国|53|14.5|11
       - 美国|73|13.5|12
-      - 美国|23|13.4|13
-      - 香港|37|12.1|14
-      - 美国|23|12.1|15
-      - 美国|32|11.9|16
-      - 越南|76|11.1|17
-      - 美国|32|10.6|18
-      - 美国|35|7.7|19
+      - 香港|37|12.1|13
+      - 美国|32|11.9|14
+      - 美国|35|11.2|15
+      - 越南|76|11.1|16
+      - 美国|32|10.6|17
+      - 美国|35|7.7|18
+      - 香港|55|4.6|19
       - 香港|55|4.6|20
-      - 香港|55|4.6|21
-      - 香港|55|4.5|22
-      - 日本|46|4.3|23
-      - 台湾|90|4.0|24
-      - 台湾|83|3.9|25
-      - 新加坡|14|3.8|26
-      - 日本|46|3.7|27
-      - 台湾|94|3.6|28
-      - 泰国|49|3.3|29
+      - 香港|55|4.5|21
+      - 日本|46|4.3|22
+      - 台湾|94|4.0|23
+      - 台湾|80|3.9|24
+      - 新加坡|14|3.8|25
+      - 日本|46|3.7|26
+      - 台湾|94|3.6|27
+      - 泰国|49|3.3|28
+      - 菲律宾|61|3.2|29
       - 香港|55|3.1|30
       - 泰国|26|3.1|31
