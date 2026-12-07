@@ -55,29 +55,32 @@
 # 2026-12-07 18:26 新订阅 pastee.dev/r/YyFvGo83/0 (baidu365.org) 共 141 个节点(vless 70、trojan 24、socks 24、ss 8、wireguard 7、hysteria2 5、anytls 2、vmess 1)，速度>3MB/s 21、两关都过 17;去重:3 个已在干净订阅(菲律宾、新加坡 02、泰国 05)，订阅内 0 重复;实测出口与名义国家不符的 5 个已按实测命名(加拿大 01->香港、西班牙 01->意大利、德国 04->意大利、美国 07->瑞典、美国 11->马来西亚);ip_type:Residential 6 个、Business 2 个、CDN 5 个、其余 IDC
 # 2026-12-07 18:26 推前复测 48 个(Colab --fallback-204):第一遍 39 通、9 不通;第二遍 9 个全还是不通，0 恢复，两次不过删 9 个:美国|77|10.3|10、美国|77|9.6|11、美国|63|9.4|12、瑞典|21|5.8|16、波兰|61|5.6|17、荷兰|21|4.4|19、芬兰|11|4.1|22、台湾|61|3.2|30、美国 08(新);老节点分数:香港 37->95、瑞典 32->72、泰国 49->71、菲律宾 61->26、美国 35->20、日本 46->26、台湾 97->95、新加坡 14->13
 # 2026-12-07 18:26 按新评分取前 30(cutoff 17 分，评分相同快的优先):删掉 8 个新节点(泰国 02、瑞典 02、美国 07、德国 04、意大利 02、美国 12、意大利 01、泰国 04);最终 31 个(30 个 + 豁免 1 个:新加坡|13|3.8);新进 9 个:美国|78|5.4|17、越南|76|3.5|28、香港|72|14.7|08、法国|63|5.8|15、美国|62|21.3|06、日本|62|5.1|19、马来西亚|31|4.6|20、泰国|20|3.2|30、意大利|17|5.8|16
+# 2026-12-07 22:29 新订阅 pastee.dev/r/EHTQjNtl/0 (zhuhai.uk) 共 114 个节点(vless 48、socks 27、ss 21、anytls 9、wireguard 5、hysteria2 3、trojan 1)，速度>3MB/s 31、两关都过 13;去重:17 个已在干净订阅或订阅内重复(只留最快)，新加 6 个;实测出口与名义国家不符的 6 个已按实测命名(西班牙 05->意大利、德国 06->意大利、美国 06->瑞典、芬兰->西班牙、美国 03->德国、美国 02->德国);ip_type:Residential 6 个、Business 2 个、CDN 5 个、其余 IDC(新加 6 个全是 IDC)
+# 2026-12-07 22:29 推前复测 45 个(Colab --fallback-204):第一遍 40 通、5 不通/超时;第二遍 2 个恢复(芬兰、荷兰 07)，两次不过删 3 个:美国 13(新)、瑞典|72|5.1|18、日本|65|4.3|21;老节点分数基本不动，只动 7 个:67 分那批 67->66(5 个)、美国 78->79、台湾 95->98
+# 2026-12-07 22:29 按新评分取前 30(cutoff 26 分，评分相同快的优先):删掉 10 个(美国|20|7.7|13、泰国|20|3.2|30、美国 07、意大利|17|5.8|16、西班牙 05、泰国 05、美国 06、德国 06、意大利 04、意大利 01);最终 32 个(30 个 + 豁免 2 个:日本|20|3.2、新加坡|13|3.8);新进 6 个:德国|63|4.9|17、西班牙|46|4.6|18、德国|31|4.1|21、德国|31|3.5|27、荷兰|62|3.2|31、日本|20|3.2|32
 proxies:
-- name: 美国|67|33.9|01 # cleanip 67 B · 33.9 MB/s
+- name: 美国|66|33.9|01 # cleanip 66 B · 33.9 MB/s
   type: http
   server: 172.64.69.89
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|67|33.6|02 # cleanip 67 B · 33.6 MB/s
+- name: 美国|66|33.6|02 # cleanip 66 B · 33.6 MB/s
   type: http
   server: 172.64.69.89
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|67|28.2|03 # cleanip 67 B · 28.2 MB/s
+- name: 美国|66|28.2|03 # cleanip 66 B · 28.2 MB/s
   type: http
   server: 172.64.68.89
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|67|27.0|04 # cleanip 67 B · 27.0 MB/s
+- name: 美国|66|27.0|04 # cleanip 66 B · 27.0 MB/s
   type: http
   server: 172.64.68.89
   port: 443
@@ -99,7 +102,7 @@ proxies:
   udp: true
   username: user1
   password: pass1
-- name: 美国|67|21.2|07 # cleanip 67 B · 21.2 MB/s
+- name: 美国|66|21.2|07 # cleanip 66 B · 21.2 MB/s
   type: http
   server: 172.64.68.89
   port: 443
@@ -155,19 +158,7 @@ proxies:
     short-id: 76fcb5564b425e62
   servername: nl2.nfnpx.online
   client-fingerprint: firefox
-- name: 美国|20|7.7|13 # cleanip 20 F · 7.7 MB/s
-  type: vless
-  server: 104.224.47.81
-  port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: crops-video.download
-  client-fingerprint: firefox
-- name: 法国|73|7.2|14 # cleanip 73 B · 7.2 MB/s
+- name: 法国|73|7.2|13 # cleanip 73 B · 7.2 MB/s
   type: vless
   server: fr3.starmy.store
   port: 443
@@ -180,7 +171,7 @@ proxies:
     short-id: ee91aef543760cea
   servername: fr3.starmy.store
   client-fingerprint: chrome
-- name: 法国|63|5.8|15 # cleanip 63 C · 5.8 MB/s
+- name: 法国|63|5.8|14 # cleanip 63 C · 5.8 MB/s
   type: vless
   server: 9.247.23.186
   port: 443
@@ -192,68 +183,68 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: crops-video.download
   client-fingerprint: firefox
-- name: 意大利|17|5.8|16 # cleanip 17 F · 5.8 MB/s
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国|78|5.4|17 # cleanip 78 B · 5.4 MB/s
+- name: 美国|79|5.4|15 # cleanip 79 B · 5.4 MB/s
   type: vless
   server: xinxuanx.duckdns.org
   port: 58
   uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
   udp: true
-- name: 瑞典|72|5.1|18 # cleanip 72 B · 5.1 MB/s
-  type: vless
-  server: f1a8d9g.se5.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: 69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg
-    short-id: 4a77484861415543
-  servername: f1a8d9g.se5.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5cf02f416c89
-- name: 日本|62|5.1|19 # cleanip 62 C · 5.1 MB/s
+- name: 日本|62|5.1|16 # cleanip 62 C · 5.1 MB/s
   type: hysteria2
   server: tk-006.xiaoxiaobujidao.xyz
   port: 443
   password: ff664ac3-e1e8-4d3a-aa47-b76b89a1930e
   sni: tk-006.xiaoxiaobujidao.xyz
-- name: 马来西亚|31|4.6|20 # cleanip 31 D · 4.6 MB/s
+- name: 德国|63|4.9|17 # cleanip 63 C · 4.9 MB/s
+  type: anytls
+  server: de004.fjolskylduoryggisverndar.com
+  port: 443
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true
+- name: 西班牙|46|4.6|18 # cleanip 46 C · 4.6 MB/s
+  type: vless
+  server: 164.5.225.105
+  port: 443
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU
+    short-id: a682bd9b1dc20feb
+  servername: 035677g.es10.nodegate.club
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: fd7b2ebfdde7
+- name: 马来西亚|31|4.6|19 # cleanip 31 D · 4.6 MB/s
   type: ss
   server: 47.250.88.209
   port: 443
   cipher: aes-256-cfb
   password: amazonskr05
   udp: true
-- name: 日本|65|4.3|21 # cleanip 65 C · 4.3 MB/s
-  type: vless
-  server: 104.18.32.1
-  port: 443
-  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
-  udp: true
-  tls: true
-  servername: vless.kingdudu.top
-  network: ws
-  ws-opts:
-    path: /vless-cf-ws
-    headers:
-      Host: vless.kingdudu.top
-- name: 日本|26|4.3|22 # cleanip 26 D · 4.3 MB/s
+- name: 日本|26|4.3|20 # cleanip 26 D · 4.3 MB/s
   type: socks5
   server: 103.248.150.66
   port: 42000
   udp: true
   username: paZFN3JA
   password: EGJDy5Kg
-- name: 台湾|95|3.9|23 # cleanip 95 A+ · 3.9 MB/s
+- name: 德国|31|4.1|21 # cleanip 31 D · 4.1 MB/s
+  type: vless
+  server: 109.224.231.4
+  port: 443
+  uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
+  udp: true
+  tls: true
+  servername: wallweb-dd2e-69e6-ilg7rc.cranl.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb-dd2e-69e6-ilg7rc.cranl.net
+- name: 台湾|98|3.9|22 # cleanip 98 A+ · 3.9 MB/s
   type: anytls
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -261,14 +252,14 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 新加坡|13|3.8|24 # cleanip 13 F · 3.8 MB/s
+- name: 新加坡|13|3.8|23 # cleanip 13 F · 3.8 MB/s
   type: socks5
   server: 66.80.2.252
   port: 62000
   udp: true
   username: usereb7d
   password: c0a34a
-- name: 日本|67|3.7|25 # cleanip 67 B · 3.7 MB/s
+- name: 日本|67|3.7|24 # cleanip 67 B · 3.7 MB/s
   type: vless
   server: 64.110.117.244
   port: 443
@@ -278,14 +269,14 @@ proxies:
   tls: true
   servername: oracle.hdgame.top
   client-fingerprint: chrome
-- name: 日本|46|3.7|26 # cleanip 46 C · 3.7 MB/s
+- name: 日本|46|3.7|25 # cleanip 46 C · 3.7 MB/s
   type: socks5
   server: 103.248.150.166
   port: 42000
   udp: true
   username: x0dM1dTw
   password: ZWCdC3C1
-- name: 立陶宛|51|3.6|27 # cleanip 51 C · 3.6 MB/s
+- name: 立陶宛|51|3.6|26 # cleanip 51 C · 3.6 MB/s
   type: vless
   server: 13.141.36.121
   port: 443
@@ -297,6 +288,20 @@ proxies:
     short-id: 0b7a02ad3ef5b4e3
   servername: bdc5a0t.lt1.h1clayd.click
   client-fingerprint: firefox
+- name: 德国|31|3.5|27 # cleanip 31 D · 3.5 MB/s
+  type: vless
+  server: 109.224.231.4
+  port: 443
+  uuid: 3e0d1767-7d1b-49ca-80b1-134926d6aaac
+  udp: true
+  tls: true
+  servername: wallweb-c24d-3e0d-2uwfg2.cranl.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb-c24d-3e0d-2uwfg2.cranl.net
 - name: 越南|76|3.5|28 # cleanip 76 B · 3.5 MB/s
   type: socks5
   server: 221.133.22.195
@@ -311,52 +316,59 @@ proxies:
   udp: true
   username: route164JIa2CBPxfy
   password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 泰国|20|3.2|30 # cleanip 20 F · 3.2 MB/s
-  type: socks5
-  server: 103.14.164.30
-  port: 42000
-  udp: true
-  username: route164JIa2CBPxfy
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 菲律宾|26|3.2|31 # cleanip 26 D · 3.2 MB/s
+- name: 菲律宾|26|3.2|30 # cleanip 26 D · 3.2 MB/s
   type: socks5
   server: 103.18.230.167
   port: 42000
   udp: true
   username: upnti4lz
   password: 1ivrel5u
+- name: 荷兰|62|3.2|31 # cleanip 62 C · 3.2 MB/s
+  type: hysteria2
+  server: nl.angelinavpn.com
+  port: 14443
+  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+  sni: top8hs.online
+- name: 日本|20|3.2|32 # cleanip 20 F · 3.2 MB/s
+  type: socks5
+  server: 103.248.150.50
+  port: 42000
+  udp: true
+  username: paZFN3JA
+  password: EGJDy5Kg
 proxy-groups:
   - name: Fast
     type: select
     proxies:
-      - 美国|67|33.9|01
-      - 美国|67|33.6|02
-      - 美国|67|28.2|03
-      - 美国|67|27.0|04
+      - 美国|66|33.9|01
+      - 美国|66|33.6|02
+      - 美国|66|28.2|03
+      - 美国|66|27.0|04
       - 美国|72|21.6|05
       - 美国|62|21.3|06
-      - 美国|67|21.2|07
+      - 美国|66|21.2|07
       - 香港|72|14.7|08
       - 美国|53|14.5|09
       - 香港|95|12.1|10
       - 越南|76|11.1|11
       - 荷兰|30|9.0|12
-      - 美国|20|7.7|13
-      - 法国|73|7.2|14
-      - 法国|63|5.8|15
-      - 意大利|17|5.8|16
-      - 美国|78|5.4|17
-      - 瑞典|72|5.1|18
-      - 日本|62|5.1|19
-      - 马来西亚|31|4.6|20
-      - 日本|65|4.3|21
-      - 日本|26|4.3|22
-      - 台湾|95|3.9|23
-      - 新加坡|13|3.8|24
-      - 日本|67|3.7|25
-      - 日本|46|3.7|26
-      - 立陶宛|51|3.6|27
+      - 法国|73|7.2|13
+      - 法国|63|5.8|14
+      - 美国|79|5.4|15
+      - 日本|62|5.1|16
+      - 德国|63|4.9|17
+      - 西班牙|46|4.6|18
+      - 马来西亚|31|4.6|19
+      - 日本|26|4.3|20
+      - 德国|31|4.1|21
+      - 台湾|98|3.9|22
+      - 新加坡|13|3.8|23
+      - 日本|67|3.7|24
+      - 日本|46|3.7|25
+      - 立陶宛|51|3.6|26
+      - 德国|31|3.5|27
       - 越南|76|3.5|28
       - 泰国|71|3.3|29
-      - 泰国|20|3.2|30
-      - 菲律宾|26|3.2|31
+      - 菲律宾|26|3.2|30
+      - 荷兰|62|3.2|31
+      - 日本|20|3.2|32
