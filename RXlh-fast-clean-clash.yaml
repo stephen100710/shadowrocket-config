@@ -1,0 +1,373 @@
+# RXlh-fast-clean-clash.yaml - 干净节点订阅的 Clash Meta 完整版
+# 节点与 RXlh-fast-clean.yaml 完全相同,由它生成;每轮干净订阅更新时同步重新生成,两个文件一起推
+# 需要 Clash Meta(mihomo):节点里有 hysteria2 和 anytls,原版 Clash 认不出
+# 规则:国内直连(GEOIP CN + 局域网/私有地址),其余走 Fast 分组
+# 订阅链接: https://raw.githubusercontent.com/stephen100710/shadowrocket-config/main/RXlh-fast-clean-clash.yaml
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+dns:
+  enable: true
+  listen: 0.0.0.0:53
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - '*.lan'
+    - '*.local'
+    - '*.localhost'
+    - '*.home'
+    - '*.internal'
+    - '*.invalid'
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  fallback:
+    - https://dns.google/dns-query
+    - https://1.1.1.1/dns-query
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+    ipcidr:
+      - 240.0.0.0/4
+
+proxies:
+- name: 美国|67|33.9|01 # cleanip 67 B · 33.9 MB/s
+  type: http
+  server: 172.64.69.89
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 美国|67|33.6|02 # cleanip 67 B · 33.6 MB/s
+  type: http
+  server: 172.64.69.89
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 美国|67|28.2|03 # cleanip 67 B · 28.2 MB/s
+  type: http
+  server: 172.64.68.89
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 美国|67|27.0|04 # cleanip 67 B · 27.0 MB/s
+  type: http
+  server: 172.64.68.89
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 美国|72|21.6|05 # cleanip 72 B · 21.6 MB/s
+  type: anytls
+  server: 104.223.109.230
+  port: 35001
+  password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
+  udp: true
+  sni: bing.com
+  skip-cert-verify: true
+- name: 美国|67|21.2|06 # cleanip 67 B · 21.2 MB/s
+  type: http
+  server: 172.64.68.89
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 美国|53|14.5|07 # cleanip 53 C · 14.5 MB/s
+  type: socks5
+  server: disp.oxylabs.io
+  port: 8001
+  udp: true
+  username: user-disp_7bfce1e5
+  password: Elysia20009=
+- name: 香港|37|12.1|08 # cleanip 37 D · 12.1 MB/s
+  type: anytls
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- name: 越南|76|11.1|09 # cleanip 76 B · 11.1 MB/s
+  type: socks5
+  server: 221.133.22.195
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+- name: 美国|77|10.3|10 # cleanip 77 B · 10.3 MB/s
+  type: vless
+  server: rak.hdgame.top
+  port: 8443
+  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: rak.hdgame.top
+  client-fingerprint: chrome
+- name: 美国|77|9.6|11 # cleanip 77 B · 9.6 MB/s
+  type: vmess
+  server: rak.hdgame.top
+  port: 2053
+  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: rak.hdgame.top
+  network: ws
+  ws-opts:
+    path: /vmess
+    headers:
+      Host: rak.hdgame.top
+- name: 美国|63|9.4|12 # cleanip 63 C · 9.4 MB/s
+  type: vless
+  server: u88s.trx166.com
+  port: 443
+  uuid: 23023471-fac2-4ed0-b2d0-7bd3c7d175ad
+  udp: true
+  tls: true
+  servername: u88s.trx166.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: u88s.trx166.com
+- name: 荷兰|30|9.0|13 # cleanip 30 D · 9.0 MB/s
+  type: vless
+  server: nl2.nfnpx.online
+  port: 443
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+    short-id: 76fcb5564b425e62
+  servername: nl2.nfnpx.online
+  client-fingerprint: firefox
+- name: 美国|35|7.7|14 # cleanip 35 D · 7.7 MB/s
+  type: vless
+  server: 104.224.47.81
+  port: 443
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
+- name: 法国|73|7.2|15 # cleanip 73 B · 7.2 MB/s
+  type: vless
+  server: fr3.starmy.store
+  port: 443
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  servername: fr3.starmy.store
+  client-fingerprint: chrome
+- name: 瑞典|21|5.8|16 # cleanip 21 D · 5.8 MB/s
+  type: vless
+  server: 94.185.83.38
+  port: 443
+  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  servername: key-master-saver.com
+  client-fingerprint: chrome
+- name: 波兰|61|5.6|17 # cleanip 61 C · 5.6 MB/s
+  type: vless
+  server: d6ae3ft.pl4.nodegate.club
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0
+    short-id: 187fa174c9540a27
+  servername: d6ae3ft.pl4.nodegate.club
+  client-fingerprint: firefox
+- name: 瑞典|32|5.1|18 # cleanip 32 D · 5.1 MB/s
+  type: vless
+  server: f1a8d9g.se5.hopnode.icu
+  port: 443
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: 69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg
+    short-id: 4a77484861415543
+  servername: f1a8d9g.se5.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5cf02f416c89
+- name: 荷兰|21|4.4|19 # cleanip 21 D · 4.4 MB/s
+  type: vless
+  server: 94.228.222.89
+  port: 443
+  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  servername: key-master-saver.com
+  client-fingerprint: chrome
+- name: 日本|65|4.3|20 # cleanip 65 C · 4.3 MB/s
+  type: vless
+  server: 104.18.32.1
+  port: 443
+  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
+  udp: true
+  tls: true
+  servername: vless.kingdudu.top
+  network: ws
+  ws-opts:
+    path: /vless-cf-ws
+    headers:
+      Host: vless.kingdudu.top
+- name: 日本|46|4.3|21 # cleanip 46 C · 4.3 MB/s
+  type: socks5
+  server: 103.248.150.66
+  port: 42000
+  udp: true
+  username: paZFN3JA
+  password: EGJDy5Kg
+- name: 芬兰|11|4.1|22 # cleanip 11 F · 4.1 MB/s
+  type: hysteria2
+  server: 138.124.241.81
+  port: 443
+  password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
+  sni: media.embrofree.org
+- name: 台湾|97|3.9|23 # cleanip 97 A+ · 3.9 MB/s
+  type: anytls
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 新加坡|14|3.8|24 # cleanip 14 F · 3.8 MB/s
+  type: socks5
+  server: 66.80.2.252
+  port: 62000
+  udp: true
+  username: usereb7d
+  password: c0a34a
+- name: 日本|46|3.7|25 # cleanip 46 C · 3.7 MB/s
+  type: socks5
+  server: 103.248.150.166
+  port: 42000
+  udp: true
+  username: x0dM1dTw
+  password: ZWCdC3C1
+- name: 日本|67|3.7|26 # cleanip 67 B · 3.7 MB/s
+  type: vless
+  server: 64.110.117.244
+  port: 443
+  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: oracle.hdgame.top
+  client-fingerprint: chrome
+- name: 立陶宛|51|3.6|27 # cleanip 51 C · 3.6 MB/s
+  type: vless
+  server: 13.141.36.121
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  servername: bdc5a0t.lt1.h1clayd.click
+  client-fingerprint: firefox
+- name: 泰国|49|3.3|28 # cleanip 49 C · 3.3 MB/s
+  type: socks5
+  server: 103.14.164.126
+  port: 42000
+  udp: true
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+- name: 菲律宾|61|3.2|29 # cleanip 61 C · 3.2 MB/s
+  type: socks5
+  server: 103.18.230.167
+  port: 42000
+  udp: true
+  username: upnti4lz
+  password: 1ivrel5u
+- name: 台湾|61|3.2|30 # cleanip 61 C · 3.2 MB/s
+  type: vless
+  server: ddixx-1dd1.dankenet.help
+  port: 16895
+  uuid: 82febe8f-7b35-4890-bf1a-b2ce87b87125
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: WJzpV_gWmHcWPcnCOZcUiVqameKQZKprSonfDFT4gDw
+    short-id: b1a82dc6
+  servername: www.lamer.com.sg
+  client-fingerprint: chrome
+
+proxy-groups:
+  - name: Fast
+    type: select
+    proxies:
+      - 美国|67|33.9|01
+      - 美国|67|33.6|02
+      - 美国|67|28.2|03
+      - 美国|67|27.0|04
+      - 美国|72|21.6|05
+      - 美国|67|21.2|06
+      - 美国|53|14.5|07
+      - 香港|37|12.1|08
+      - 越南|76|11.1|09
+      - 美国|77|10.3|10
+      - 美国|77|9.6|11
+      - 美国|63|9.4|12
+      - 荷兰|30|9.0|13
+      - 美国|35|7.7|14
+      - 法国|73|7.2|15
+      - 瑞典|21|5.8|16
+      - 波兰|61|5.6|17
+      - 瑞典|32|5.1|18
+      - 荷兰|21|4.4|19
+      - 日本|65|4.3|20
+      - 日本|46|4.3|21
+      - 芬兰|11|4.1|22
+      - 台湾|97|3.9|23
+      - 新加坡|14|3.8|24
+      - 日本|46|3.7|25
+      - 日本|67|3.7|26
+      - 立陶宛|51|3.6|27
+      - 泰国|49|3.3|28
+      - 菲律宾|61|3.2|29
+      - 台湾|61|3.2|30
+
+rules:
+  - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+  - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+  - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+  - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
+  - MATCH,Fast
