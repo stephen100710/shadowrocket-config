@@ -80,13 +80,70 @@ proxies:
   sni: px.ads.linkedin.com
   tls: true
   type: anytls
-- name: 美国|79|06 # cleanip 79 B
+- name: 英国|90|06 # cleanip 90 A
+  type: hysteria2
+  server: 45.139.196.56
+  port: 443
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  sni: edge1.oneokser.com
+  alpn:
+  - h3
+- name: 美国|79|07 # cleanip 79 B
   type: vless
   server: xinxuanx.duckdns.org
   port: 58
   uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
   udp: true
-- name: 法国|73|07 # cleanip 73 B
+- name: 美国|79|08 # cleanip 79 B
+  type: vless
+  server: portal-usa.peregrine-sub.net
+  port: 25037
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: portal-usa.peregrine-sub.net
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw
+    short-id: c25cd373738c2b47
+- name: 德国|75|09 # cleanip 75 B
+  type: vmess
+  server: 91.107.169.224
+  port: 80
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    v2ray-http-upgrade: true
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.dns-look.space.
+- name: 新加坡|74|10 # cleanip 74 B
+  type: vless
+  server: 188.114.99.137
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+- name: 新加坡|74|11 # cleanip 74 B
+  type: vless
+  server: support.zoom.us
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+- name: 法国|73|12 # cleanip 73 B
   type: vless
   server: fr3.starmy.store
   port: 443
@@ -99,7 +156,7 @@ proxies:
     short-id: ee91aef543760cea
   servername: fr3.starmy.store
   client-fingerprint: chrome
-- name: 瑞士|73|08 # cleanip 73 B
+- name: 瑞士|73|13 # cleanip 73 B
   client-fingerprint: firefox
   port: 443
   reality-opts:
@@ -111,7 +168,7 @@ proxies:
   type: vless
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: 法国|73|09 # cleanip 73 B
+- name: 法国|73|14 # cleanip 73 B
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   port: 443
@@ -126,7 +183,7 @@ proxies:
   type: vless
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 英国|73|10 # cleanip 73 B
+- name: 英国|73|15 # cleanip 73 B
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: gb002.fjolskylduoryggisverndar.com
@@ -134,7 +191,7 @@ proxies:
   sni: gb002.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 英国|73|11 # cleanip 73 B
+- name: 英国|73|16 # cleanip 73 B
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: gb011.fjolskylduoryggisverndar.com
@@ -142,7 +199,7 @@ proxies:
   sni: gb011.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 美国|73|12 # cleanip 73 B
+- name: 美国|73|17 # cleanip 73 B
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: us014.fjolskylduoryggisverndar.com
@@ -150,7 +207,40 @@ proxies:
   sni: us014.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 美国|72|13 # cleanip 72 B
+- name: 美国|73|18 # cleanip 73 B
+  type: hysteria2
+  server: starlink-ft.251313.xyz
+  port: 443
+  password: https://xship.best
+  sni: xship.top
+  skip-cert-verify: true
+- name: 美国|73|19 # cleanip 73 B
+  type: vless
+  server: 15.204.97.219
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: 美国|73|20 # cleanip 73 B
+  type: vless
+  server: 8cc3e3t.us12.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 8cc3e3t.us12.safetunn.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+- name: 美国|72|21 # cleanip 72 B
   type: anytls
   server: 104.223.109.230
   port: 35001
@@ -158,14 +248,14 @@ proxies:
   udp: true
   sni: bing.com
   skip-cert-verify: true
-- name: 美国|72|14 # cleanip 72 B
+- name: 美国|72|22 # cleanip 72 B
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.143.169
   type: ss
   udp: true
-- name: 美国|72|15 # cleanip 72 B
+- name: 美国|72|23 # cleanip 72 B
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
@@ -174,14 +264,32 @@ proxies:
   tls: false
   type: ss
   udp: true
-- name: 泰国|71|16 # cleanip 71 B
+- name: 罗马尼亚|72|24 # cleanip 72 B
+  type: ss
+  server: 82.152.132.211
+  port: 8044
+  cipher: chacha20-ietf-poly1305
+  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
+  udp: true
+- name: 泰国|72|25 # cleanip 72 B
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
+  udp: true
+  network: ws
+  ws-opts:
+    path: /atm
+    headers:
+      Host: d3saayob5cvi7l.cloudfront.net
+- name: 泰国|71|26 # cleanip 71 B
   type: socks5
   server: 103.14.164.126
   port: 42000
   udp: true
   username: route164JIa2CBPxfy
   password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 挪威|71|17 # cleanip 71 B
+- name: 挪威|71|27 # cleanip 71 B
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   port: 443
@@ -196,7 +304,7 @@ proxies:
   type: vless
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 瑞典|71|18 # cleanip 71 B
+- name: 瑞典|71|28 # cleanip 71 B
   client-fingerprint: firefox
   port: 443
   reality-opts:
@@ -210,7 +318,7 @@ proxies:
   type: vless
   udp: true
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- name: 新加坡|71|19 # cleanip 71 B
+- name: 新加坡|71|29 # cleanip 71 B
   client-fingerprint: safari
   flow: xtls-rprx-vision
   port: 443
@@ -225,100 +333,21 @@ proxies:
   type: vless
   udp: true
   uuid: 93e7a613-4c5a-432f-82c1-032535311a2a
-- name: 德国|69|20 # cleanip 69 B
-  client-fingerprint: chrome
-  network: ws
-  port: 2083
-  server: 104.17.145.145
-  servername: site.check-looks.space
-  skip-cert-verify: false
-  tfo: false
-  tls: true
+- name: 德国|71|30 # cleanip 71 B
   type: vless
+  server: 45.86.158.205
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-- name: 德国|69|21 # cleanip 69 B
-  client-fingerprint: chrome
-  network: ws
-  port: 2083
-  server: 162.159.152.118
-  servername: site.check-looks.space
-  skip-cert-verify: false
-  tfo: false
   tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-    path: /
-- name: 美国|68|22 # cleanip 68 B
-  password: pxcq0elxyl75
-  port: 44445
-  server: brd.superproxy.io
-  tls: true
-  type: http
-  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-178.171.7.219
-- name: 美国|68|23 # cleanip 68 B
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us010.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: us010.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 日本|67|24 # cleanip 67 B
-  type: vless
-  server: 64.110.117.244
-  port: 443
-  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: oracle.hdgame.top
-  client-fingerprint: chrome
-- name: 巴西|65|25 # cleanip 65 C
-  port: 443
-  server: 134.65.17.77
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 美国|64|26 # cleanip 64 C
-  type: http
-  server: 172.64.69.89
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 美国|64|27 # cleanip 64 C
-  type: http
-  server: 172.64.68.89
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 德国|63|28 # cleanip 63 C
-  type: anytls
-  server: de004.fjolskylduoryggisverndar.com
-  port: 443
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  udp: true
-- name: 日本|62|29 # cleanip 62 C
-  type: hysteria2
-  server: tk-006.xiaoxiaobujidao.xyz
-  port: 443
-  password: ff664ac3-e1e8-4d3a-aa47-b76b89a1930e
-  sni: tk-006.xiaoxiaobujidao.xyz
-- name: 荷兰|62|30 # cleanip 62 C
-  type: hysteria2
-  server: nl.angelinavpn.com
-  port: 14443
-  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
-  sni: top8hs.online
+  servername: c624e4g.de22.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg
+    short-id: c65dcdc7948e0259
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 475640fa45ba
 proxy-groups:
 - name: Fast
   type: select
@@ -328,31 +357,31 @@ proxy-groups:
   - 香港|97|03
   - 台湾|94|04
   - 台湾|94|05
-  - 美国|79|06
-  - 法国|73|07
-  - 瑞士|73|08
-  - 法国|73|09
-  - 英国|73|10
-  - 英国|73|11
-  - 美国|73|12
-  - 美国|72|13
-  - 美国|72|14
-  - 美国|72|15
-  - 泰国|71|16
-  - 挪威|71|17
-  - 瑞典|71|18
-  - 新加坡|71|19
-  - 德国|69|20
-  - 德国|69|21
-  - 美国|68|22
-  - 美国|68|23
-  - 日本|67|24
-  - 巴西|65|25
-  - 美国|64|26
-  - 美国|64|27
-  - 德国|63|28
-  - 日本|62|29
-  - 荷兰|62|30
+  - 英国|90|06
+  - 美国|79|07
+  - 美国|79|08
+  - 德国|75|09
+  - 新加坡|74|10
+  - 新加坡|74|11
+  - 法国|73|12
+  - 瑞士|73|13
+  - 法国|73|14
+  - 英国|73|15
+  - 英国|73|16
+  - 美国|73|17
+  - 美国|73|18
+  - 美国|73|19
+  - 美国|73|20
+  - 美国|72|21
+  - 美国|72|22
+  - 美国|72|23
+  - 罗马尼亚|72|24
+  - 泰国|72|25
+  - 泰国|71|26
+  - 挪威|71|27
+  - 瑞典|71|28
+  - 新加坡|71|29
+  - 德国|71|30
 
 rules:
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
@@ -361,4 +390,5 @@ rules:
   - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
   - GEOIP,CN,DIRECT
   - MATCH,Fast
+
 
