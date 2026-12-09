@@ -1,76 +1,5 @@
-# RXlh-fast-clean.yaml - 干净节点订阅 (Clash 格式,小火箭可直接订阅)
-# 筛选标准:走节点能打开 https://www.google.com/search?q=q,且下载速度 > 3 MB/s;cleanip.io 评分只测来命名,不再过滤
-# 评分测试 2026-11-23 21:34/21:57;速度测试 2026-11-23 22:50,每节点 5 秒上限
-# 共 30 个节点
-# 2026-11-23 23:30 新订阅 MIJQvT8 共 85 个节点,2 个三项全过;日本与已有日本 01 同节点(103.248.150.50:42000)重复,未重复加
-# 2026-11-24 14:16 GitHub 订阅 zhuhaiuk/free-nodes 共 33 个节点,4 个三项全过;US - zhuhai.uk 05 (172.64.69.89:443)与已有美国节点重复,未重复加
-# 节点命名:地区|评分|编号;地区为 cleanip 实测出口国家;编号按分数从高到低 01-30(本轮不写速度)
-# 注意:原名英国 05 实测出口是墨西哥,已按实测命名为墨西哥|62|3.7|29
-# 2026-11-24 14:41 按新门槛(连通+速度,不再筛 60 分)把上次测试里评分不够但达标的 13 个节点加进来
-# 2026-11-24 14:53 推前用 Google 搜索链接复测 30 个节点,21 个通、9 个不通(Google 返回 429 或 TLS 报错,不是节点死了,之前 delay 测试都通);删掉:香港|95|7.4|08、香港|62|4.5|16、俄罗斯|20|4.4|17、俄罗斯|20|4.3|18、俄罗斯|20|4.2|19、日本|63|4.0|21、芬兰|65|3.7|24、俄罗斯|20|3.3|27、新加坡|68|3.2|29
-# 2026-11-24 18:34 新订阅 app.sublink.works/x/0nc2pOb 共 37 个节点,连通 8、速度 3MB/s 以上 6、两关都过 6 个,全是新节点;4 个名义西班牙节点实测出口是意大利(80.174.118.x)、名义以色列节点实测出口是泰国,已按实测命名;推之前按新 skill 用 Google 搜索链接复测全部节点连通性
-# 2026-11-24 19:46 新订阅 zhuhai.uk/subs/TG-@dns68 共 112 个节点,连通 42、速度 3MB/s 以上 22、两关都过 22 个;6 个是重复(202.50.253.90/.99/.63、新加坡 vmess),订阅里 202.50.253.27 和 202.50.253.45 各出现两次、只加一次;新加 14 个;名义德国 vmess 节点实测出口是美国、名义西班牙/意大利 ss 节点实测出口都是意大利(80.174.118.x),已按实测命名;推之前按新 skill 用 Google 搜索链接复测全部节点连通性
-# 2026-11-24 20:04 推前用 Google 搜索链接复测 41 个节点,37 个通、4 个不通(3 个 Google 返回 429、1 个 TLS 报错);删掉:意大利|17|4.8|18、意大利|16|4.7|21、美国|68|3.9|29、意大利|16|3.2|39
-# 2026-11-25 15:02 新订阅 Pawdroid/Free-servers 共 11 个节点,连通 4、速度 3MB/s 以上 3、两关都过 3 个;其中 2 个是重复(202.50.253.72/.18 已在列表里),新加 1 个:瑞典|18|3.8(名义罗马尼亚,实测出口是瑞典 31.76.3.6);推之前按新 skill 用 Google 搜索链接复测全部节点连通性
-# 2026-11-25 15:12 推前用 Google 搜索链接复测 38 个节点,31 个通、7 个不通(基本是 SSL 报错);7 个单独再测一次还是全不通,确认删掉:新加坡|68|66.2|01、日本|62|12.4|08、荷兰|20|4.1|25、韩国|63|3.6|30、香港|72|3.4|31、美国|68|3.3|34、美国|71|3.0|38;5 个 vmess 节点这次全挂,列表里已没有 vmess 和 hysteria2 节点
-# 2026-11-25 16:11 新订阅 0xRadikal/Free-v2ray-Configs top100.txt 共 100 个节点(ss 36、vmess 30、vless 18、trojan 16),连通 61、速度 3MB/s 以上 77、两关都过 55 个,全是新节点(0 个重复);最快 53.2MB/s
-# 2026-11-25 18:11 新订阅 chengaopan/AutoMergePublicNodes snippets/nodes.yml:101 个节点(ss 70、trojan 19、vmess 12)，连通 45、速度 3MB/s 以上 44、两关都过 32 个，全是 ss、全部新节点；评分普遍很低（31 个 F、只有 1 个 46 分 C），按新门槛（连通+速度）照样进；合并后 62 个节点
-# 2026-11-25 18:27 推前复测 62 个：56 通、6 不通（删掉 美国|69|8.1|22、加拿大|0|7.9|25、英国|19|7.8|26、法国|0|7.4|32、荷兰|0|7.4|33、日本|0|5.1|55）；再按评分取前 30（cutoff 20 分，评分相同快的优先），新进 3 个：英国|46|6.5、意大利|20|7.3、意大利|20|7.2
-# 2026-11-25 16:36 推前用 Google 搜索链接复测 86 个节点,70 个通、16 个不通(基本是 Google 429);再按新 skill 取评分前 30 个(评分相同快的优先,cutoff 20 分):删掉复测不通的 16 个(最快的 53.2 那个也在内)和评分不够的 40 个,最终 30 个节点
-# 2026-11-26 01:44 新订阅 app.sublink.works/x/wYI9eUh 共 134 个节点(vless 68、ss 43、trojan 10、socks 6、vmess 4、wireguard 2、anytls 1)，连通 29、速度 3MB/s 以上 14、两关都过 13 个;其中 5 个与已有节点重复(202.50.253.99/.90、109.66.136.35、rtifgjdr anytls)，13 个过关里 5 个是同服务器重复(202.50.253.27/.45/.63 各出现多次)，实际新加 8 个;名义美国的 06/07/08/10 实测出口是意大利(80.174.118.x)，名义香港 03 实测出口是日本(152.69.201.112)，已按实测命名
-# 2026-11-26 02:00 推前复测 38 个:30 通、5 不通、3 超时;第二遍复测 8 个不通/超时的,2 个恢复(美国|68|16.2|16、美国|42|10.7|20),6 个两次都不通删掉:美国|42|45.9|01、美国|21|23.1|12、美国|20|14.9|17、美国|20|8.9|21、美国|20|7.4|23、日本|36|4.1|34(新加 vless)
-# 2026-11-26 02:00 再按评分取前 30(cutoff 17 分,评分相同快的优先):删掉意大利|10|4.1|35、意大利|8|7.2|27(两个都是新加的);最终新进 5 个:意大利|20|7.3、意大利|18|7.2、意大利|17|7.0、意大利|18|6.3、日本|61|4.3
-# 2026-11-26 14:02 新订阅 app.sublink.works/x/ZmuuFPi 共 38 个节点(socks 12、vless 11、ss 6、vmess 4、wireguard 3、anytls 1、hysteria2 1)，连通 20、速度 3MB/s 以上 8、两关都过 8 个;其中 6 个与已有节点重复(rtifgjdr anytls、202.50.253.63/.99/.90/.72、109.66.136.35)，32 个新节点分两批测(14+17)，新加 8 个;名义希腊 01 实测出口是英国(46.20.105.110)，名义希腊 02/西班牙 06 实测出口是意大利(80.174.118.x)，已按实测命名;本轮 4 个 CSV 在 Colab 下载未捕获，以逐行读盘为准
-# 2026-11-26 15:46 推前复测 38 个:36 通、2 不通、0 超时;第二遍复测 2 个不通的,都还是不通删掉:加拿大|20|22.2|12(两次都是 Google 429)、德国|75|4.1|33(新加 vless,第一次 SSL 报错、第二次超时)
-# 2026-11-26 15:46 再按评分取前 30(cutoff 20 分,评分相同快的优先):删掉意大利|18|7.2|24、意大利|18|6.3|27、意大利|17|7.0|25、英国|13|4.9|31(新加 hysteria2)、意大利|10|5.6|28(新加)、意大利|4|5.6|29(新加);最终新进 4 个:美国|20|34.1、美国|20|17.9、日本|33|3.3、日本|63|3.3
-# 2026-11-26 18:35 核对纠错:复测任务印出的速度表曾把美国 04 印成 1.000(cachefly),与首轮汇报 17.850 不符;第三次重印同一文件仍是 17.850,且文件 751 字节与 17.850 版+回车换行完全吻合、与 1.000 版不符,以 17.850 为准,美国 04 保留
-# 2026-11-27 Colab 复测 (mihomo v1.19.34, 580.96s, 登录 stephen100710@gmail.com):新订阅 98 个节点,连通 17、速度>3MB/s 5、两关都过 5;去重后新加 1 个(见下),其余 2 个两关都过的节点因无有效 cleanip 评分暂缓(见下)
-# 去重: N33 与 N45 是同一节点(ss 202.50.253.45:19999,同密码),只留更快的 N33; N34 与干净订阅 墨西哥|62|3.7|27 同服务器端口账号,不是新节点,跳过
-# 暂缓未并入: N21-hysteria2 7.9MB/s (Cachefly) - Colab 表里 exit_ip 与 country 为空,无有效 cleanip 评分,无法按地区|评分|速度命名,不编造; N33-ss 7.7MB/s (Cachefly,出口 80.174.118.38 意大利) - cleanip_score 为空,无有效评分,暂缓;两者均已通过连通+速度两关,补测 cleanip 后可并入
-# cleanip 评分说明: Colab 表里 cleanip_score 列的三位数是已知错误正则(读到嵌入 JSON 的 score 字段),不是真评分,已弃用; N14 的 55 是 Box 轮次从 cleanip.io 渲染页实测,出口 IP 51.194.118.38 与 Colab 实测出口一致,故采用
-# 复测 30 个干净节点:保留 20、删除 10(两次都不通): 美国|32|35.0|03 (ss 302 两次)、美国|20|34.1|04 (vmess 000 两次)、美国|20|17.9|13 (vmess 000 两次)、泰国|62|7.9|19 (socks5 302 两次)、意大利|20|7.3|20、意大利|20|7.3|21、意大利|20|7.2|22 (ss 302 两次)、英国|46|6.5|23 (ss 302 两次)、日本|33|3.3|29、日本|63|3.3|30 (vmess 000 两次); 302 为地区重定向,按规则不算连通
-# 最终 21 个节点(20 保留 + 1 新加荷兰|55|8.3),不足 30 全留,按速度重排编号;最快 美国|20|42.5|01;速度为 Colab 出口实测,非手机实测; Box 轮次文件 RXlh-fast-clean-new.yaml 已作废,勿推
-# 2026-11-27 12:41-12:55 Colab 补测 cleanip (mihomo 单节点配置,渲染 cleanip.io 页面;嵌入式 JSON 里的 score 字段为错误读数,未用)
-# N33-ss 202.50.253.45:19999, Colab 速度 7.7MB/s Cachefly,出口 80.174.118.38 意大利米兰(AS30088 GTHost),cleanip 总分 4/100 F 级(报告 2026/11/20 09:24),按实测命名 意大利|4|7.7|17 并入;原 Google 连通为 200,未报告复测失败
-# N21-hysteria2 128.254.186.190:13337, Colab 速度 7.9MB/s,出口现测 46.20.105.110,cleanip 总分 8/100 F 级(报告 2026/11/25 18:54),但地区有歧义(Cloudflare trace 称 DE,cleanip 称 UK 英格兰伦敦 AS219284,注册与位置不符;另一 IP 46.20.105.30 的 71 分属该 IP,不得挪用);且 12:48-12:50 复测 Google 连续 3 次 302,原轮次为 200,按只认 200 的规则本次不算连通,故 N21 不并入
-# 用户说直接推 23 个,但按上述实测 23 个不成立:22 个是本轮干净可推数(N21 排除,N45 与 N33 同节点已去重,N34 与干净订阅墨西哥节点同账号已跳过)
-# 最终 22 个节点(20 保留 + 荷兰|55|8.3 + 意大利|4|7.7),不足 30 全留,按速度重排编号;最快 美国|20|42.5|01;速度为 Colab 出口实测,非手机实测;已推 GitHub 2026-11-27 (ea1026d6)
-# 2026-11-28 18:10 新订阅 snakem982/proxypool source/v2ray-2.txt 共 61 个节点(vless 40、trojan 8、ss 7、vmess 4、hysteria2 2)，连通 8、速度 3MB/s 以上 6、两关都过 6 个;1 个与已有节点重复(意大利 | ITA (6) = ss 202.50.253.45:19999 已在列表里)，新加 6 个:英国|8|6.5(hysteria2,出口 GB)、意大利|20|8.1、意大利|18|8.1×2、意大利|10|8.0、意大利|16|8.0(5 个 ss 202.50.253.x:19999,出口都是意大利 80.174.118.x);5 个新加意大利节点出口同段、服务器不同;本轮 CSV 未下载成功，以 Colab 逐行读盘为准
-# 2026-11-28 18:34 推前复测第一遍 28 个:21 通、7 不通(5 个 SSL、2 个 Google 429);6 个新加节点第一遍全部通过
-# 2026-11-28 18:48 推前复测第二遍 7 个:荷兰|55|8.3 恢复(773ms,评分 10 F,出口 51.194.118.38);6 个两次都不通删掉:美国|20|42.5|01、美国|20|41.5|02(最快的两个,SSL)、美国|68|16.2|12、美国|42|10.7|15、印度尼西亚|88|5.0|24(429)、香港|92|3.4|28;最终 22 个,不足 30 全留,按速度重排编号;最快 美国|69|33.9|01
-# 2026-11-28 18:48 CSV 核对:proxypool13-scores.csv、proxypool13-speed.csv 两次重印一致,本地重建字节数与 Colab 原文件吻合(2772/2443);retest13-scores.csv 重建后差 1 字节,第二遍重印确认是台湾|67|3.9|26 评分等级为 A+(非 A),已修正,字节数吻合(1568);retest13b-scores.csv 345 字节吻合
-# 2026-12-05 21:11 新订阅 pastee.dev/r/IaXzDn63/0 (zhuhai.uk) 共 190 个节点,连通 164、速度>3MB/s 48、两关都过 48;去重:7 个已在干净订阅、4 对站内重复,新加 48 个;48 个过关节点实测出口全部是美国(108.181.4.213/.215、108.181.5.183/.213),名义国家与实测不符的已按实测命名为美国;GPT 不可用(Apikey Casa 503),分析按确定性计算
-# 2026-12-05 21:24 推前复测 82 个:第一遍 82 通、0 不通,无第二遍;无删
-# 2026-12-05 21:24 按评分取前 30(cutoff 62 分,评分相同快的优先):删掉 44 个,最终 38 个(30 个 + 豁免 8 个:日本|61|4.3、香港|55|4.6、香港|55|4.6、香港|55|4.5、日本|26|3.7、新加坡|14|3.8、日本|8|3.3、日本|7|4.0);新进 11 个:美国|63|14.8|10、美国|63|13.4|13、美国|69|12.1|15、美国|63|11.9|16、美国|63|10.6|18、美国|63|10.6|19、美国|63|10.4|20、美国|63|9.6|21、美国|63|9.3|22、美国|63|7.7|23、美国|63|3.9|31
-# 2026-12-06 13:10 新订阅 pastee.dev/r/Bc5V88fj/0 (zhuhai.uk) 共 60 个节点,连通 38、速度>3MB/s 28、两关都过 20;去重:3 个已在干净订阅(美国 11、美国 04、荷兰 02),新加 17 个;实测出口与名义国家不符的 2 个已按实测命名(德国 02->美国、德国 04->香港);GPT 不可用(Apikey Casa 503),分析按确定性计算
-# 2026-12-06 14:42 老节点重测评分(Colab --fallback-204):35 个里 34 通、1 超时(台湾|90|4.0|28,20 分钟前复测第二遍通过,保留原分 90);63 分那批跌到 23、香港 96 跌到 37、泰国 92 跌到 49、美国 91 跌到 53,台湾 67 升到 83、台湾 90 升到 94、越南 94 降到 76
-# 2026-12-06 14:16 推前复测 55 个:第一遍 51 通、4 超时;第二遍 1 个恢复(台湾|90|4.0|28);两次不过删 3 个(美国|63|9.6|21、日本|7|4.0|29、日本|8|3.3|37),剩 52 个
-# 2026-12-06 14:42 按新评分取前 30(cutoff 23 分,评分相同快的优先):删掉 21 个,最终 31 个(30 个 + 豁免 1 个:新加坡|14|3.8);新进 2 个:美国|35|7.7|19、香港|55|3.1|30
-# 2026-12-06 15:33 新订阅 zhuhai.uk/subs/TG-@dns68-848bc02de5d1.txt 共 71 个节点(ss 25、vless 21、vmess 10、socks 10、anytls 3、hysteria2 2),连通 40、速度>3MB/s 28、两关都过 28;去重:1 个已在干净订阅(disp.oxylabs.io 美国 09),订阅内 9 组同节点(24 个名)各留最快 1 个,另 3 个单名,新加 12 个;实测出口与名义国家不符的 8 个已按实测命名(巴西 02->美国、西班牙 18/05/10/12/17/06/15->意大利);GPT 不可用(Apikey Casa 403,分组已删除),分析按确定性计算,去重经全字段比对和 server+port 分组双重核对
-# 2026-12-06 15:54 推前复测 43 个(Colab --fallback-204):第一遍 42 通、1 不通(美国|23|13.4|13);第二遍 1 个还是不通,两次不过删掉;老节点分数基本稳定(63 分那批还是 23、香港还是 37),只动两个:台湾 90->94、台湾 83->80;新节点 12 个分数与首测一致
-# 2026-12-06 15:54 按新评分取前 30(cutoff 23 分,评分相同快的优先):删掉 11 个(老节点美国|23|12.1|15 同分速度最慢被 cut、新节点意大利 10 个分数 0-19),最终 31 个(30 个 + 豁免 1 个:新加坡|14|3.8);新进 2 个:美国|35|11.2|15、菲律宾|61|3.2|29
-# 2026-12-06 19:14 新订阅 pastee.dev/r/9gwv4Hvq/0 (zhuhai.uk) 共 91 个节点(vless 57、socks 15、ss 9、hysteria2 7、anytls 1、vmess 1、wireguard 1)，速度 63 个有读数、>3MB/s 24 个;去重:订阅内 3 组同节点(7 个名)各留最快 1 个,0 个与干净订阅重复,20 个进第二步;两关都过 18 个;最快的两个新节点(美国 12 33.9MB/s、加拿大 03 22.2MB/s)连通两次不过,已删;实测出口与名义国家不符的 4 个已按实测命名(西班牙 01/02->意大利、德国 01->波兰、德国 05->瑞典、荷兰 06->立陶宛);GPT 可用(gpt-6.1-sol),去重与排名经确定性逐行核对
-# 2026-12-06 19:48 推前复测 51 个(Colab --fallback-204):第一遍 35 通、16 不通/超时;第二遍 16 个全部还是不通,0 个恢复,两次不过删 16 个:美国|23|20.1|07、美国|23|16.5|08、美国|23|16.3|09、美国|23|14.8|10、美国|73|13.5|12、美国|32|11.9|14、美国|35|11.2|15、美国|32|10.6|17、香港|55|4.6|19、香港|55|4.6|20、香港|55|4.5|21、台湾|94|4.0|23、台湾|94|3.6|27、香港|55|3.1|30、美国 12、加拿大 03;老节点分数基本稳定,只动两个:台湾 80->97、泰国 26->8;第二步回报的逐行分数曾混入旧数据,经核对 CSV 与测试文件名字集合完全一致后以修正版为准
-# 2026-12-06 19:56 按新评分取前 30(cutoff 11 分,评分相同快的优先):删掉 5 个(泰国|26|3.1|31、美国 10、西班牙 01、西班牙 02、荷兰 07),最终 30 个(豁免节点都在前 30 内,无超额);新进 14 个:美国|77|10.3|10、美国|77|9.6|11、美国|63|9.4|12、荷兰|30|9.0|13、法国|73|7.2|15、瑞典|21|5.8|16、波兰|61|5.6|17、瑞典|32|5.1|18、荷兰|21|4.4|19、日本|65|4.3|20、芬兰|11|4.1|22、日本|67|3.7|26、立陶宛|51|3.6|27、台湾|61|3.2|30
-# 2026-12-07 18:26 新订阅 pastee.dev/r/YyFvGo83/0 (baidu365.org) 共 141 个节点(vless 70、trojan 24、socks 24、ss 8、wireguard 7、hysteria2 5、anytls 2、vmess 1)，速度>3MB/s 21、两关都过 17;去重:3 个已在干净订阅(菲律宾、新加坡 02、泰国 05)，订阅内 0 重复;实测出口与名义国家不符的 5 个已按实测命名(加拿大 01->香港、西班牙 01->意大利、德国 04->意大利、美国 07->瑞典、美国 11->马来西亚);ip_type:Residential 6 个、Business 2 个、CDN 5 个、其余 IDC
-# 2026-12-07 18:26 推前复测 48 个(Colab --fallback-204):第一遍 39 通、9 不通;第二遍 9 个全还是不通，0 恢复，两次不过删 9 个:美国|77|10.3|10、美国|77|9.6|11、美国|63|9.4|12、瑞典|21|5.8|16、波兰|61|5.6|17、荷兰|21|4.4|19、芬兰|11|4.1|22、台湾|61|3.2|30、美国 08(新);老节点分数:香港 37->95、瑞典 32->72、泰国 49->71、菲律宾 61->26、美国 35->20、日本 46->26、台湾 97->95、新加坡 14->13
-# 2026-12-07 18:26 按新评分取前 30(cutoff 17 分，评分相同快的优先):删掉 8 个新节点(泰国 02、瑞典 02、美国 07、德国 04、意大利 02、美国 12、意大利 01、泰国 04);最终 31 个(30 个 + 豁免 1 个:新加坡|13|3.8);新进 9 个:美国|78|5.4|17、越南|76|3.5|28、香港|72|14.7|08、法国|63|5.8|15、美国|62|21.3|06、日本|62|5.1|19、马来西亚|31|4.6|20、泰国|20|3.2|30、意大利|17|5.8|16
-# 2026-12-07 22:29 新订阅 pastee.dev/r/EHTQjNtl/0 (zhuhai.uk) 共 114 个节点(vless 48、socks 27、ss 21、anytls 9、wireguard 5、hysteria2 3、trojan 1)，速度>3MB/s 31、两关都过 13;去重:17 个已在干净订阅或订阅内重复(只留最快)，新加 6 个;实测出口与名义国家不符的 6 个已按实测命名(西班牙 05->意大利、德国 06->意大利、美国 06->瑞典、芬兰->西班牙、美国 03->德国、美国 02->德国);ip_type:Residential 6 个、Business 2 个、CDN 5 个、其余 IDC(新加 6 个全是 IDC)
-# 2026-12-07 22:29 推前复测 45 个(Colab --fallback-204):第一遍 40 通、5 不通/超时;第二遍 2 个恢复(芬兰、荷兰 07)，两次不过删 3 个:美国 13(新)、瑞典|72|5.1|18、日本|65|4.3|21;老节点分数基本不动，只动 7 个:67 分那批 67->66(5 个)、美国 78->79、台湾 95->98
-# 2026-12-07 22:29 按新评分取前 30(cutoff 26 分，评分相同快的优先):删掉 10 个(美国|20|7.7|13、泰国|20|3.2|30、美国 07、意大利|17|5.8|16、西班牙 05、泰国 05、美国 06、德国 06、意大利 04、意大利 01);最终 32 个(30 个 + 豁免 2 个:日本|20|3.2、新加坡|13|3.8);新进 6 个:德国|63|4.9|17、西班牙|46|4.6|18、德国|31|4.1|21、德国|31|3.5|27、荷兰|62|3.2|31、日本|20|3.2|32
-# 2026-12-08 合并订阅 combine/clash.config.yaml 共 3133 个节点:连通 309、评分 283、50 分以上 38 个;老节点 32 个复测连通+评分,27 个活,5 个两次不通删掉(美国|62|21.3|06、香港|72|14.7|08、法国|63|5.8|14、西班牙|46|4.6|18、立陶宛|51|3.6|26);去重(类型+服务器+端口,同服务器算同一个)后 49 个,按分数取前 30(截止分 62),新进 19 个;本轮不看速度、不测速度、不豁免,名字不写速度
-# 2026-12-08 looomix/Node-Configs 共 2398 个节点:连通 813、评分 753、50 分以上 92 个;老节点不重测,直接用名字里的分数合并;去重(类型+服务器+端口)后 97 个,按分数取前 30(截止分 71),新进 11 个、老节点留 19 个;本轮不测速度、不豁免,名字不写速度,编号按分数排;注:92 行初版打印把出口 IP 错印进服务器列,已按原 CSV/原文件真服务器重新去重并抽查核对
 proxies:
-- name: 台湾|98|01 # cleanip 98 A+
-  client-fingerprint: chrome
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: 台湾|98|02 # cleanip 98 A+
+- name: 台湾|98|4.1|01
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -78,7 +7,7 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: 香港|97|03 # cleanip 97 A+
+- name: 香港|97|0|02
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -86,15 +15,14 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 台湾|94|04 # cleanip 94 A+
+- name: 香港|96|0|03
   type: anytls
-  server: rtifgjdr.df6h451rh.xin
+  server: 5641sdds.df6h451rh.xin
   port: 443
-  password: 2902c46c8493
-  udp: true
-  sni: docs.microsoft.com
+  password: 0324fbc29561
+  sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 台湾|94|05 # cleanip 94 A+
+- name: 台湾|94|0|04
   client-fingerprint: chrome
   password: 0324fbc29561
   port: 443
@@ -104,7 +32,15 @@ proxies:
   sni: px.ads.linkedin.com
   tls: true
   type: anytls
-- name: 英国|90|06 # cleanip 90 A
+- name: 台湾|94|0|05
+  type: anytls
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 英国|90|0.1|06
   type: hysteria2
   server: 45.139.196.56
   port: 443
@@ -112,26 +48,16 @@ proxies:
   sni: edge1.oneokser.com
   alpn:
   - h3
-- name: 美国|79|07 # cleanip 79 B
-  type: vless
-  server: xinxuanx.duckdns.org
-  port: 58
-  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
+- name: 台湾|90|0|07
+  client-fingerprint: chrome
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
   udp: true
-- name: 美国|79|08 # cleanip 79 B
-  type: vless
-  server: portal-usa.peregrine-sub.net
-  port: 25037
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: portal-usa.peregrine-sub.net
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw
-    short-id: c25cd373738c2b47
-- name: 德国|75|09 # cleanip 75 B
+- name: 德国|75|4.9|08
   type: vmess
   server: 91.107.169.224
   port: 80
@@ -145,29 +71,7 @@ proxies:
     v2ray-http-upgrade: true
     headers:
       Host: google.whatsapp.snapp.torob.basalam.dns-look.space.
-- name: 新加坡|74|10 # cleanip 74 B
-  type: vless
-  server: 188.114.99.137
-  port: 80
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
-- name: 新加坡|74|11 # cleanip 74 B
-  type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
-- name: 法国|73|12 # cleanip 73 B
+- name: 法国|73|5.3|09
   type: vless
   server: fr3.starmy.store
   port: 443
@@ -180,19 +84,7 @@ proxies:
     short-id: ee91aef543760cea
   servername: fr3.starmy.store
   client-fingerprint: chrome
-- name: 瑞士|73|13 # cleanip 73 B
-  client-fingerprint: firefox
-  port: 443
-  reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: 8e80a263986b5eac
-  server: db66aft.ch1.h1clayd.click
-  servername: db66aft.ch1.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: 法国|73|14 # cleanip 73 B
+- name: 法国|73|5.3|10
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   port: 443
@@ -207,23 +99,7 @@ proxies:
   type: vless
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 英国|73|15 # cleanip 73 B
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: gb002.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: gb002.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 英国|73|16 # cleanip 73 B
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: gb011.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: gb011.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 美国|73|17 # cleanip 73 B
+- name: 美国|73|3.5|11
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: us014.fjolskylduoryggisverndar.com
@@ -231,14 +107,7 @@ proxies:
   sni: us014.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 美国|73|18 # cleanip 73 B
-  type: hysteria2
-  server: starlink-ft.251313.xyz
-  port: 443
-  password: https://xship.best
-  sni: xship.top
-  skip-cert-verify: true
-- name: 美国|73|19 # cleanip 73 B
+- name: 美国|73|13.5|12
   type: vless
   server: 15.204.97.219
   port: 23576
@@ -251,20 +120,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: 美国|73|20 # cleanip 73 B
-  type: vless
-  server: 8cc3e3t.us12.safetunn.shop
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 8cc3e3t.us12.safetunn.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
-    short-id: 0fce982486ad9e62
-- name: 美国|72|21 # cleanip 72 B
+- name: 美国|72|35.5|13
   type: anytls
   server: 104.223.109.230
   port: 35001
@@ -272,14 +128,116 @@ proxies:
   udp: true
   sni: bing.com
   skip-cert-verify: true
-- name: 美国|72|22 # cleanip 72 B
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.143.169
-  type: ss
+- name: 泰国|71|3.0|14
+  type: socks5
+  server: 103.14.164.126
+  port: 42000
   udp: true
-- name: 美国|72|23 # cleanip 72 B
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+- name: 美国|68|4.0|15
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: us010.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: us010.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true
+- name: 巴西|65|4.0|16
+  port: 443
+  server: 134.65.17.77
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 美国|64|46.3|17
+  type: http
+  server: 172.64.69.89
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 美国|64|47.1|18
+  type: http
+  server: 172.64.68.89
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 日本|62|4.0|19
+  type: hysteria2
+  server: tk-006.xiaoxiaobujidao.xyz
+  port: 443
+  password: ff664ac3-e1e8-4d3a-aa47-b76b89a1930e
+  sni: tk-006.xiaoxiaobujidao.xyz
+- name: 美国|62|31.2|20
+  type: socks5
+  server: 154.21.91.106
+  port: 1080
+  udp: true
+  username: user1
+  password: pass1
+- name: 美国|53|7.7|21
+  type: socks5
+  server: disp.oxylabs.io
+  port: 8001
+  udp: true
+  username: user-disp_7bfce1e5
+  password: Elysia20009=
+- name: 越南|50|3.5|22
+  type: socks5
+  server: 221.133.22.195
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+- name: 荷兰|37|5.1|23
+  type: vless
+  server: nl2.nfnpx.online
+  port: 443
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+    short-id: 76fcb5564b425e62
+  servername: nl2.nfnpx.online
+  client-fingerprint: firefox
+- name: 日本|26|5.9|24
+  type: socks5
+  server: 103.248.150.66
+  port: 42000
+  udp: true
+  username: paZFN3JA
+  password: EGJDy5Kg
+- name: 菲律宾|26|3.1|25
+  type: socks5
+  server: 103.18.230.167
+  port: 42000
+  udp: true
+  username: upnti4lz
+  password: 1ivrel5u
+- name: 泰国|20|3.1|26
+  type: socks5
+  server: 103.14.164.30
+  port: 42000
+  udp: true
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+- name: 日本|15|3.4|27
+  type: socks5
+  server: 103.248.150.50
+  port: 42000
+  udp: true
+  username: paZFN3JA
+  password: EGJDy5Kg
+- name: 新加坡|13|3.5|28
+  type: socks5
+  server: 66.80.2.252
+  port: 62000
+  udp: true
+  username: usereb7d
+  password: c0a34a
+- name: 德国|0|5.6|29
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
@@ -288,121 +246,36 @@ proxies:
   tls: false
   type: ss
   udp: true
-- name: 罗马尼亚|72|24 # cleanip 72 B
-  type: ss
-  server: 82.152.132.211
-  port: 8044
-  cipher: chacha20-ietf-poly1305
-  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
-  udp: true
-- name: 泰国|72|25 # cleanip 72 B
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
-  udp: true
-  network: ws
-  ws-opts:
-    path: /atm
-    headers:
-      Host: d3saayob5cvi7l.cloudfront.net
-- name: 泰国|71|26 # cleanip 71 B
-  type: socks5
-  server: 103.14.164.126
-  port: 42000
-  udp: true
-  username: route164JIa2CBPxfy
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 挪威|71|27 # cleanip 71 B
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  port: 443
-  reality-opts:
-    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
-    short-id: e956f10dc81ca4e0
-  server: no2.starmy.store
-  servername: no2.starmy.store
-  skip-cert-verify: false
-  sni: no2.starmy.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 瑞典|71|28 # cleanip 71 B
-  client-fingerprint: firefox
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  server: 196.196.148.227
-  servername: 6d0d3ct.se5.h1clayd.shop
-  skip-cert-verify: false
-  sni: 6d0d3ct.se5.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- name: 新加坡|71|29 # cleanip 71 B
-  client-fingerprint: safari
-  flow: xtls-rprx-vision
-  port: 443
-  reality-opts:
-    public-key: i1RINvRzTeUwhv7zCWd6Id3VoNPy1EwDu23HvoFFaBI
-    short-id: 05fcabc8f30a6969
-  server: 163.128.98.55
-  servername: www.apple.com
-  skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 93e7a613-4c5a-432f-82c1-032535311a2a
-- name: 德国|71|30 # cleanip 71 B
-  type: vless
-  server: 45.86.158.205
-  port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  udp: true
-  tls: true
-  servername: c624e4g.de22.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg
-    short-id: c65dcdc7948e0259
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 475640fa45ba
 proxy-groups:
 - name: Fast
   type: select
   proxies:
-  - 台湾|98|01
-  - 台湾|98|02
-  - 香港|97|03
-  - 台湾|94|04
-  - 台湾|94|05
-  - 英国|90|06
-  - 美国|79|07
-  - 美国|79|08
-  - 德国|75|09
-  - 新加坡|74|10
-  - 新加坡|74|11
-  - 法国|73|12
-  - 瑞士|73|13
-  - 法国|73|14
-  - 英国|73|15
-  - 英国|73|16
-  - 美国|73|17
-  - 美国|73|18
-  - 美国|73|19
-  - 美国|73|20
-  - 美国|72|21
-  - 美国|72|22
-  - 美国|72|23
-  - 罗马尼亚|72|24
-  - 泰国|72|25
-  - 泰国|71|26
-  - 挪威|71|27
-  - 瑞典|71|28
-  - 新加坡|71|29
-  - 德国|71|30
+  - 台湾|98|4.1|01
+  - 香港|97|0|02
+  - 香港|96|0|03
+  - 台湾|94|0|04
+  - 台湾|94|0|05
+  - 英国|90|0.1|06
+  - 台湾|90|0|07
+  - 德国|75|4.9|08
+  - 法国|73|5.3|09
+  - 法国|73|5.3|10
+  - 美国|73|3.5|11
+  - 美国|73|13.5|12
+  - 美国|72|35.5|13
+  - 泰国|71|3.0|14
+  - 美国|68|4.0|15
+  - 巴西|65|4.0|16
+  - 美国|64|46.3|17
+  - 美国|64|47.1|18
+  - 日本|62|4.0|19
+  - 美国|62|31.2|20
+  - 美国|53|7.7|21
+  - 越南|50|3.5|22
+  - 荷兰|37|5.1|23
+  - 日本|26|5.9|24
+  - 菲律宾|26|3.1|25
+  - 泰国|20|3.1|26
+  - 日本|15|3.4|27
+  - 新加坡|13|3.5|28
+  - 德国|0|5.6|29
