@@ -37,32 +37,14 @@ dns:
       - 240.0.0.0/4
 
 proxies:
-- name: 台湾|98|1.7|01
-  password: 2902c46c8493
-  port: 443
-  server: er8u54dh.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- name: 台湾|98|0.2|02
-  client-fingerprint: chrome
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  servername: px.ads.linkedin.com
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  tls: true
-  type: anytls
-- name: 香港|96|0|03
+- name: 香港|96|0.2|01
   type: anytls
   server: 5641sdds.df6h451rh.xin
   port: 443
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 香港|95|0|04
+- name: 香港|95|0|02
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -70,37 +52,27 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 台湾|94|0.8|05
-  type: anytls
-  server: rtifgjdr.df6h451rh.xin
+- name: 德国|61|1.8|03
+  type: vless
+  server: 177.1.187.187
   port: 443
-  password: 2902c46c8493
+  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
   udp: true
-  sni: docs.microsoft.com
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE
+    short-id: 29455a3a790acbd0
+  servername: mcde.67resserv67.info
+  client-fingerprint: firefox
+- name: 美国|60|2|04
+  type: http
+  server: 172.64.68.89
+  port: 443
+  tls: true
   skip-cert-verify: true
-- name: 英国|90|3.1|06
-  type: hysteria2
-  server: 45.139.196.56
-  port: 443
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  sni: edge1.oneokser.com
-  alpn:
-  - h3
-- name: 德国|75|3.6|07
-  type: vmess
-  server: 91.107.169.224
-  port: 80
-  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
-  alterId: 0
-  cipher: auto
   udp: true
-  network: ws
-  ws-opts:
-    path: /
-    v2ray-http-upgrade: true
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.dns-look.space.
-- name: 美国|72|4.5|08
+- name: 美国|32|2.2|05
   type: anytls
   server: 104.223.109.230
   port: 35001
@@ -108,119 +80,64 @@ proxies:
   udp: true
   sni: bing.com
   skip-cert-verify: true
-- name: 泰国|71|8.1|09
-  type: socks5
-  server: 103.14.164.126
-  port: 42000
-  udp: true
-  username: route164JIa2CBPxfy
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 美国|62|39.9|10
-  type: http
-  server: 172.64.69.89
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 美国|62|53.1|11
-  type: http
-  server: 172.64.68.89
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 美国|62|4.7|12
+- name: 美国|32|2.2|06
   type: socks5
   server: 154.21.91.106
   port: 1080
   udp: true
   username: user1
   password: pass1
-- name: 荷兰|37|3.7|13
-  type: vless
-  server: nl2.nfnpx.online
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  servername: nl2.nfnpx.online
-  client-fingerprint: firefox
-- name: 越南|35|11.7|14
+- name: 印度尼西亚|22|2.3|07
   type: socks5
-  server: 221.133.22.195
-  port: 62000
-  username: KUs4xRXd
-  password: 480w0Yy4
-- name: 泰国|31|5.2|15
-  type: socks5
-  server: 109.66.135.179
+  server: 198.87.102.86
   port: 62000
   udp: true
-  username: BKE6uict
-  password: iPCfwOuw
-- name: 日本|26|3.7|16
-  type: socks5
-  server: 103.248.150.66
-  port: 42000
-  udp: true
-  username: paZFN3JA
-  password: EGJDy5Kg
-- name: 菲律宾|26|11.7|17
-  type: socks5
-  server: 103.18.230.167
-  port: 42000
-  udp: true
-  username: upnti4lz
-  password: 1ivrel5u
-- name: 泰国|20|8.5|18
-  type: socks5
-  server: 103.14.164.30
-  port: 42000
-  udp: true
-  username: route164JIa2CBPxfy
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 意大利|20|3.4|19
+  username: Q7rN4d2S
+  password: KzL82W3E
+- name: 意大利|20|2|08
   type: ss
   server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 意大利|16|4.0|20
+- name: 意大利|16|1.9|09
   type: ss
   server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 新加坡|13|6.5|21
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
+- name: 德国|13|1.9|10
+  type: vless
+  server: 152.53.182.222
+  port: 8443
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
   udp: true
-  username: usereb7d
-  password: c0a34a
-- name: 意大利|4|3.9|22
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  servername: www.github.com
+  client-fingerprint: firefox
+- name: 意大利|4|1.9|11
   type: ss
   server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 意大利|4|3.9|23
+- name: 意大利|4|2|12
   type: ss
   server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 意大利|0|3.9|24
+- name: 意大利|3|1.9|13
   type: ss
-  server: 202.50.253.45
+  server: 202.50.253.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -230,30 +147,19 @@ proxy-groups:
   - name: Fast
     type: select
     proxies:
-      - 台湾|98|1.7|01
-      - 台湾|98|0.2|02
-      - 香港|96|0|03
-      - 香港|95|0|04
-      - 台湾|94|0.8|05
-      - 英国|90|3.1|06
-      - 德国|75|3.6|07
-      - 美国|72|4.5|08
-      - 泰国|71|8.1|09
-      - 美国|62|39.9|10
-      - 美国|62|53.1|11
-      - 美国|62|4.7|12
-      - 荷兰|37|3.7|13
-      - 越南|35|11.7|14
-      - 泰国|31|5.2|15
-      - 日本|26|3.7|16
-      - 菲律宾|26|11.7|17
-      - 泰国|20|8.5|18
-      - 意大利|20|3.4|19
-      - 意大利|16|4.0|20
-      - 新加坡|13|6.5|21
-      - 意大利|4|3.9|22
-      - 意大利|4|3.9|23
-      - 意大利|0|3.9|24
+      - 香港|96|0.2|01
+      - 香港|95|0|02
+      - 德国|61|1.8|03
+      - 美国|60|2|04
+      - 美国|32|2.2|05
+      - 美国|32|2.2|06
+      - 印度尼西亚|22|2.3|07
+      - 意大利|20|2|08
+      - 意大利|16|1.9|09
+      - 德国|13|1.9|10
+      - 意大利|4|1.9|11
+      - 意大利|4|2|12
+      - 意大利|3|1.9|13
 
 rules:
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
