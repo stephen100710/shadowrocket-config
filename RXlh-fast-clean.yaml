@@ -1,34 +1,20 @@
-# pastee6 round 2026-12-10 (local, SOCKS5 bridge): 13 nodes
-# 90+ kept: 2; below-90 passed speed (1.8 MB/s): 11; fill to 30 not reached (only 13 passed all gates), no backfill
-# dropped: 11 old nodes (failed connectivity/scoring/speed) + 54 new nodes
-# restore 2026-12-10: 3 Taiwan nodes with no connectivity problem added back
-#   台湾|98|1.7|01 (score fails twice, speed 1.5) -> 台湾|0|1.5
-#   台湾|98|0.2|02 (score 64, speed 0.9) -> 台湾|64|0.9
-#   台湾|94|0.8|05 (score 49, speed 3.5) -> 台湾|49|3.5
-#   英国|90|3.1|06 NOT restored (connectivity fails 3 times)
+# github-history10 round 2026-12-10 (last 10 commits, 265 entries -> 80 unique): 30 nodes
+# 90+ kept: 5; fill to 30 by score, no speed test this round; cutoff 51
+# dropped: 9 old nodes (below cutoff) + 41 historical nodes (24 connectivity fail, 2 scoring timeout, 15 below cutoff)
+# naming: old nodes keep recorded speed, new nodes speed 0; region = measured exit country (all 30 matched feed names)
 
 proxies:
-# cleanip 96 A+ · 0.2 MB/s
-- name: 香港|96|0.2|01
-  type: anytls
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
-# cleanip 95 A+ · 0 MB/s
-# cleanip 95 A+ · 0 MB/s
-- name: 香港|95|0|02
+# cleanip 98 A+ · 1.5 MB/s
+- name: 台湾|98|1.5|01
   password: 2902c46c8493
   port: 443
-  server: ibsdsf.df6h451rh.xin
+  server: er8u54dh.df6h451rh.xin
   skip-cert-verify: true
-  sni: docs.microsoft.com
+  sni: px.ads.linkedin.com
   type: anytls
   udp: true
-# cleanip 61 C · 1.8 MB/s
-# cleanip 64 C · 0.9 MB/s
-- name: 台湾|64|0.9|03
+# cleanip 98 A+ · 0.9 MB/s
+- name: 台湾|98|0.9|02
   client-fingerprint: chrome
   password: 0324fbc29561
   port: 443
@@ -38,8 +24,248 @@ proxies:
   sni: px.ads.linkedin.com
   tls: true
   type: anytls
+# cleanip 95 A+ · 0 MB/s
+- name: 香港|95|0|03
+  password: 2902c46c8493
+  port: 443
+  server: ibsdsf.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+# cleanip 90 A · 0 MB/s
+- name: 台湾|90|0|04
+  client-fingerprint: chrome
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+# cleanip 90 A · 0 MB/s
+- name: 英国|90|0|05
+  type: hysteria2
+  server: 45.139.196.56
+  port: 443
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  sni: edge1.oneokser.com
+  alpn:
+  - h3
+# cleanip 89 A · 3.5 MB/s
+- name: 台湾|89|3.5|06
+  type: anytls
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+# cleanip 75 B · 0 MB/s
+- name: 德国|75|0|07
+  type: vmess
+  server: 91.107.169.224
+  port: 80
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    v2ray-http-upgrade: true
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.dns-look.space.
+# cleanip 74 B · 0 MB/s
+- name: 新加坡|74|0|08
+  type: vless
+  server: 188.114.99.137
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+# cleanip 74 B · 0 MB/s
+- name: 新加坡|74|0|09
+  type: vless
+  server: support.zoom.us
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+# cleanip 74 B · 0 MB/s
+- name: 美国|74|0|10
+  type: vless
+  server: portal-usa.peregrine-sub.net
+  port: 25037
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: portal-usa.peregrine-sub.net
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw
+    short-id: c25cd373738c2b47
+# cleanip 73 B · 0 MB/s
+- name: 法国|73|0|11
+  type: vless
+  server: fr3.starmy.store
+  port: 443
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  servername: fr3.starmy.store
+  client-fingerprint: chrome
+# cleanip 73 B · 0 MB/s
+- name: 法国|73|0|12
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  port: 443
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  server: 194.122.84.180
+  servername: fr3.starmy.store
+  skip-cert-verify: false
+  sni: fr3.starmy.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+# cleanip 73 B · 0 MB/s
+- name: 美国|73|0|13
+  type: vless
+  server: 15.204.97.219
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+# cleanip 73 B · 0 MB/s
+- name: 美国|73|0|14
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: us014.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: us014.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true
+# cleanip 73 B · 0 MB/s
+- name: 美国|73|0|15
+  type: vless
+  server: xinxuanx.duckdns.org
+  port: 58
+  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
+  udp: true
+# cleanip 72 B · 0 MB/s
+- name: 泰国|72|0|16
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
+  udp: true
+  network: ws
+  ws-opts:
+    path: /atm
+    headers:
+      Host: d3saayob5cvi7l.cloudfront.net
+# cleanip 72 B · 0 MB/s
+- name: 罗马尼亚|72|0|17
+  type: ss
+  server: 82.152.132.211
+  port: 8044
+  cipher: chacha20-ietf-poly1305
+  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
+  udp: true
+# cleanip 72 B · 0 MB/s
+- name: 美国|72|0|18
+  type: vless
+  server: 8cc3e3t.us12.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 8cc3e3t.us12.safetunn.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+# cleanip 71 B · 0 MB/s
+- name: 泰国|71|0|19
+  type: socks5
+  server: 103.14.164.126
+  port: 42000
+  udp: true
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+# cleanip 69 B · 0 MB/s
+- name: 德国|69|0|20
+  client-fingerprint: chrome
+  network: ws
+  port: 2083
+  server: 104.17.145.145
+  servername: site.check-looks.space
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+# cleanip 69 B · 0 MB/s
+- name: 德国|69|0|21
+  client-fingerprint: chrome
+  network: ws
+  port: 2083
+  server: 162.159.152.118
+  servername: site.check-looks.space
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+    path: /
+# cleanip 68 B · 0 MB/s
+- name: 美国|68|0|22
+  password: pxcq0elxyl75
+  port: 44445
+  server: brd.superproxy.io
+  tls: true
+  type: http
+  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-178.171.7.219
+# cleanip 65 C · 0 MB/s
+- name: 巴西|65|0|23
+  port: 443
+  server: 134.65.17.77
+  skip-cert-verify: true
+  tls: true
+  type: http
 # cleanip 61 C · 1.8 MB/s
-- name: 德国|61|1.8|04
+- name: 德国|61|1.8|24
   type: vless
   server: 177.1.187.187
   port: 443
@@ -52,138 +278,100 @@ proxies:
     short-id: 29455a3a790acbd0
   servername: mcde.67resserv67.info
   client-fingerprint: firefox
+# cleanip 61 C · 0 MB/s
+- name: 瑞典|61|0|25
+  client-fingerprint: firefox
+  port: 443
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  server: 196.196.148.227
+  servername: 6d0d3ct.se5.h1clayd.shop
+  skip-cert-verify: false
+  sni: 6d0d3ct.se5.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
 # cleanip 60 C · 2 MB/s
-# cleanip 60 C · 2 MB/s
-- name: 美国|60|2|05
+- name: 美国|60|2|26
   type: http
   server: 172.64.68.89
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-# cleanip 32 D · 2.2 MB/s
-# cleanip 49 C · 3.5 MB/s
-- name: 台湾|49|3.5|06
-  type: anytls
-  server: rtifgjdr.df6h451rh.xin
+# cleanip 60 C · 0 MB/s
+- name: 美国|60|0|27
+  type: http
+  server: 172.64.69.89
   port: 443
-  password: 2902c46c8493
-  udp: true
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-# cleanip 32 D · 2.2 MB/s
-- name: 美国|32|2.2|07
-  type: anytls
-  server: 104.223.109.230
-  port: 35001
-  password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
-  udp: true
-  sni: bing.com
-  skip-cert-verify: true
-# cleanip 32 D · 2.2 MB/s
-# cleanip 32 D · 2.2 MB/s
-- name: 美国|32|2.2|08
-  type: socks5
-  server: 154.21.91.106
-  port: 1080
-  udp: true
-  username: user1
-  password: pass1
-# cleanip 22 D · 2.3 MB/s
-# cleanip 22 D · 2.3 MB/s
-- name: 印度尼西亚|22|2.3|09
-  type: socks5
-  server: 198.87.102.86
-  port: 62000
-  udp: true
-  username: Q7rN4d2S
-  password: KzL82W3E
-# cleanip 20 F · 2 MB/s
-# cleanip 20 F · 2 MB/s
-- name: 意大利|20|2|10
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-# cleanip 16 F · 1.9 MB/s
-# cleanip 16 F · 1.9 MB/s
-- name: 意大利|16|1.9|11
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-# cleanip 13 F · 1.9 MB/s
-# cleanip 13 F · 1.9 MB/s
-- name: 德国|13|1.9|12
-  type: vless
-  server: 152.53.182.222
-  port: 8443
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-  udp: true
-  flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: 10e6b484e4ec
-  servername: www.github.com
-  client-fingerprint: firefox
-# cleanip 4 F · 1.9 MB/s
-# cleanip 4 F · 1.9 MB/s
-- name: 意大利|4|1.9|13
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-# cleanip 4 F · 2 MB/s
-# cleanip 4 F · 2 MB/s
-- name: 意大利|4|2|14
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-# cleanip 3 F · 1.9 MB/s
-# cleanip 3 F · 1.9 MB/s
-- name: 意大利|3|1.9|15
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-# cleanip no score (scoring fails) · 1.5 MB/s
-- name: 台湾|0|1.5|16
-  password: 2902c46c8493
-  port: 443
-  server: er8u54dh.df6h451rh.xin
   skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
   udp: true
+# cleanip 56 C · 0 MB/s
+- name: 挪威|56|0|28
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  port: 443
+  reality-opts:
+    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
+    short-id: e956f10dc81ca4e0
+  server: no2.starmy.store
+  servername: no2.starmy.store
+  skip-cert-verify: false
+  sni: no2.starmy.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+# cleanip 56 C · 0.2 MB/s
+- name: 香港|56|0.2|29
+  type: anytls
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+# cleanip 51 C · 0 MB/s
+- name: 美国|51|0|30
+  type: socks5
+  server: disp.oxylabs.io
+  port: 8001
+  udp: true
+  username: user-disp_7bfce1e5
+  password: Elysia20009=
 proxy-groups:
 - name: Fast
   type: select
   proxies:
-  - 香港|96|0.2|01
-  - 香港|95|0|02
-  - 台湾|64|0.9|03
-  - 德国|61|1.8|04
-  - 美国|60|2|05
-  - 台湾|49|3.5|06
-  - 美国|32|2.2|07
-  - 美国|32|2.2|08
-  - 印度尼西亚|22|2.3|09
-  - 意大利|20|2|10
-  - 意大利|16|1.9|11
-  - 德国|13|1.9|12
-  - 意大利|4|1.9|13
-  - 意大利|4|2|14
-  - 意大利|3|1.9|15
-  - 台湾|0|1.5|16
+  - 台湾|98|1.5|01
+  - 台湾|98|0.9|02
+  - 香港|95|0|03
+  - 台湾|90|0|04
+  - 英国|90|0|05
+  - 台湾|89|3.5|06
+  - 德国|75|0|07
+  - 新加坡|74|0|08
+  - 新加坡|74|0|09
+  - 美国|74|0|10
+  - 法国|73|0|11
+  - 法国|73|0|12
+  - 美国|73|0|13
+  - 美国|73|0|14
+  - 美国|73|0|15
+  - 泰国|72|0|16
+  - 罗马尼亚|72|0|17
+  - 美国|72|0|18
+  - 泰国|71|0|19
+  - 德国|69|0|20
+  - 德国|69|0|21
+  - 美国|68|0|22
+  - 巴西|65|0|23
+  - 德国|61|1.8|24
+  - 瑞典|61|0|25
+  - 美国|60|2|26
+  - 美国|60|0|27
+  - 挪威|56|0|28
+  - 香港|56|0.2|29
+  - 美国|51|0|30
