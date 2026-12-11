@@ -3,44 +3,6 @@
 # 需要 Clash Meta(mihomo):节点里有 hysteria2 和 anytls,原版 Clash 认不出
 # 规则:国内直连(GEOIP CN + 局域网/私有地址),其余走 Fast 分组
 # 订阅链接: https://raw.githubusercontent.com/stephen100710/shadowrocket-config/main/RXlh-fast-clean-clash.yaml
-# cleanip 98 A+ · 0.5 MB/s
-# cleanip 98 A+ · 2.9 MB/s
-# cleanip 95 A+ · 2.9 MB/s
-# cleanip 95 A+ · 1.7 MB/s
-# cleanip 94 A+ · 0.7 MB/s
-# cleanip 94 A+ · 0.3 MB/s
-# cleanip 94 A+ · 0 MB/s
-# cleanip 90 A · 7.1 MB/s
-# cleanip 75 B · 6.3 MB/s
-# cleanip 73 B · 6.8 MB/s
-# cleanip 73 B · 6.6 MB/s
-# cleanip 72 B · 12.8 MB/s
-# cleanip 68 B · 13.8 MB/s
-# cleanip 65 C · 4.1 MB/s
-# cleanip 62 C · 14.3 MB/s
-# cleanip 60 C · 28.6 MB/s
-# cleanip 51 C · 13.2 MB/s
-# cleanip 46 C · 4.2 MB/s
-# cleanip 40 D · 3.7 MB/s
-# cleanip 35 D · 4 MB/s
-# cleanip 35 D · 3 MB/s
-# cleanip 32 D · 12 MB/s
-# cleanip 26 D · 4.2 MB/s
-# cleanip 26 D · 3.3 MB/s
-# cleanip 23 D · 3.1 MB/s
-# cleanip 20 F · 5.8 MB/s
-# cleanip 18 F · 7.1 MB/s
-# cleanip 17 F · 3.4 MB/s
-# cleanip 17 F · 6.6 MB/s
-# cleanip 16 F · 7.1 MB/s
-# cleanip 8 F · 4.8 MB/s
-# cleanip 8 F · 9.7 MB/s
-# cleanip 8 F · 3.8 MB/s
-# cleanip 5 F · 7 MB/s
-# cleanip 2 F · 7.1 MB/s
-# cleanip 0 F · 7.1 MB/s
-# cleanip 0 F · 7 MB/s
-# cleanip 0 F · 6.4 MB/s
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -75,7 +37,7 @@ dns:
       - 240.0.0.0/4
 
 proxies:
-- name: 台湾|98|0.5|01
+- name: 台湾|98|3.3|01
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -90,7 +52,7 @@ proxies:
   udp: true
   username: KUs4xRXd
   password: 480w0Yy4
-- name: 香港|95|1.7|03
+- name: 香港|95|1|03
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -98,7 +60,7 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 台湾|94|3.1|04
+- name: 台湾|94|3.2|04
   type: anytls
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -106,7 +68,7 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 台湾|94|0.7|05
+- name: 台湾|94|1.8|05
   type: vless
   server: 154.9.247.40
   port: 443
@@ -119,16 +81,7 @@ proxies:
     short-id: 67e88077ab331caa
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 台湾|94|0|06
-  client-fingerprint: chrome
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: 英国|90|7.1|07
+- name: 英国|90|7.1|06
   type: hysteria2
   server: 45.139.196.56
   port: 443
@@ -136,7 +89,31 @@ proxies:
   sni: edge1.oneokser.com
   alpn:
   - h3
-- name: 德国|75|6.2|08
+- name: 摩尔多瓦|76|4.8|07
+  type: vless
+  server: 89.35.14.41
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  udp: true
+  tls: true
+  servername: feeds-k8uw.sagereef.org
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 摩尔多瓦|76|4.6|08
+  type: vless
+  server: 89.35.14.41
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  udp: true
+  tls: true
+  servername: feeds-k8uw.sagereef.org
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 德国|75|6.2|09
   type: vmess
   server: 91.107.169.224
   port: 80
@@ -150,7 +127,14 @@ proxies:
     v2ray-http-upgrade: true
     headers:
       Host: google.whatsapp.snapp.torob.basalam.dns-look.space.
-- name: 法国|73|7.7|09
+- name: 德国|75|5.6|10
+  type: vless
+  server: london1.herfeishoo20.com
+  port: 443
+  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
+  udp: true
+  network: ws
+- name: 法国|73|8.8|11
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   port: 443
@@ -165,7 +149,7 @@ proxies:
   type: vless
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 法国|73|7.4|10
+- name: 法国|73|8.8|12
   type: vless
   server: fr3.starmy.store
   port: 443
@@ -178,19 +162,45 @@ proxies:
     short-id: ee91aef543760cea
   servername: fr3.starmy.store
   client-fingerprint: chrome
-- name: 美国|73|6.8|11
-  type: hysteria2
-  server: 173.249.207.119
-  port: 443
-  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
-  sni: cfg.summerleaf.me
-- name: 美国|73|6.6|12
+- name: 美国|73|7.4|13
   type: vless
-  server: xinxuanx.duckdns.org
-  port: 58
-  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
+  server: 95.182.89.112
+  port: 443
+  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
   udp: true
-- name: 美国|72|10|13
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: kIHkTkaKAznnPmIJvJsyyNmGQTWGC4_PctHYIhOmN24
+    short-id: 29455a3a790acbd0
+  servername: mcus.67resserv67.info
+  client-fingerprint: chrome
+- name: 美国|73|4.4|14
+  type: vless
+  server: mcus.67resserv67.info
+  port: 443
+  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: kIHkTkaKAznnPmIJvJsyyNmGQTWGC4_PctHYIhOmN24
+    short-id: 29455a3a790acbd0
+  servername: mcus.67resserv67.info
+  client-fingerprint: firefox
+- name: 香港|72|3.4|15
+  type: vless
+  server: hk01.nube.mirrorspeed.com
+  port: 443
+  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
+    short-id: 644b6810b537edec
+  servername: hk01.nube.mirrorspeed.com
+  client-fingerprint: chrome
+- name: 美国|72|2.9|16
   type: vless
   server: 8cc3e3t.us12.safetunn.shop
   port: 443
@@ -203,20 +213,126 @@ proxies:
   reality-opts:
     public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
     short-id: 0fce982486ad9e62
-- name: 美国|68|13.8|14
-  password: pxcq0elxyl75
-  port: 44445
-  server: brd.superproxy.io
+- name: 新加坡|68|3.3|17
+  type: ss
+  server: 128.199.172.224
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 新加坡|68|3.3|18
+  type: ss
+  server: 68.183.235.240
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 新加坡|68|3.2|19
+  type: ss
+  server: 68.183.227.45
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 新加坡|68|3.2|20
+  type: ss
+  server: 68.183.227.236
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 新加坡|68|3.1|21
+  type: ss
+  server: 68.183.227.4
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 美国|66|24.1|22
+  type: vless
+  server: 207.244.243.12
+  port: 443
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  udp: true
+  flow: xtls-rprx-vision
   tls: true
-  type: http
-  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-178.171.7.219
-- name: 巴西|65|5.1|15
+  reality-opts:
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 美国|66|23.8|23
+  type: vless
+  server: 207.244.243.12
+  port: 443
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 美国|66|20.3|24
+  type: vless
+  server: 207.244.243.12
+  port: 443
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 美国|66|18.3|25
+  type: vless
+  server: 207.244.243.12
+  port: 443
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 美国|66|11.8|26
+  type: vless
+  server: 207.244.243.12
+  port: 443
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 美国|66|9.6|27
+  type: vless
+  server: 207.244.243.12
+  port: 443
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 巴西|65|5.8|28
   port: 443
   server: 134.65.17.77
   skip-cert-verify: true
   tls: true
   type: http
-- name: 台湾|64|3.1|16
+- name: 台湾|64|2.9|29
   client-fingerprint: chrome
   password: 0324fbc29561
   port: 443
@@ -226,35 +342,147 @@ proxies:
   sni: px.ads.linkedin.com
   tls: true
   type: anytls
-- name: 美国|62|14.3|17
+- name: 新加坡|63|3.6|30
   type: vless
-  server: rab.bsbb.cc
+  server: 66.90.116.135
   port: 443
-  uuid: afa0b6da-c2a7-4938-8de4-671f16fed06e
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 克罗地亚|62|6.4|31
+  type: vless
+  server: 45.95.169.35
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
   udp: true
   tls: true
-  servername: rab.bsbb.cc
+  servername: pages-q2dd.sagereef.org
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 克罗地亚|62|6.3|32
+  type: vless
+  server: 45.95.169.35
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  udp: true
+  tls: true
+  servername: pages-q2dd.sagereef.org
   client-fingerprint: chrome
+  alpn:
+  - h2
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 克罗地亚|62|6.1|33
+  type: vless
+  server: 45.95.169.31
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  udp: true
+  tls: true
+  servername: cloud-3ijg.sagereef.org
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 克罗地亚|62|5.7|34
+  type: vless
+  server: 45.95.169.35
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  udp: true
+  tls: true
+  servername: pages-q2dd.sagereef.org
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 克罗地亚|62|5.3|35
+  type: vless
+  server: 45.95.169.35
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  udp: true
+  tls: true
+  servername: pages-q2dd.sagereef.org
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 波兰|62|5|36
+  type: vless
+  server: 619d4dt.pl12.safetunn.shop
+  port: 443
+  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
+    short-id: 3931b14844ada3ca
+  servername: 619d4dt.pl12.safetunn.shop
+  client-fingerprint: firefox
+- name: 克罗地亚|62|4.9|37
+  type: vless
+  server: 45.95.169.31
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  udp: true
+  tls: true
+  servername: cloud-3ijg.sagereef.org
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 克罗地亚|62|4.4|38
+  type: vless
+  server: 45.95.169.35
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  udp: true
+  tls: true
+  servername: pages-q2dd.sagereef.org
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 新加坡|62|3.1|39
+  type: vmess
+  server: 13.140.68.94
+  port: 80
+  uuid: 32adde06-2036-416a-de77-2665d5205883
+  alterId: 0
+  cipher: auto
+  udp: true
   network: ws
   ws-opts:
-    path: /vless
-    headers:
-      Host: rab.bsbb.cc
-- name: 美国|60|56.3|18
+    path: /@nkka404
+- name: 美国|60|66.3|40
   type: http
   server: 172.64.69.89
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 美国|60|48.8|19
+- name: 美国|60|57.6|41
   type: http
   server: 172.64.68.89
   port: 443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 挪威|56|6.8|20
+- name: 挪威|56|6.8|42
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   port: 443
@@ -269,21 +497,7 @@ proxies:
   type: vless
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 美国|51|13.2|21
-  type: socks5
-  server: disp.oxylabs.io
-  port: 8001
-  udp: true
-  username: user-disp_7bfce1e5
-  password: Elysia20009=
-- name: 日本|46|4.2|22
-  type: socks5
-  server: 103.248.150.166
-  port: 42000
-  udp: true
-  username: x0dM1dTw
-  password: ZWCdC3C1
-- name: 美国|40|3.7|23
+- name: 美国|40|3.8|43
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: us010.fjolskylduoryggisverndar.com
@@ -291,190 +505,61 @@ proxies:
   sni: us010.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 巴西|35|4|24
-  type: socks5
-  server: 186.233.6.210
-  port: 44000
-  udp: true
-  username: u5b8terq
-  password: vvz1ivmx
-- name: 越南|35|3|25
-  type: socks5
-  server: 221.133.22.195
-  port: 62000
-  username: KUs4xRXd
-  password: 480w0Yy4
-- name: 美国|32|12|26
-  type: anytls
-  server: 104.223.109.230
-  port: 35001
-  password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
-  udp: true
-  sni: bing.com
-  skip-cert-verify: true
-- name: 日本|26|4.2|27
-  type: socks5
-  server: 103.248.150.66
-  port: 42000
-  udp: true
-  username: paZFN3JA
-  password: EGJDy5Kg
-- name: 菲律宾|26|3.3|28
-  type: socks5
-  server: 103.18.230.167
-  port: 42000
-  udp: true
-  username: upnti4lz
-  password: 1ivrel5u
-- name: 德国|23|3.1|29
+- name: 德国|23|3.1|44
   type: anytls
   server: de004.fjolskylduoryggisverndar.com
   port: 443
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  udp: true
-- name: 意大利|20|5.8|30
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利|18|7.1|31
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利|17|6.6|32
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 菲律宾|17|3.4|33
-  type: socks5
-  server: 103.18.230.166
-  port: 42000
-  udp: true
-  username: um3v8zkl
-  password: jpmqsctc
-- name: 意大利|16|7.1|34
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 墨西哥|8|9.7|35
-  type: socks5
-  server: 72.57.228.87
-  port: 62000
-  udp: true
-  username: UBXich0K
-  password: VvUAFi2E
-- name: 德国|8|4.8|36
-  type: vless
-  server: 179.254.166.3
-  port: 443
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
-  udp: true
-  tls: true
-  servername: graphregion.cleanfoodshop.org
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-- name: 日本|8|3.8|37
-  type: socks5
-  server: 103.248.150.50
-  port: 42000
-  udp: true
-  username: paZFN3JA
-  password: EGJDy5Kg
-- name: 意大利|5|7|38
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利|2|7.1|39
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利|0|7.1|40
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利|0|7|41
-  type: ss
-  server: leviko-it5734.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利|0|6.4|42
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 
 proxy-groups:
   - name: Fast
     type: select
     proxies:
-      - 台湾|98|0.5|01
+      - 台湾|98|3.3|01
       - 越南|95|2.9|02
-      - 香港|95|1.7|03
-      - 台湾|94|3.1|04
-      - 台湾|94|0.7|05
-      - 台湾|94|0|06
-      - 英国|90|7.1|07
-      - 德国|75|6.2|08
-      - 法国|73|7.7|09
-      - 法国|73|7.4|10
-      - 美国|73|6.8|11
-      - 美国|73|6.6|12
-      - 美国|72|10|13
-      - 美国|68|13.8|14
-      - 巴西|65|5.1|15
-      - 台湾|64|3.1|16
-      - 美国|62|14.3|17
-      - 美国|60|56.3|18
-      - 美国|60|48.8|19
-      - 挪威|56|6.8|20
-      - 美国|51|13.2|21
-      - 日本|46|4.2|22
-      - 美国|40|3.7|23
-      - 巴西|35|4|24
-      - 越南|35|3|25
-      - 美国|32|12|26
-      - 日本|26|4.2|27
-      - 菲律宾|26|3.3|28
-      - 德国|23|3.1|29
-      - 意大利|20|5.8|30
-      - 意大利|18|7.1|31
-      - 意大利|17|6.6|32
-      - 菲律宾|17|3.4|33
-      - 意大利|16|7.1|34
-      - 墨西哥|8|9.7|35
-      - 德国|8|4.8|36
-      - 日本|8|3.8|37
-      - 意大利|5|7|38
-      - 意大利|2|7.1|39
-      - 意大利|0|7.1|40
-      - 意大利|0|7|41
-      - 意大利|0|6.4|42
+      - 香港|95|1|03
+      - 台湾|94|3.2|04
+      - 台湾|94|1.8|05
+      - 英国|90|7.1|06
+      - 摩尔多瓦|76|4.8|07
+      - 摩尔多瓦|76|4.6|08
+      - 德国|75|6.2|09
+      - 德国|75|5.6|10
+      - 法国|73|8.8|11
+      - 法国|73|8.8|12
+      - 美国|73|7.4|13
+      - 美国|73|4.4|14
+      - 香港|72|3.4|15
+      - 美国|72|2.9|16
+      - 新加坡|68|3.3|17
+      - 新加坡|68|3.3|18
+      - 新加坡|68|3.2|19
+      - 新加坡|68|3.2|20
+      - 新加坡|68|3.1|21
+      - 美国|66|24.1|22
+      - 美国|66|23.8|23
+      - 美国|66|20.3|24
+      - 美国|66|18.3|25
+      - 美国|66|11.8|26
+      - 美国|66|9.6|27
+      - 巴西|65|5.8|28
+      - 台湾|64|2.9|29
+      - 新加坡|63|3.6|30
+      - 克罗地亚|62|6.4|31
+      - 克罗地亚|62|6.3|32
+      - 克罗地亚|62|6.1|33
+      - 克罗地亚|62|5.7|34
+      - 克罗地亚|62|5.3|35
+      - 波兰|62|5|36
+      - 克罗地亚|62|4.9|37
+      - 克罗地亚|62|4.4|38
+      - 新加坡|62|3.1|39
+      - 美国|60|66.3|40
+      - 美国|60|57.6|41
+      - 挪威|56|6.8|42
+      - 美国|40|3.8|43
+      - 德国|23|3.1|44
 
 rules:
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
