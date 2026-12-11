@@ -1,8 +1,5 @@
-# 2026-12-11 merge round: 44 nodes (17 from previous 42 + 27 Au1rxx 50+ & >3MB/s)
-# rule: exit IP ok + speed >3 MB/s, 90+ exempt from speed; retested twice in Simular Box, best result kept
-# mo added back: 越南|95, 英国|90 (no IP in box), 美国|72 (2.9), 台湾|64 (2.9)
-# 台湾|94 kept at 94 (phone exit 61.224.91.57 = 94 A+ authoritative); 台湾|98 CleanIP-blocked, score kept
-# 巴西|65 and 美国|60 x2 scores are IPv6-exit measurements; IPv4 scores unknown (Brazil IPv4 cached 28 D)
+# 2026-12-11: 69 nodes (44 merge round + 25 added back from previous 42 at mo request)
+# 44 = 17 kept + 27 Au1rxx 50+ & >3MB/s (box tested); 25 added back failed box IP/speed but may work from phone route
 
 proxies:
 # cleanip 98 A+ · 3.3 MB/s
@@ -54,8 +51,18 @@ proxies:
     short-id: 67e88077ab331caa
   servername: www.cloudflare.com
   client-fingerprint: chrome
+# cleanip 94 A+ · 0 MB/s
+- name: 台湾|94|0|06
+  client-fingerprint: chrome
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
 # cleanip 90 A+ · 7.1 MB/s
-- name: 英国|90|7.1|06
+- name: 英国|90|7.1|07
   type: hysteria2
   server: 45.139.196.56
   port: 443
@@ -64,7 +71,7 @@ proxies:
   alpn:
   - h3
 # cleanip 76 B · 4.8 MB/s
-- name: 摩尔多瓦|76|4.8|07
+- name: 摩尔多瓦|76|4.8|08
   type: vless
   server: 89.35.14.41
   port: 443
@@ -77,7 +84,7 @@ proxies:
   grpc-opts:
     grpc-service-name: mobile.api.Event
 # cleanip 76 B · 4.6 MB/s
-- name: 摩尔多瓦|76|4.6|08
+- name: 摩尔多瓦|76|4.6|09
   type: vless
   server: 89.35.14.41
   port: 443
@@ -90,7 +97,7 @@ proxies:
   grpc-opts:
     grpc-service-name: mobile.api.Event
 # cleanip 75 B · 6.2 MB/s
-- name: 德国|75|6.2|09
+- name: 德国|75|6.2|10
   type: vmess
   server: 91.107.169.224
   port: 80
@@ -105,7 +112,7 @@ proxies:
     headers:
       Host: google.whatsapp.snapp.torob.basalam.dns-look.space.
 # cleanip 75 B · 5.6 MB/s
-- name: 德国|75|5.6|10
+- name: 德国|75|5.6|11
   type: vless
   server: london1.herfeishoo20.com
   port: 443
@@ -113,7 +120,7 @@ proxies:
   udp: true
   network: ws
 # cleanip 73 B · 8.8 MB/s
-- name: 法国|73|8.8|11
+- name: 法国|73|8.8|12
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   port: 443
@@ -129,7 +136,7 @@ proxies:
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
 # cleanip 73 B · 8.8 MB/s
-- name: 法国|73|8.8|12
+- name: 法国|73|8.8|13
   type: vless
   server: fr3.starmy.store
   port: 443
@@ -143,7 +150,7 @@ proxies:
   servername: fr3.starmy.store
   client-fingerprint: chrome
 # cleanip 73 B · 7.4 MB/s
-- name: 美国|73|7.4|13
+- name: 美国|73|7.4|14
   type: vless
   server: 95.182.89.112
   port: 443
@@ -156,8 +163,22 @@ proxies:
     short-id: 29455a3a790acbd0
   servername: mcus.67resserv67.info
   client-fingerprint: chrome
+# cleanip 73 B · 6.8 MB/s
+- name: 美国|73|6.8|15
+  type: hysteria2
+  server: 173.249.207.119
+  port: 443
+  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
+  sni: cfg.summerleaf.me
+# cleanip 73 B · 6.6 MB/s
+- name: 美国|73|6.6|16
+  type: vless
+  server: xinxuanx.duckdns.org
+  port: 58
+  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
+  udp: true
 # cleanip 73 B · 4.4 MB/s
-- name: 美国|73|4.4|14
+- name: 美国|73|4.4|17
   type: vless
   server: mcus.67resserv67.info
   port: 443
@@ -171,7 +192,7 @@ proxies:
   servername: mcus.67resserv67.info
   client-fingerprint: firefox
 # cleanip 72 B · 3.4 MB/s
-- name: 香港|72|3.4|15
+- name: 香港|72|3.4|18
   type: vless
   server: hk01.nube.mirrorspeed.com
   port: 443
@@ -184,7 +205,7 @@ proxies:
   servername: hk01.nube.mirrorspeed.com
   client-fingerprint: chrome
 # cleanip 72 B · 2.9 MB/s
-- name: 美国|72|2.9|16
+- name: 美国|72|2.9|19
   type: vless
   server: 8cc3e3t.us12.safetunn.shop
   port: 443
@@ -197,8 +218,16 @@ proxies:
   reality-opts:
     public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
     short-id: 0fce982486ad9e62
+# cleanip 68 C · 13.8 MB/s
+- name: 美国|68|13.8|20
+  password: pxcq0elxyl75
+  port: 44445
+  server: brd.superproxy.io
+  tls: true
+  type: http
+  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-178.171.7.219
 # cleanip 68 C · 3.3 MB/s
-- name: 新加坡|68|3.3|17
+- name: 新加坡|68|3.3|21
   type: ss
   server: 128.199.172.224
   port: 8080
@@ -206,7 +235,7 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
 # cleanip 68 C · 3.3 MB/s
-- name: 新加坡|68|3.3|18
+- name: 新加坡|68|3.3|22
   type: ss
   server: 68.183.235.240
   port: 8080
@@ -214,7 +243,7 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
 # cleanip 68 C · 3.2 MB/s
-- name: 新加坡|68|3.2|19
+- name: 新加坡|68|3.2|23
   type: ss
   server: 68.183.227.45
   port: 8080
@@ -222,7 +251,7 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
 # cleanip 68 C · 3.2 MB/s
-- name: 新加坡|68|3.2|20
+- name: 新加坡|68|3.2|24
   type: ss
   server: 68.183.227.236
   port: 8080
@@ -230,7 +259,7 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
 # cleanip 68 C · 3.1 MB/s
-- name: 新加坡|68|3.1|21
+- name: 新加坡|68|3.1|25
   type: ss
   server: 68.183.227.4
   port: 8080
@@ -238,7 +267,7 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
 # cleanip 66 C · 24.1 MB/s
-- name: 美国|66|24.1|22
+- name: 美国|66|24.1|26
   type: vless
   server: 207.244.243.12
   port: 443
@@ -252,7 +281,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: random
 # cleanip 66 C · 23.8 MB/s
-- name: 美国|66|23.8|23
+- name: 美国|66|23.8|27
   type: vless
   server: 207.244.243.12
   port: 443
@@ -266,7 +295,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: random
 # cleanip 66 C · 20.3 MB/s
-- name: 美国|66|20.3|24
+- name: 美国|66|20.3|28
   type: vless
   server: 207.244.243.12
   port: 443
@@ -280,7 +309,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: random
 # cleanip 66 C · 18.3 MB/s
-- name: 美国|66|18.3|25
+- name: 美国|66|18.3|29
   type: vless
   server: 207.244.243.12
   port: 443
@@ -294,7 +323,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: firefox
 # cleanip 66 C · 11.8 MB/s
-- name: 美国|66|11.8|26
+- name: 美国|66|11.8|30
   type: vless
   server: 207.244.243.12
   port: 443
@@ -308,7 +337,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 # cleanip 66 C · 9.6 MB/s
-- name: 美国|66|9.6|27
+- name: 美国|66|9.6|31
   type: vless
   server: 207.244.243.12
   port: 443
@@ -322,14 +351,14 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 # cleanip 65 C · 5.8 MB/s
-- name: 巴西|65|5.8|28
+- name: 巴西|65|5.8|32
   port: 443
   server: 134.65.17.77
   skip-cert-verify: true
   tls: true
   type: http
 # cleanip 64 C · 2.9 MB/s
-- name: 台湾|64|2.9|29
+- name: 台湾|64|2.9|33
   client-fingerprint: chrome
   password: 0324fbc29561
   port: 443
@@ -340,7 +369,7 @@ proxies:
   tls: true
   type: anytls
 # cleanip 63 C · 3.6 MB/s
-- name: 新加坡|63|3.6|30
+- name: 新加坡|63|3.6|34
   type: vless
   server: 66.90.116.135
   port: 443
@@ -353,8 +382,23 @@ proxies:
     short-id: 3694f3a8e358a29d
   servername: www.apple.com
   client-fingerprint: safari
+# cleanip 62 C · 14.3 MB/s
+- name: 美国|62|14.3|35
+  type: vless
+  server: rab.bsbb.cc
+  port: 443
+  uuid: afa0b6da-c2a7-4938-8de4-671f16fed06e
+  udp: true
+  tls: true
+  servername: rab.bsbb.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: rab.bsbb.cc
 # cleanip 62 C · 6.4 MB/s
-- name: 克罗地亚|62|6.4|31
+- name: 克罗地亚|62|6.4|36
   type: vless
   server: 45.95.169.35
   port: 443
@@ -366,7 +410,7 @@ proxies:
   grpc-opts:
     grpc-service-name: mobile.api.Event
 # cleanip 62 C · 6.3 MB/s
-- name: 克罗地亚|62|6.3|32
+- name: 克罗地亚|62|6.3|37
   type: vless
   server: 45.95.169.35
   port: 443
@@ -381,7 +425,7 @@ proxies:
   grpc-opts:
     grpc-service-name: mobile.api.Event
 # cleanip 62 C · 6.1 MB/s
-- name: 克罗地亚|62|6.1|33
+- name: 克罗地亚|62|6.1|38
   type: vless
   server: 45.95.169.31
   port: 443
@@ -396,7 +440,7 @@ proxies:
   grpc-opts:
     grpc-service-name: mobile.api.Event
 # cleanip 62 C · 5.7 MB/s
-- name: 克罗地亚|62|5.7|34
+- name: 克罗地亚|62|5.7|39
   type: vless
   server: 45.95.169.35
   port: 443
@@ -411,7 +455,7 @@ proxies:
   grpc-opts:
     grpc-service-name: mobile.api.Event
 # cleanip 62 C · 5.3 MB/s
-- name: 克罗地亚|62|5.3|35
+- name: 克罗地亚|62|5.3|40
   type: vless
   server: 45.95.169.35
   port: 443
@@ -423,7 +467,7 @@ proxies:
   grpc-opts:
     grpc-service-name: mobile.api.Event
 # cleanip 62 C · 5 MB/s
-- name: 波兰|62|5|36
+- name: 波兰|62|5|41
   type: vless
   server: 619d4dt.pl12.safetunn.shop
   port: 443
@@ -436,7 +480,7 @@ proxies:
   servername: 619d4dt.pl12.safetunn.shop
   client-fingerprint: firefox
 # cleanip 62 C · 4.9 MB/s
-- name: 克罗地亚|62|4.9|37
+- name: 克罗地亚|62|4.9|42
   type: vless
   server: 45.95.169.31
   port: 443
@@ -451,7 +495,7 @@ proxies:
   grpc-opts:
     grpc-service-name: mobile.api.Event
 # cleanip 62 C · 4.4 MB/s
-- name: 克罗地亚|62|4.4|38
+- name: 克罗地亚|62|4.4|43
   type: vless
   server: 45.95.169.35
   port: 443
@@ -464,7 +508,7 @@ proxies:
   grpc-opts:
     grpc-service-name: mobile.api.Event
 # cleanip 62 C · 3.1 MB/s
-- name: 新加坡|62|3.1|39
+- name: 新加坡|62|3.1|44
   type: vmess
   server: 13.140.68.94
   port: 80
@@ -476,7 +520,7 @@ proxies:
   ws-opts:
     path: /@nkka404
 # cleanip 60 C · 66.3 MB/s
-- name: 美国|60|66.3|40
+- name: 美国|60|66.3|45
   type: http
   server: 172.64.69.89
   port: 443
@@ -484,7 +528,7 @@ proxies:
   skip-cert-verify: true
   udp: true
 # cleanip 60 C · 57.6 MB/s
-- name: 美国|60|57.6|41
+- name: 美国|60|57.6|46
   type: http
   server: 172.64.68.89
   port: 443
@@ -492,7 +536,7 @@ proxies:
   skip-cert-verify: true
   udp: true
 # cleanip 56 C · 6.8 MB/s
-- name: 挪威|56|6.8|42
+- name: 挪威|56|6.8|47
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   port: 443
@@ -507,8 +551,24 @@ proxies:
   type: vless
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+# cleanip 51 C · 13.2 MB/s
+- name: 美国|51|13.2|48
+  type: socks5
+  server: disp.oxylabs.io
+  port: 8001
+  udp: true
+  username: user-disp_7bfce1e5
+  password: Elysia20009=
+# cleanip 46 D · 4.2 MB/s
+- name: 日本|46|4.2|49
+  type: socks5
+  server: 103.248.150.166
+  port: 42000
+  udp: true
+  username: x0dM1dTw
+  password: ZWCdC3C1
 # cleanip 40 D · 3.8 MB/s
-- name: 美国|40|3.8|43
+- name: 美国|40|3.8|50
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: us010.fjolskylduoryggisverndar.com
@@ -516,12 +576,161 @@ proxies:
   sni: us010.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
+# cleanip 35 D · 4 MB/s
+- name: 巴西|35|4|51
+  type: socks5
+  server: 186.233.6.210
+  port: 44000
+  udp: true
+  username: u5b8terq
+  password: vvz1ivmx
+# cleanip 35 D · 3 MB/s
+- name: 越南|35|3|52
+  type: socks5
+  server: 221.133.22.195
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+# cleanip 32 D · 12 MB/s
+- name: 美国|32|12|53
+  type: anytls
+  server: 104.223.109.230
+  port: 35001
+  password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
+  udp: true
+  sni: bing.com
+  skip-cert-verify: true
+# cleanip 26 F · 4.2 MB/s
+- name: 日本|26|4.2|54
+  type: socks5
+  server: 103.248.150.66
+  port: 42000
+  udp: true
+  username: paZFN3JA
+  password: EGJDy5Kg
+# cleanip 26 F · 3.3 MB/s
+- name: 菲律宾|26|3.3|55
+  type: socks5
+  server: 103.18.230.167
+  port: 42000
+  udp: true
+  username: upnti4lz
+  password: 1ivrel5u
 # cleanip 23 F · 3.1 MB/s
-- name: 德国|23|3.1|44
+- name: 德国|23|3.1|56
   type: anytls
   server: de004.fjolskylduoryggisverndar.com
   port: 443
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true
+# cleanip 20 F · 5.8 MB/s
+- name: 意大利|20|5.8|57
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+# cleanip 18 F · 7.1 MB/s
+- name: 意大利|18|7.1|58
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+# cleanip 17 F · 6.6 MB/s
+- name: 意大利|17|6.6|59
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+# cleanip 17 F · 3.4 MB/s
+- name: 菲律宾|17|3.4|60
+  type: socks5
+  server: 103.18.230.166
+  port: 42000
+  udp: true
+  username: um3v8zkl
+  password: jpmqsctc
+# cleanip 16 F · 7.1 MB/s
+- name: 意大利|16|7.1|61
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+# cleanip 8 F · 9.7 MB/s
+- name: 墨西哥|8|9.7|62
+  type: socks5
+  server: 72.57.228.87
+  port: 62000
+  udp: true
+  username: UBXich0K
+  password: VvUAFi2E
+# cleanip 8 F · 4.8 MB/s
+- name: 德国|8|4.8|63
+  type: vless
+  server: 179.254.166.3
+  port: 443
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+  udp: true
+  tls: true
+  servername: graphregion.cleanfoodshop.org
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+# cleanip 8 F · 3.8 MB/s
+- name: 日本|8|3.8|64
+  type: socks5
+  server: 103.248.150.50
+  port: 42000
+  udp: true
+  username: paZFN3JA
+  password: EGJDy5Kg
+# cleanip 5 F · 7 MB/s
+- name: 意大利|5|7|65
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+# cleanip 2 F · 7.1 MB/s
+- name: 意大利|2|7.1|66
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+# cleanip 0 F · 7.1 MB/s
+- name: 意大利|0|7.1|67
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+# cleanip 0 F · 7 MB/s
+- name: 意大利|0|7|68
+  type: ss
+  server: leviko-it5734.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+# cleanip 0 F · 6.4 MB/s
+- name: 意大利|0|6.4|69
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 proxy-groups:
 - name: Fast
@@ -532,42 +741,67 @@ proxy-groups:
   - 香港|95|1|03
   - 台湾|94|3.2|04
   - 台湾|94|1.8|05
-  - 英国|90|7.1|06
-  - 摩尔多瓦|76|4.8|07
-  - 摩尔多瓦|76|4.6|08
-  - 德国|75|6.2|09
-  - 德国|75|5.6|10
-  - 法国|73|8.8|11
+  - 台湾|94|0|06
+  - 英国|90|7.1|07
+  - 摩尔多瓦|76|4.8|08
+  - 摩尔多瓦|76|4.6|09
+  - 德国|75|6.2|10
+  - 德国|75|5.6|11
   - 法国|73|8.8|12
-  - 美国|73|7.4|13
-  - 美国|73|4.4|14
-  - 香港|72|3.4|15
-  - 美国|72|2.9|16
-  - 新加坡|68|3.3|17
-  - 新加坡|68|3.3|18
-  - 新加坡|68|3.2|19
-  - 新加坡|68|3.2|20
-  - 新加坡|68|3.1|21
-  - 美国|66|24.1|22
-  - 美国|66|23.8|23
-  - 美国|66|20.3|24
-  - 美国|66|18.3|25
-  - 美国|66|11.8|26
-  - 美国|66|9.6|27
-  - 巴西|65|5.8|28
-  - 台湾|64|2.9|29
-  - 新加坡|63|3.6|30
-  - 克罗地亚|62|6.4|31
-  - 克罗地亚|62|6.3|32
-  - 克罗地亚|62|6.1|33
-  - 克罗地亚|62|5.7|34
-  - 克罗地亚|62|5.3|35
-  - 波兰|62|5|36
-  - 克罗地亚|62|4.9|37
-  - 克罗地亚|62|4.4|38
-  - 新加坡|62|3.1|39
-  - 美国|60|66.3|40
-  - 美国|60|57.6|41
-  - 挪威|56|6.8|42
-  - 美国|40|3.8|43
-  - 德国|23|3.1|44
+  - 法国|73|8.8|13
+  - 美国|73|7.4|14
+  - 美国|73|6.8|15
+  - 美国|73|6.6|16
+  - 美国|73|4.4|17
+  - 香港|72|3.4|18
+  - 美国|72|2.9|19
+  - 美国|68|13.8|20
+  - 新加坡|68|3.3|21
+  - 新加坡|68|3.3|22
+  - 新加坡|68|3.2|23
+  - 新加坡|68|3.2|24
+  - 新加坡|68|3.1|25
+  - 美国|66|24.1|26
+  - 美国|66|23.8|27
+  - 美国|66|20.3|28
+  - 美国|66|18.3|29
+  - 美国|66|11.8|30
+  - 美国|66|9.6|31
+  - 巴西|65|5.8|32
+  - 台湾|64|2.9|33
+  - 新加坡|63|3.6|34
+  - 美国|62|14.3|35
+  - 克罗地亚|62|6.4|36
+  - 克罗地亚|62|6.3|37
+  - 克罗地亚|62|6.1|38
+  - 克罗地亚|62|5.7|39
+  - 克罗地亚|62|5.3|40
+  - 波兰|62|5|41
+  - 克罗地亚|62|4.9|42
+  - 克罗地亚|62|4.4|43
+  - 新加坡|62|3.1|44
+  - 美国|60|66.3|45
+  - 美国|60|57.6|46
+  - 挪威|56|6.8|47
+  - 美国|51|13.2|48
+  - 日本|46|4.2|49
+  - 美国|40|3.8|50
+  - 巴西|35|4|51
+  - 越南|35|3|52
+  - 美国|32|12|53
+  - 日本|26|4.2|54
+  - 菲律宾|26|3.3|55
+  - 德国|23|3.1|56
+  - 意大利|20|5.8|57
+  - 意大利|18|7.1|58
+  - 意大利|17|6.6|59
+  - 菲律宾|17|3.4|60
+  - 意大利|16|7.1|61
+  - 墨西哥|8|9.7|62
+  - 德国|8|4.8|63
+  - 日本|8|3.8|64
+  - 意大利|5|7|65
+  - 意大利|2|7.1|66
+  - 意大利|0|7.1|67
+  - 意大利|0|7|68
+  - 意大利|0|6.4|69
