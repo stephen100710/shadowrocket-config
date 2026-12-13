@@ -1,55 +1,9 @@
-# 2026-12-13 Colab scoring round: 27 nodes (25 scored 50+ of 91 joint + 2 unmeasured Taiwan kept)
-# joint = 69 GitHub old + 22 pastee fHKKR9Xc new (1 dup); Colab scored 58, 33 unmeasured
-# 台湾|94 kept at phone score 94 (Colab measured 92 via 61.224.64.190); 台湾|98 and 台湾|94|1.8 unmeasured (timeout), scores kept
+# 2026-12-13 merge kuaiyu 60+ into clean subscription
+# old 27 (scores refreshed from baidu365 round, phone 台湾|94 kept at 94) + kuaiyu 26 new 60+ (8 dups skipped)
 
 proxies:
-# cleanip 98 A+ · 3.3 MB/s
-- name: 台湾|98|3.3|01
-  password: 2902c46c8493
-  port: 443
-  server: er8u54dh.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-# cleanip 97 A+ · 1 MB/s
-- name: 香港|97|1|02
-  password: 2902c46c8493
-  port: 443
-  server: ibsdsf.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-# cleanip 97 A+ · 0 MB/s
-- name: 台湾|97|0|03
-  client-fingerprint: chrome
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-# cleanip 95 A+ · 2.9 MB/s
-- name: 越南|95|2.9|04
-  type: socks5
-  server: 221.133.22.51
-  port: 62000
-  udp: true
-  username: KUs4xRXd
-  password: 480w0Yy4
-# cleanip 94 A+ · 3.2 MB/s
-- name: 台湾|94|3.2|05
-  type: anytls
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
-  password: 2902c46c8493
-  udp: true
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-# cleanip 94 A+ · 2.9 MB/s
-- name: 台湾|94|2.9|06
+# cleanip 98 A+ · 2.9 MB/s
+- name: 台湾|98|2.9|01
   client-fingerprint: chrome
   password: 0324fbc29561
   port: 443
@@ -59,6 +13,50 @@ proxies:
   sni: px.ads.linkedin.com
   tls: true
   type: anytls
+# cleanip 97 A+ · 1 MB/s
+- name: 香港|97|1|02
+  password: 2902c46c8493
+  port: 443
+  server: ibsdsf.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+# cleanip 97 A+ · 0.14 MB/s
+- name: 台湾|97|0.14|03
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: tw4-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  sni: tw4-cdn-route.couldflare-cdn.com
+# cleanip 95 A+ · 2.9 MB/s
+- name: 越南|95|2.9|04
+  type: socks5
+  server: 221.133.22.51
+  port: 62000
+  udp: true
+  username: KUs4xRXd
+  password: 480w0Yy4
+# cleanip 94 A+ · 3.3 MB/s
+- name: 台湾|94|3.3|05
+  password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+# cleanip 94 A+ · 3.2 MB/s
+- name: 台湾|94|3.2|06
+  type: anytls
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  sni: docs.microsoft.com
+  skip-cert-verify: true
 # cleanip 94 A+ · 1.8 MB/s
 - name: 台湾|94|1.8|07
   type: vless
@@ -73,16 +71,82 @@ proxies:
     short-id: 67e88077ab331caa
   servername: www.cloudflare.com
   client-fingerprint: chrome
+# cleanip 92 A+ · 0 MB/s
+- name: 台湾|92|0|08
+  client-fingerprint: chrome
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
 # cleanip 91 A+ · 13.2 MB/s
-- name: 美国|91|13.2|08
+- name: 美国|91|13.2|09
   type: socks5
   server: disp.oxylabs.io
   port: 8001
   udp: true
   username: user-disp_7bfce1e5
   password: Elysia20009=
+# cleanip 91 A+ · 0.15 MB/s
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 美国|91|0.15|10
+  network: tcp
+  port: 2087
+  reality-opts:
+    public-key: dV6-Xn1FCpiYvbJ1o79HjMr0IJg29xacSQcaD4jeKAM
+    short-id: f8d85e1a92219c3c
+  server: 176.122.158.11
+  tls: true
+  type: vless
+  udp: true
+  uuid: 154c54e0-028d-4c8a-9512-7ad1588cce2a
+  xudp: true
+  servername: www.cloudflare.com
+# cleanip 88 A · 0.52 MB/s
+- name: 香港|88|0.52|11
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+# cleanip 83 A · 0.16 MB/s
+- name: 香港|83|0.16|12
+  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+  port: 55102
+  server: h1.woyaosongwaimai.top
+  skip-cert-verify: true
+  sni: atlhk2.jueduibupao.top
+  type: anytls
+# cleanip 82 A · 0.22 MB/s
+- name: 美国|82|0.22|13
+  password: tta09q3b
+  port: 62000
+  server: 23.230.200.136
+  type: socks5
+  username: uqywawrz
+# cleanip 80 A · 0.15 MB/s
+- client-fingerprint: chrome
+  encryption: none
+  name: 瑞士|80|0.15|14
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
+  server: 153.56.229.45
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  xudp: true
+  servername: db66aft.ch1.h1clayd.click
 # cleanip 75 B · 6.2 MB/s
-- name: 德国|75|6.2|09
+- name: 德国|75|6.2|15
   type: vmess
   server: 91.107.169.224
   port: 80
@@ -97,22 +161,207 @@ proxies:
     headers:
       Host: google.whatsapp.snapp.torob.basalam.dns-look.space.
 # cleanip 75 B · 5.6 MB/s
-- name: 德国|75|5.6|10
+- name: 德国|75|5.6|16
   type: vless
   server: london1.herfeishoo20.com
   port: 443
   uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
   udp: true
   network: ws
-# cleanip 72 B · 6.8 MB/s
-- name: 美国|72|6.8|11
+# cleanip 73 B · 6.8 MB/s
+- name: 美国|73|6.8|17
   type: hysteria2
   server: 173.249.207.119
   port: 443
   password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
   sni: cfg.summerleaf.me
+# cleanip 73 B · 2.3 MB/s
+- client-fingerprint: chrome
+  encryption: none
+  name: 德国|73|2.3|18
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU
+    short-id: 0b13a6123f41
+  server: 45.145.40.35
+  tls: true
+  type: vless
+  udp: true
+  uuid: b8eeb3e8-0049-5247-e2d1-cc1f3bb81928
+  xudp: true
+  servername: deepl.com
+# cleanip 73 B · 2.1 MB/s
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 美国|73|2.1|19
+  network: tcp
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+  server: 15.204.97.219
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  xudp: true
+  servername: fuck.rkn
+# cleanip 73 B · 1.7 MB/s
+- name: 美国|73|1.7|20
+  network: tcp
+  port: 58
+  server: 129.146.138.113
+  type: vless
+  udp: true
+  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
+  xudp: true
+  servername: xinxuanx.duckdns.org
+# cleanip 73 B · 0.55 MB/s
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 美国|73|0.55|21
+  network: xhttp
+  port: 443
+  server: n3.x99999999x-s.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  xhttp-opts:
+    host: n3.x99999999x-s.kdns.fr
+    mode: auto
+    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
+  servername: n3.x99999999x-s.kdns.fr
+# cleanip 73 B · 0.43 MB/s
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 美国|73|0.43|22
+  network: xhttp
+  port: 443
+  server: u9.000000805.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  xhttp-opts:
+    host: u9.000000805.kdns.fr
+    mode: auto
+    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
+  servername: u9.000000805.kdns.fr
+# cleanip 73 B · 0.39 MB/s
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 美国|73|0.39|23
+  network: xhttp
+  port: 443
+  server: u4.000000805.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  xhttp-opts:
+    host: u4.000000805.kdns.fr
+    mode: auto
+    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
+  servername: u4.000000805.kdns.fr
+# cleanip 72 B · 2.1 MB/s
+- client-fingerprint: chrome
+  name: 美国|72|2.1|24
+  network: ws
+  port: 443
+  server: 188.164.248.143
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+  ws-opts:
+    headers:
+      Host: youtube-user1980ai.894565.xyz
+    path: /youtube-user1980ai
+  servername: youtube-user1980ai.894565.xyz
+# cleanip 72 B · 1.2 MB/s
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 新加坡|72|1.2|25
+  network: tcp
+  packet-encoding: xudp
+  port: 8443
+  reality-opts:
+    public-key: TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc
+    short-id: 0123456789abcdef
+  server: 43.163.97.118
+  tls: true
+  type: vless
+  udp: true
+  uuid: e64815c8-fb92-47aa-874c-fe34fa750ae7
+  servername: www.apple.com
+# cleanip 72 B · 0.55 MB/s
+- name: 泰国|72|0.55|26
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  type: vless
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  ws-opts:
+    headers:
+      Host: dz1wsoabehhmc.cloudfront.net
+    path: /ggf
+# cleanip 72 B · 0.51 MB/s
+- fingerprint: ''
+  name: 美国|72|0.51|27
+  password: afacef5b14b6e315f63a996d
+  port: 8443
+  server: 72.249.200.68
+  sni: ''
+  type: anytls
+  udp: true
+  disable-sni: true
+  skip-cert-verify: true
+# cleanip 69 C · 0.2 MB/s
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+  name: 荷兰|69|0.2|28
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
+  server: 45.86.158.235
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  xudp: true
+  servername: 717252g.nl8.h1clayd.click
+# cleanip 69 C · 0.13 MB/s
+- client-fingerprint: ios
+  encryption: none
+  name: 荷兰|69|0.13|29
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+    short-id: 7b2b1a14a6e0630d
+  server: 13.141.36.136
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  xhttp-opts:
+    mode: auto
+    path: /0616f2d729aa
+  xudp: true
+  servername: fc82dfx.nl8.h1clayd.click
 # cleanip 68 C · 13.8 MB/s
-- name: 美国|68|13.8|12
+- name: 美国|68|13.8|30
   password: pxcq0elxyl75
   port: 44445
   server: brd.superproxy.io
@@ -120,7 +369,7 @@ proxies:
   type: http
   username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-178.171.7.219
 # cleanip 68 C · 3.3 MB/s
-- name: 新加坡|68|3.3|13
+- name: 新加坡|68|3.3|31
   type: ss
   server: 128.199.172.224
   port: 8080
@@ -128,7 +377,7 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
 # cleanip 68 C · 3.3 MB/s
-- name: 新加坡|68|3.3|14
+- name: 新加坡|68|3.3|32
   type: ss
   server: 68.183.235.240
   port: 8080
@@ -136,7 +385,7 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
 # cleanip 68 C · 3.2 MB/s
-- name: 新加坡|68|3.2|15
+- name: 新加坡|68|3.2|33
   type: ss
   server: 68.183.227.45
   port: 8080
@@ -144,7 +393,7 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
 # cleanip 68 C · 3.2 MB/s
-- name: 新加坡|68|3.2|16
+- name: 新加坡|68|3.2|34
   type: ss
   server: 68.183.227.236
   port: 8080
@@ -152,15 +401,63 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
 # cleanip 68 C · 3.1 MB/s
-- name: 新加坡|68|3.1|17
+- name: 新加坡|68|3.1|35
   type: ss
   server: 68.183.227.4
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
+# cleanip 68 C · 1.1 MB/s
+- alterId: '0'
+  cipher: auto
+  name: 美国|68|1.1|36
+  network: tcp
+  port: 443
+  server: 172.236.252.162
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+  xudp: true
+# cleanip 68 C · 0.34 MB/s
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: fbff9296e4c2
+  name: 西班牙|68|0.34|37
+  network: grpc
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: 5bdc33e6167b1475
+  server: ec5a2bg.es2.hopnode.icu
+  tls: true
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  x-toolall-mihomo: true
+  servername: ec5a2bg.es2.hopnode.icu
+# cleanip 68 C · 0.18 MB/s
+- client-fingerprint: firefox
+  encryption: none
+  grpc-opts:
+    grpc-service-name: fbff9296e4c2
+  name: 西班牙|68|0.18|38
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: 5bdc33e6167b1475
+  server: 196.196.149.4
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  xudp: true
+  servername: ec5a2bg.es2.hopnode.icu
 # cleanip 66 C · 24.1 MB/s
-- name: 美国|66|24.1|18
+- name: 美国|66|24.1|39
   type: vless
   server: 207.244.243.12
   port: 443
@@ -174,7 +471,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: random
 # cleanip 66 C · 23.8 MB/s
-- name: 美国|66|23.8|19
+- name: 美国|66|23.8|40
   type: vless
   server: 207.244.243.12
   port: 443
@@ -188,7 +485,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: random
 # cleanip 66 C · 20.3 MB/s
-- name: 美国|66|20.3|20
+- name: 美国|66|20.3|41
   type: vless
   server: 207.244.243.12
   port: 443
@@ -202,7 +499,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: random
 # cleanip 66 C · 18.3 MB/s
-- name: 美国|66|18.3|21
+- name: 美国|66|18.3|42
   type: vless
   server: 207.244.243.12
   port: 443
@@ -216,7 +513,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: firefox
 # cleanip 66 C · 11.8 MB/s
-- name: 美国|66|11.8|22
+- name: 美国|66|11.8|43
   type: vless
   server: 207.244.243.12
   port: 443
@@ -230,7 +527,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 # cleanip 66 C · 9.6 MB/s
-- name: 美国|66|9.6|23
+- name: 美国|66|9.6|44
   type: vless
   server: 207.244.243.12
   port: 443
@@ -244,14 +541,42 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 # cleanip 65 C · 5.8 MB/s
-- name: 巴西|65|5.8|24
+- name: 巴西|65|5.8|45
   port: 443
   server: 134.65.17.77
   skip-cert-verify: true
   tls: true
   type: http
+# cleanip 65 C · 1.6 MB/s
+- alterId: '0'
+  cipher: auto
+  name: 法国|65|1.6|46
+  network: tcp
+  port: 1270
+  server: 162.19.82.57
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
+# cleanip 64 C · 1.8 MB/s
+- alterId: '0'
+  cipher: auto
+  name: 法国|64|1.8|47
+  network: tcp
+  port: 1270
+  server: 46.105.222.156
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  servername: xmfhlpy.com
 # cleanip 63 C · 3.6 MB/s
-- name: 新加坡|63|3.6|25
+- name: 新加坡|63|3.6|48
   type: vless
   server: 66.90.116.135
   port: 443
@@ -264,8 +589,41 @@ proxies:
     short-id: 3694f3a8e358a29d
   servername: www.apple.com
   client-fingerprint: safari
+# cleanip 62 C · 0.47 MB/s
+- client-fingerprint: chrome
+  name: 澳大利亚|62|0.47|49
+  password: UX82473651
+  port: 443
+  server: inviting-serval.otter826.click
+  skip-cert-verify: true
+  sni: inviting-serval.otter826.click
+  type: trojan
+  udp: true
+  network: tcp
+# cleanip 62 C · 0.36 MB/s
+- client-fingerprint: chrome
+  name: 澳大利亚|62|0.36|50
+  password: UX82473651
+  port: 443
+  server: liked-doe.otter826.click
+  skip-cert-verify: true
+  sni: liked-doe.otter826.click
+  type: trojan
+  udp: true
+  network: tcp
+# cleanip 61 C · 0.66 MB/s
+- name: 新加坡|61|0.66|51
+  password: ''
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
 # cleanip 60 C · 66.3 MB/s
-- name: 美国|60|66.3|26
+- name: 美国|60|66.3|52
   type: http
   server: 172.64.69.89
   port: 443
@@ -273,7 +631,7 @@ proxies:
   skip-cert-verify: true
   udp: true
 # cleanip 60 C · 57.6 MB/s
-- name: 美国|60|57.6|27
+- name: 美国|60|57.6|53
   type: http
   server: 172.64.68.89
   port: 443
@@ -284,30 +642,56 @@ proxy-groups:
 - name: Fast
   type: select
   proxies:
-  - 台湾|98|3.3|01
+  - 台湾|98|2.9|01
   - 香港|97|1|02
-  - 台湾|97|0|03
+  - 台湾|97|0.14|03
   - 越南|95|2.9|04
-  - 台湾|94|3.2|05
-  - 台湾|94|2.9|06
+  - 台湾|94|3.3|05
+  - 台湾|94|3.2|06
   - 台湾|94|1.8|07
-  - 美国|91|13.2|08
-  - 德国|75|6.2|09
-  - 德国|75|5.6|10
-  - 美国|72|6.8|11
-  - 美国|68|13.8|12
-  - 新加坡|68|3.3|13
-  - 新加坡|68|3.3|14
-  - 新加坡|68|3.2|15
-  - 新加坡|68|3.2|16
-  - 新加坡|68|3.1|17
-  - 美国|66|24.1|18
-  - 美国|66|23.8|19
-  - 美国|66|20.3|20
-  - 美国|66|18.3|21
-  - 美国|66|11.8|22
-  - 美国|66|9.6|23
-  - 巴西|65|5.8|24
-  - 新加坡|63|3.6|25
-  - 美国|60|66.3|26
-  - 美国|60|57.6|27
+  - 台湾|92|0|08
+  - 美国|91|13.2|09
+  - 美国|91|0.15|10
+  - 香港|88|0.52|11
+  - 香港|83|0.16|12
+  - 美国|82|0.22|13
+  - 瑞士|80|0.15|14
+  - 德国|75|6.2|15
+  - 德国|75|5.6|16
+  - 美国|73|6.8|17
+  - 德国|73|2.3|18
+  - 美国|73|2.1|19
+  - 美国|73|1.7|20
+  - 美国|73|0.55|21
+  - 美国|73|0.43|22
+  - 美国|73|0.39|23
+  - 美国|72|2.1|24
+  - 新加坡|72|1.2|25
+  - 泰国|72|0.55|26
+  - 美国|72|0.51|27
+  - 荷兰|69|0.2|28
+  - 荷兰|69|0.13|29
+  - 美国|68|13.8|30
+  - 新加坡|68|3.3|31
+  - 新加坡|68|3.3|32
+  - 新加坡|68|3.2|33
+  - 新加坡|68|3.2|34
+  - 新加坡|68|3.1|35
+  - 美国|68|1.1|36
+  - 西班牙|68|0.34|37
+  - 西班牙|68|0.18|38
+  - 美国|66|24.1|39
+  - 美国|66|23.8|40
+  - 美国|66|20.3|41
+  - 美国|66|18.3|42
+  - 美国|66|11.8|43
+  - 美国|66|9.6|44
+  - 巴西|65|5.8|45
+  - 法国|65|1.6|46
+  - 法国|64|1.8|47
+  - 新加坡|63|3.6|48
+  - 澳大利亚|62|0.47|49
+  - 澳大利亚|62|0.36|50
+  - 新加坡|61|0.66|51
+  - 美国|60|66.3|52
+  - 美国|60|57.6|53
