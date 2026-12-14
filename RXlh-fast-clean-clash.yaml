@@ -37,7 +37,15 @@ dns:
       - 240.0.0.0/4
 
 proxies:
-- name: 台湾|98|2.9|01
+- name: 台湾|98|3.3|01
+  password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- name: 台湾|98|2.9|02
   client-fingerprint: chrome
   password: 0324fbc29561
   port: 443
@@ -47,7 +55,16 @@ proxies:
   sni: px.ads.linkedin.com
   tls: true
   type: anytls
-- name: 香港|97|1|02
+- name: 台湾|98|0|03
+  client-fingerprint: chrome
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- name: 香港|97|1|04
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -55,30 +72,30 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 台湾|97|0.14|03
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 443
-  server: tw4-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  sni: tw4-cdn-route.couldflare-cdn.com
-- name: 越南|95|2.9|04
+- name: 越南|95|2.9|05
   type: socks5
   server: 221.133.22.51
   port: 62000
   udp: true
   username: KUs4xRXd
   password: 480w0Yy4
-- name: 台湾|94|3.3|05
-  password: 2902c46c8493
+- name: 香港|95|0.52|06
+  password: 0324fbc29561
   port: 443
-  server: er8u54dh.df6h451rh.xin
+  server: 5641sdds.df6h451rh.xin
   skip-cert-verify: true
-  sni: px.ads.linkedin.com
+  sni: images.ctfassets.net
   type: anytls
   udp: true
-- name: 台湾|94|3.2|06
+- name: 香港|95|0|07
+  type: anytls
+  server: 56481.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- name: 台湾|94|3.2|08
   type: anytls
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -86,7 +103,7 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 台湾|94|1.8|07
+- name: 台湾|94|1.8|09
   type: vless
   server: 154.9.247.40
   port: 443
@@ -99,16 +116,7 @@ proxies:
     short-id: 67e88077ab331caa
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 台湾|92|0|08
-  client-fingerprint: chrome
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: 美国|91|13.2|09
+- name: 美国|91|13.2|10
   type: socks5
   server: disp.oxylabs.io
   port: 8001
@@ -117,7 +125,7 @@ proxies:
   password: Elysia20009=
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 美国|91|0.15|10
+  name: 美国|91|0.15|11
   network: tcp
   port: 2087
   reality-opts:
@@ -130,14 +138,6 @@ proxies:
   uuid: 154c54e0-028d-4c8a-9512-7ad1588cce2a
   xudp: true
   servername: www.cloudflare.com
-- name: 香港|88|0.52|11
-  password: 0324fbc29561
-  port: 443
-  server: 5641sdds.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
 - name: 香港|83|0.16|12
   password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
   port: 55102
@@ -166,28 +166,14 @@ proxies:
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   xudp: true
   servername: db66aft.ch1.h1clayd.click
-- name: 德国|75|6.2|15
-  type: vmess
-  server: 91.107.169.224
-  port: 80
-  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    v2ray-http-upgrade: true
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.dns-look.space.
-- name: 德国|75|5.6|16
+- name: 德国|75|5.6|15
   type: vless
   server: london1.herfeishoo20.com
   port: 443
   uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
   udp: true
   network: ws
-- name: 美国|73|6.8|17
+- name: 美国|73|6.8|16
   type: hysteria2
   server: 173.249.207.119
   port: 443
@@ -195,7 +181,7 @@ proxies:
   sni: cfg.summerleaf.me
 - client-fingerprint: chrome
   encryption: none
-  name: 德国|73|2.3|18
+  name: 德国|73|2.3|17
   network: tcp
   port: 443
   reality-opts:
@@ -211,7 +197,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 美国|73|2.1|19
+  name: 美国|73|2.1|18
   network: tcp
   port: 23576
   reality-opts:
@@ -224,7 +210,7 @@ proxies:
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   xudp: true
   servername: fuck.rkn
-- name: 美国|73|1.7|20
+- name: 美国|73|1.7|19
   network: tcp
   port: 58
   server: 129.146.138.113
@@ -236,7 +222,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: android
-  name: 美国|73|0.55|21
+  name: 美国|73|0.55|20
   network: xhttp
   port: 443
   server: n3.x99999999x-s.kdns.fr
@@ -252,7 +238,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: android
-  name: 美国|73|0.43|22
+  name: 美国|73|0.43|21
   network: xhttp
   port: 443
   server: u9.000000805.kdns.fr
@@ -268,7 +254,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: android
-  name: 美国|73|0.39|23
+  name: 美国|73|0.39|22
   network: xhttp
   port: 443
   server: u4.000000805.kdns.fr
@@ -282,7 +268,7 @@ proxies:
     path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
   servername: u4.000000805.kdns.fr
 - client-fingerprint: chrome
-  name: 美国|72|2.1|24
+  name: 美国|72|2.1|23
   network: ws
   port: 443
   server: 188.164.248.143
@@ -298,7 +284,7 @@ proxies:
   servername: youtube-user1980ai.894565.xyz
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 新加坡|72|1.2|25
+  name: 新加坡|72|1.2|24
   network: tcp
   packet-encoding: xudp
   port: 8443
@@ -311,7 +297,7 @@ proxies:
   udp: true
   uuid: e64815c8-fb92-47aa-874c-fe34fa750ae7
   servername: www.apple.com
-- name: 泰国|72|0.55|26
+- name: 泰国|72|0.55|25
   network: ws
   port: 80
   server: aisplay.ais.co.th
@@ -322,7 +308,7 @@ proxies:
       Host: dz1wsoabehhmc.cloudfront.net
     path: /ggf
 - fingerprint: ''
-  name: 美国|72|0.51|27
+  name: 美国|72|0.51|26
   password: afacef5b14b6e315f63a996d
   port: 8443
   server: 72.249.200.68
@@ -335,7 +321,7 @@ proxies:
   encryption: none
   grpc-opts:
     grpc-service-name: 204adda7e3da
-  name: 荷兰|69|0.2|28
+  name: 荷兰|69|0.2|27
   network: grpc
   port: 443
   reality-opts:
@@ -350,7 +336,7 @@ proxies:
   servername: 717252g.nl8.h1clayd.click
 - client-fingerprint: ios
   encryption: none
-  name: 荷兰|69|0.13|29
+  name: 荷兰|69|0.13|28
   network: xhttp
   port: 443
   reality-opts:
@@ -366,13 +352,27 @@ proxies:
     path: /0616f2d729aa
   xudp: true
   servername: fc82dfx.nl8.h1clayd.click
-- name: 美国|68|13.8|30
+- name: 美国|68|13.8|29
   password: pxcq0elxyl75
   port: 44445
   server: brd.superproxy.io
   tls: true
   type: http
   username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-178.171.7.219
+- name: 德国|68|6.2|30
+  type: vmess
+  server: 91.107.169.224
+  port: 80
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    v2ray-http-upgrade: true
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.dns-look.space.
 - name: 新加坡|68|3.3|31
   type: ss
   server: 128.199.172.224
@@ -596,7 +596,29 @@ proxies:
   type: trojan
   udp: true
   network: tcp
-- name: 新加坡|61|0.66|51
+- name: 美国|60|66.3|51
+  type: http
+  server: 172.64.69.89
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 美国|60|57.6|52
+  type: http
+  server: 172.64.68.89
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 台湾|50|0.14|53
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: tw4-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  sni: tw4-cdn-route.couldflare-cdn.com
+- name: 新加坡|46|0.66|54
   password: ''
   port: 9443
   server: 149.88.99.209
@@ -606,55 +628,41 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 美国|60|66.3|52
-  type: http
-  server: 172.64.69.89
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 美国|60|57.6|53
-  type: http
-  server: 172.64.68.89
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
 
 proxy-groups:
   - name: Fast
     type: select
     proxies:
-      - 台湾|98|2.9|01
-      - 香港|97|1|02
-      - 台湾|97|0.14|03
-      - 越南|95|2.9|04
-      - 台湾|94|3.3|05
-      - 台湾|94|3.2|06
-      - 台湾|94|1.8|07
-      - 台湾|92|0|08
-      - 美国|91|13.2|09
-      - 美国|91|0.15|10
-      - 香港|88|0.52|11
+      - 台湾|98|3.3|01
+      - 台湾|98|2.9|02
+      - 台湾|98|0|03
+      - 香港|97|1|04
+      - 越南|95|2.9|05
+      - 香港|95|0.52|06
+      - 香港|95|0|07
+      - 台湾|94|3.2|08
+      - 台湾|94|1.8|09
+      - 美国|91|13.2|10
+      - 美国|91|0.15|11
       - 香港|83|0.16|12
       - 美国|82|0.22|13
       - 瑞士|80|0.15|14
-      - 德国|75|6.2|15
-      - 德国|75|5.6|16
-      - 美国|73|6.8|17
-      - 德国|73|2.3|18
-      - 美国|73|2.1|19
-      - 美国|73|1.7|20
-      - 美国|73|0.55|21
-      - 美国|73|0.43|22
-      - 美国|73|0.39|23
-      - 美国|72|2.1|24
-      - 新加坡|72|1.2|25
-      - 泰国|72|0.55|26
-      - 美国|72|0.51|27
-      - 荷兰|69|0.2|28
-      - 荷兰|69|0.13|29
-      - 美国|68|13.8|30
+      - 德国|75|5.6|15
+      - 美国|73|6.8|16
+      - 德国|73|2.3|17
+      - 美国|73|2.1|18
+      - 美国|73|1.7|19
+      - 美国|73|0.55|20
+      - 美国|73|0.43|21
+      - 美国|73|0.39|22
+      - 美国|72|2.1|23
+      - 新加坡|72|1.2|24
+      - 泰国|72|0.55|25
+      - 美国|72|0.51|26
+      - 荷兰|69|0.2|27
+      - 荷兰|69|0.13|28
+      - 美国|68|13.8|29
+      - 德国|68|6.2|30
       - 新加坡|68|3.3|31
       - 新加坡|68|3.3|32
       - 新加坡|68|3.2|33
@@ -675,9 +683,10 @@ proxy-groups:
       - 新加坡|63|3.6|48
       - 澳大利亚|62|0.47|49
       - 澳大利亚|62|0.36|50
-      - 新加坡|61|0.66|51
-      - 美国|60|66.3|52
-      - 美国|60|57.6|53
+      - 美国|60|66.3|51
+      - 美国|60|57.6|52
+      - 台湾|50|0.14|53
+      - 新加坡|46|0.66|54
 
 rules:
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
