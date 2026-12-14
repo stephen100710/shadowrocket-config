@@ -1,4 +1,4 @@
-# 2026-12-14 speeds refreshed from Simular Box test (36 ok, 15 fail=0)
+# 2026-12-14 merge pastee hqCvE3wk 60+ new nodes (12)
 
 proxies:
 # cleanip 98 A+ · 3.2 MB/s
@@ -229,9 +229,107 @@ proxies:
     mode: auto
     path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
   servername: u4.000000805.kdns.fr
+# cleanip 73 B · 0 MB/s
+- name: 美国|73|0|21
+  type: vless
+  server: 104.16.246.188
+  port: 443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-85obl8.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-85obl8.pages.dev
+# cleanip 73 B · 0 MB/s
+- name: 美国|73|0|22
+  type: vless
+  server: 104.16.243.52
+  port: 443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-qhtqmr.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-qhtqmr.pages.dev
+# cleanip 73 B · 0 MB/s
+- name: 美国|73|0|23
+  type: ss
+  server: 47.251.252.188
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+  udp: true
+# cleanip 73 B · 0 MB/s
+- name: 美国|73|0|24
+  type: vless
+  server: 104.16.248.114
+  port: 443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-mhn45m.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-mhn45m.pages.dev
+# cleanip 73 B · 0 MB/s
+- name: 美国|73|0|25
+  type: vless
+  server: 104.16.243.62
+  port: 443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-bwi392.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-bwi392.pages.dev
+# cleanip 73 B · 0 MB/s
+- name: 美国|73|0|26
+  type: vless
+  server: 104.16.241.185
+  port: 443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-8efn5y.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-8efn5y.pages.dev
+# cleanip 73 B · 0 MB/s
+- name: 美国|73|0|27
+  type: vless
+  server: cf.877774.xyz
+  port: 443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-e9q9ny.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-e9q9ny.pages.dev
 # cleanip 72 B · 39.56 MB/s
 - client-fingerprint: chrome
-  name: 美国|72|39.56|21
+  name: 美国|72|39.56|28
   network: ws
   port: 443
   server: 188.164.248.143
@@ -246,7 +344,7 @@ proxies:
     path: /youtube-user1980ai
   servername: youtube-user1980ai.894565.xyz
 # cleanip 72 B · 2.44 MB/s
-- name: 泰国|72|2.44|22
+- name: 泰国|72|2.44|29
   network: ws
   port: 80
   server: aisplay.ais.co.th
@@ -259,7 +357,7 @@ proxies:
 # cleanip 72 B · 2.18 MB/s
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 新加坡|72|2.18|23
+  name: 新加坡|72|2.18|30
   network: tcp
   packet-encoding: xudp
   port: 8443
@@ -274,7 +372,7 @@ proxies:
   servername: www.apple.com
 # cleanip 72 B · 0.38 MB/s
 - fingerprint: ''
-  name: 美国|72|0.38|24
+  name: 美国|72|0.38|31
   password: afacef5b14b6e315f63a996d
   port: 8443
   server: 72.249.200.68
@@ -288,7 +386,7 @@ proxies:
   encryption: none
   grpc-opts:
     grpc-service-name: 204adda7e3da
-  name: 荷兰|69|0.34|25
+  name: 荷兰|69|0.34|32
   network: grpc
   port: 443
   reality-opts:
@@ -304,7 +402,7 @@ proxies:
 # cleanip 69 C · 0.04 MB/s
 - client-fingerprint: ios
   encryption: none
-  name: 荷兰|69|0.04|26
+  name: 荷兰|69|0.04|33
   network: xhttp
   port: 443
   reality-opts:
@@ -321,7 +419,7 @@ proxies:
   xudp: true
   servername: fc82dfx.nl8.h1clayd.click
 # cleanip 68 C · 6.26 MB/s
-- name: 德国|68|6.26|27
+- name: 德国|68|6.26|34
   type: vmess
   server: 91.107.169.224
   port: 80
@@ -336,7 +434,7 @@ proxies:
     headers:
       Host: google.whatsapp.snapp.torob.basalam.dns-look.space.
 # cleanip 68 C · 3.32 MB/s
-- name: 新加坡|68|3.32|28
+- name: 新加坡|68|3.32|35
   type: ss
   server: 68.183.227.236
   port: 8080
@@ -344,7 +442,7 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
 # cleanip 68 C · 3.3 MB/s
-- name: 新加坡|68|3.3|29
+- name: 新加坡|68|3.3|36
   type: ss
   server: 68.183.227.45
   port: 8080
@@ -352,7 +450,7 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
 # cleanip 68 C · 3.27 MB/s
-- name: 新加坡|68|3.27|30
+- name: 新加坡|68|3.27|37
   type: ss
   server: 68.183.227.4
   port: 8080
@@ -360,7 +458,7 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
 # cleanip 68 C · 3.26 MB/s
-- name: 新加坡|68|3.26|31
+- name: 新加坡|68|3.26|38
   type: ss
   server: 68.183.235.240
   port: 8080
@@ -368,7 +466,7 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
 # cleanip 68 C · 3.06 MB/s
-- name: 新加坡|68|3.06|32
+- name: 新加坡|68|3.06|39
   type: ss
   server: 128.199.172.224
   port: 8080
@@ -379,7 +477,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: fbff9296e4c2
-  name: 西班牙|68|1.65|33
+  name: 西班牙|68|1.65|40
   network: grpc
   packet-encoding: xudp
   port: 443
@@ -397,7 +495,7 @@ proxies:
   encryption: none
   grpc-opts:
     grpc-service-name: fbff9296e4c2
-  name: 西班牙|68|1.51|34
+  name: 西班牙|68|1.51|41
   network: grpc
   port: 443
   reality-opts:
@@ -411,15 +509,60 @@ proxies:
   xudp: true
   servername: ec5a2bg.es2.hopnode.icu
 # cleanip 68 C · 0 MB/s
-- name: 美国|68|0|35
+- name: 美国|68|0|42
   password: pxcq0elxyl75
   port: 44445
   server: brd.superproxy.io
   tls: true
   type: http
   username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-178.171.7.219
+# cleanip 68 C · 0 MB/s
+- name: 美国|68|0|43
+  type: vless
+  server: 104.16.246.101
+  port: 443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-id69yf.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-id69yf.pages.dev
+# cleanip 68 C · 0 MB/s
+- name: 美国|68|0|44
+  type: vless
+  server: 104.16.240.47
+  port: 443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-d0tqfk.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-d0tqfk.pages.dev
+# cleanip 68 C · 0 MB/s
+- name: 美国|68|0|45
+  type: vless
+  server: 104.16.243.184
+  port: 443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-66fnh3.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-66fnh3.pages.dev
 # cleanip 66 C · 25.62 MB/s
-- name: 美国|66|25.62|36
+- name: 美国|66|25.62|46
   type: vless
   server: 207.244.243.12
   port: 443
@@ -433,7 +576,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 # cleanip 66 C · 24.61 MB/s
-- name: 美国|66|24.61|37
+- name: 美国|66|24.61|47
   type: vless
   server: 207.244.243.12
   port: 443
@@ -447,7 +590,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 # cleanip 66 C · 22.63 MB/s
-- name: 美国|66|22.63|38
+- name: 美国|66|22.63|48
   type: vless
   server: 207.244.243.12
   port: 443
@@ -461,7 +604,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: firefox
 # cleanip 66 C · 22.61 MB/s
-- name: 美国|66|22.61|39
+- name: 美国|66|22.61|49
   type: vless
   server: 207.244.243.12
   port: 443
@@ -475,7 +618,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: random
 # cleanip 66 C · 22.18 MB/s
-- name: 美国|66|22.18|40
+- name: 美国|66|22.18|50
   type: vless
   server: 207.244.243.12
   port: 443
@@ -489,7 +632,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: random
 # cleanip 66 C · 18.54 MB/s
-- name: 美国|66|18.54|41
+- name: 美国|66|18.54|51
   type: vless
   server: 207.244.243.12
   port: 443
@@ -502,8 +645,23 @@ proxies:
     short-id: d5f348390b201e86
   servername: www.cloudflare.com
   client-fingerprint: random
+# cleanip 66 C · 0 MB/s
+- name: 美国|66|0|52
+  type: vless
+  server: 104.16.252.131
+  port: 443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-08gxpi.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-08gxpi.pages.dev
 # cleanip 65 C · 5.07 MB/s
-- name: 巴西|65|5.07|42
+- name: 巴西|65|5.07|53
   port: 443
   server: 134.65.17.77
   skip-cert-verify: true
@@ -512,7 +670,7 @@ proxies:
 # cleanip 65 C · 0 MB/s
 - alterId: '0'
   cipher: auto
-  name: 法国|65|0|43
+  name: 法国|65|0|54
   network: tcp
   port: 1270
   server: 162.19.82.57
@@ -526,7 +684,7 @@ proxies:
 # cleanip 64 C · 0 MB/s
 - alterId: '0'
   cipher: auto
-  name: 法国|64|0|44
+  name: 法国|64|0|55
   network: tcp
   port: 1270
   server: 46.105.222.156
@@ -538,7 +696,7 @@ proxies:
   xudp: true
   servername: xmfhlpy.com
 # cleanip 63 C · 3.47 MB/s
-- name: 新加坡|63|3.47|45
+- name: 新加坡|63|3.47|56
   type: vless
   server: 66.90.116.135
   port: 443
@@ -553,7 +711,7 @@ proxies:
   client-fingerprint: safari
 # cleanip 62 C · 0.34 MB/s
 - client-fingerprint: chrome
-  name: 澳大利亚|62|0.34|46
+  name: 澳大利亚|62|0.34|57
   password: UX82473651
   port: 443
   server: inviting-serval.otter826.click
@@ -564,7 +722,7 @@ proxies:
   network: tcp
 # cleanip 62 C · 0.22 MB/s
 - client-fingerprint: chrome
-  name: 澳大利亚|62|0.22|47
+  name: 澳大利亚|62|0.22|58
   password: UX82473651
   port: 443
   server: liked-doe.otter826.click
@@ -573,8 +731,16 @@ proxies:
   type: trojan
   udp: true
   network: tcp
+# cleanip 62 C · 0 MB/s
+- name: 泰国|62|0|59
+  type: socks5
+  server: 87.81.70.239
+  port: 42000
+  udp: true
+  username: user2523
+  password: Ksnervw2
 # cleanip 60 C · 70.38 MB/s
-- name: 美国|60|70.38|48
+- name: 美国|60|70.38|60
   type: http
   server: 172.64.69.89
   port: 443
@@ -582,7 +748,7 @@ proxies:
   skip-cert-verify: true
   udp: true
 # cleanip 60 C · 63.98 MB/s
-- name: 美国|60|63.98|49
+- name: 美国|60|63.98|61
   type: http
   server: 172.64.68.89
   port: 443
@@ -590,7 +756,7 @@ proxies:
   skip-cert-verify: true
   udp: true
 # cleanip 50 C · 0.23 MB/s
-- name: 台湾|50|0.23|50
+- name: 台湾|50|0.23|62
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: tw4-cdn-route.couldflare-cdn.com
@@ -599,7 +765,7 @@ proxies:
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   sni: tw4-cdn-route.couldflare-cdn.com
 # cleanip 46 D · 0 MB/s
-- name: 新加坡|46|0|51
+- name: 新加坡|46|0|63
   password: ''
   port: 9443
   server: 149.88.99.209
@@ -633,34 +799,46 @@ proxy-groups:
   - 美国|73|0|18
   - 美国|73|0|19
   - 美国|73|0|20
-  - 美国|72|39.56|21
-  - 泰国|72|2.44|22
-  - 新加坡|72|2.18|23
-  - 美国|72|0.38|24
-  - 荷兰|69|0.34|25
-  - 荷兰|69|0.04|26
-  - 德国|68|6.26|27
-  - 新加坡|68|3.32|28
-  - 新加坡|68|3.3|29
-  - 新加坡|68|3.27|30
-  - 新加坡|68|3.26|31
-  - 新加坡|68|3.06|32
-  - 西班牙|68|1.65|33
-  - 西班牙|68|1.51|34
-  - 美国|68|0|35
-  - 美国|66|25.62|36
-  - 美国|66|24.61|37
-  - 美国|66|22.63|38
-  - 美国|66|22.61|39
-  - 美国|66|22.18|40
-  - 美国|66|18.54|41
-  - 巴西|65|5.07|42
-  - 法国|65|0|43
-  - 法国|64|0|44
-  - 新加坡|63|3.47|45
-  - 澳大利亚|62|0.34|46
-  - 澳大利亚|62|0.22|47
-  - 美国|60|70.38|48
-  - 美国|60|63.98|49
-  - 台湾|50|0.23|50
-  - 新加坡|46|0|51
+  - 美国|73|0|21
+  - 美国|73|0|22
+  - 美国|73|0|23
+  - 美国|73|0|24
+  - 美国|73|0|25
+  - 美国|73|0|26
+  - 美国|73|0|27
+  - 美国|72|39.56|28
+  - 泰国|72|2.44|29
+  - 新加坡|72|2.18|30
+  - 美国|72|0.38|31
+  - 荷兰|69|0.34|32
+  - 荷兰|69|0.04|33
+  - 德国|68|6.26|34
+  - 新加坡|68|3.32|35
+  - 新加坡|68|3.3|36
+  - 新加坡|68|3.27|37
+  - 新加坡|68|3.26|38
+  - 新加坡|68|3.06|39
+  - 西班牙|68|1.65|40
+  - 西班牙|68|1.51|41
+  - 美国|68|0|42
+  - 美国|68|0|43
+  - 美国|68|0|44
+  - 美国|68|0|45
+  - 美国|66|25.62|46
+  - 美国|66|24.61|47
+  - 美国|66|22.63|48
+  - 美国|66|22.61|49
+  - 美国|66|22.18|50
+  - 美国|66|18.54|51
+  - 美国|66|0|52
+  - 巴西|65|5.07|53
+  - 法国|65|0|54
+  - 法国|64|0|55
+  - 新加坡|63|3.47|56
+  - 澳大利亚|62|0.34|57
+  - 澳大利亚|62|0.22|58
+  - 泰国|62|0|59
+  - 美国|60|70.38|60
+  - 美国|60|63.98|61
+  - 台湾|50|0.23|62
+  - 新加坡|46|0|63
