@@ -1,8 +1,8 @@
-# 2026-12-16 merge 60+, unmeasured old 90+ kept (incl 台湾|94|0), scores updated
+# 2026-12-16 speeds refreshed from Colab test (28 ok, 3 fail=0)
 
 proxies:
-# cleanip 98 A+ · 0.99 MB/s
-- name: 台湾|98|0.99|01
+# cleanip 98 A+ · 0.74 MB/s
+- name: 台湾|98|0.74|01
   client-fingerprint: chrome
   password: 0324fbc29561
   port: 443
@@ -29,8 +29,16 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-# cleanip 95 A+ · 0.03 MB/s
-- name: 香港|95|0.03|04
+# cleanip 95 A+ · 1.96 MB/s
+- name: 越南|95|1.96|04
+  type: socks5
+  server: 221.133.22.51
+  port: 62000
+  udp: true
+  username: KUs4xRXd
+  password: 480w0Yy4
+# cleanip 95 A+ · 0.82 MB/s
+- name: 香港|95|0.82|05
   type: anytls
   server: 56481.df6h451rh.xin
   port: 443
@@ -38,14 +46,6 @@ proxies:
   udp: true
   sni: images.ctfassets.net
   skip-cert-verify: true
-# cleanip 95 A+ · 0 MB/s
-- name: 越南|95|0|05
-  type: socks5
-  server: 221.133.22.51
-  port: 62000
-  udp: true
-  username: KUs4xRXd
-  password: 480w0Yy4
 # cleanip 95 A+ · 0 MB/s
 - name: 香港|95|0|06
   password: 0324fbc29561
@@ -55,8 +55,8 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-# cleanip 94 A+ · 1.04 MB/s
-- name: 台湾|94|1.04|07
+# cleanip 94 A+ · 2.73 MB/s
+- name: 台湾|94|2.73|07
   type: anytls
   server: rtifgjdr.df6h451rh.xin
   port: 443
@@ -74,8 +74,8 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-# cleanip 94 A+ · 0 MB/s
-- name: 台湾|94|0|09
+# cleanip 94 A+ · 0.01 MB/s
+- name: 台湾|94|0.01|09
   type: vless
   server: 154.9.247.40
   port: 443
@@ -88,8 +88,8 @@ proxies:
     short-id: 67e88077ab331caa
   servername: www.cloudflare.com
   client-fingerprint: chrome
-# cleanip 92 A+ · 3.2 MB/s
-- name: 台湾|92|3.2|10
+# cleanip 92 A+ · 1.01 MB/s
+- name: 台湾|92|1.01|10
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -113,10 +113,10 @@ proxies:
   uuid: 154c54e0-028d-4c8a-9512-7ad1588cce2a
   xudp: true
   servername: www.cloudflare.com
-# cleanip 80 A · 0.68 MB/s
+# cleanip 80 A · 2.34 MB/s
 - client-fingerprint: chrome
   encryption: none
-  name: 瑞士|80|0.68|12
+  name: 瑞士|80|2.34|12
   network: tcp
   port: 443
   reality-opts:
@@ -129,49 +129,26 @@ proxies:
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   xudp: true
   servername: db66aft.ch1.h1clayd.click
-# cleanip 75 B · 0.53 MB/s
-- name: 德国|75|0.53|13
+# cleanip 75 B · 2.14 MB/s
+- name: 德国|75|2.14|13
+  type: vless
+  server: ci.cloudof1.ir
+  port: 2053
+  uuid: 870b0f3f-fb1b-400c-98e9-49a5ea0e9188
+  udp: true
+# cleanip 75 B · 0.02 MB/s
+- name: 德国|75|0.02|14
   type: vless
   server: london1.herfeishoo20.com
   port: 443
   uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
   udp: true
   network: ws
-# cleanip 75 B · 0 MB/s
-- name: 德国|75|0|14
-  type: vless
-  server: ci.cloudof1.ir
-  port: 2053
-  uuid: 870b0f3f-fb1b-400c-98e9-49a5ea0e9188
-  udp: true
-# cleanip 73 B · 0 MB/s
-- name: 美国|73|0|15
-  network: tcp
-  port: 58
-  server: 129.146.138.113
-  type: vless
-  udp: true
-  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
-  xudp: true
-  servername: xinxuanx.duckdns.org
-# cleanip 73 B · 0 MB/s
-- name: 德国|73|0|16
-  type: vless
-  server: brookhaven.moltex.click
-  port: 443
-  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
-  udp: true
-  tls: true
-  servername: brookhaven.moltex.click
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: glush.wifi.v1
-# cleanip 73 B · 0 MB/s
+# cleanip 73 B · 2.91 MB/s
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 美国|73|0|17
+  name: 美国|73|2.91|15
   network: tcp
   port: 23576
   reality-opts:
@@ -184,8 +161,31 @@ proxies:
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   xudp: true
   servername: fuck.rkn
-# cleanip 72 B · 2.44 MB/s
-- name: 泰国|72|2.44|18
+# cleanip 73 B · 1.83 MB/s
+- name: 美国|73|1.83|16
+  network: tcp
+  port: 58
+  server: 129.146.138.113
+  type: vless
+  udp: true
+  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
+  xudp: true
+  servername: xinxuanx.duckdns.org
+# cleanip 73 B · 0 MB/s
+- name: 德国|73|0|17
+  type: vless
+  server: brookhaven.moltex.click
+  port: 443
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
+  udp: true
+  tls: true
+  servername: brookhaven.moltex.click
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.wifi.v1
+# cleanip 72 B · 2.23 MB/s
+- name: 泰国|72|2.23|18
   network: ws
   port: 80
   server: aisplay.ais.co.th
@@ -195,8 +195,8 @@ proxies:
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
     path: /ggf
-# cleanip 71 B · 0 MB/s
-- name: 泰国|71|0|19
+# cleanip 71 B · 1.55 MB/s
+- name: 泰国|71|1.55|19
   type: socks5
   server: 131.143.142.68
   port: 62000
@@ -217,16 +217,16 @@ proxies:
     short-id: 174f04d72624a174
   servername: e9cc2et.se-p1.hopnode.icu
   client-fingerprint: firefox
-# cleanip 68 C · 3.32 MB/s
-- name: 新加坡|68|3.32|21
+# cleanip 68 C · 3.26 MB/s
+- name: 新加坡|68|3.26|21
   type: ss
   server: 68.183.227.236
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
-# cleanip 68 C · 3.26 MB/s
-- name: 新加坡|68|3.26|22
+# cleanip 68 C · 3.08 MB/s
+- name: 新加坡|68|3.08|22
   type: ss
   server: 68.183.235.240
   port: 8080
@@ -241,8 +241,8 @@ proxies:
   password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
   udp: true
   sni: atlhk1.jueduibupao.top
-# cleanip 67 C · 25.62 MB/s
-- name: 美国|67|25.62|24
+# cleanip 67 C · 16.68 MB/s
+- name: 美国|67|16.68|24
   type: vless
   server: 207.244.243.12
   port: 443
@@ -255,8 +255,8 @@ proxies:
     short-id: d5f348390b201e86
   servername: www.cloudflare.com
   client-fingerprint: chrome
-# cleanip 67 C · 6.26 MB/s
-- name: 德国|67|6.26|25
+# cleanip 67 C · 5.42 MB/s
+- name: 德国|67|5.42|25
   type: vmess
   server: 91.107.169.224
   port: 80
@@ -270,17 +270,10 @@ proxies:
     v2ray-http-upgrade: true
     headers:
       Host: google.whatsapp.snapp.torob.basalam.dns-look.space.
-# cleanip 65 C · 5.07 MB/s
-- name: 巴西|65|5.07|26
-  port: 443
-  server: 134.65.17.77
-  skip-cert-verify: true
-  tls: true
-  type: http
-# cleanip 65 C · 0 MB/s
+# cleanip 65 C · 5.09 MB/s
 - alterId: '0'
   cipher: auto
-  name: 法国|65|0|27
+  name: 法国|65|5.09|26
   network: tcp
   port: 1270
   server: 162.19.82.57
@@ -291,10 +284,17 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-# cleanip 64 C · 0 MB/s
+# cleanip 65 C · 4.37 MB/s
+- name: 巴西|65|4.37|27
+  port: 443
+  server: 134.65.17.77
+  skip-cert-verify: true
+  tls: true
+  type: http
+# cleanip 64 C · 4.59 MB/s
 - alterId: '0'
   cipher: auto
-  name: 法国|64|0|28
+  name: 法国|64|4.59|28
   network: tcp
   port: 1270
   server: 46.105.222.156
@@ -305,8 +305,8 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-# cleanip 63 C · 0 MB/s
-- name: 加拿大|63|0|29
+# cleanip 63 C · 13.53 MB/s
+- name: 加拿大|63|13.53|29
   type: vmess
   server: 178.93.212.80
   port: 1270
@@ -316,8 +316,8 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-# cleanip 62 C · 0 MB/s
-- name: 荷兰|62|0|30
+# cleanip 62 C · 0.01 MB/s
+- name: 荷兰|62|0.01|30
   type: vless
   server: f96eb7fd66d4.salzivo.ir
   port: 5531
@@ -329,8 +329,8 @@ proxies:
     short-id: 67d105061597d8aa
   servername: www.hetzner.com
   client-fingerprint: chrome
-# cleanip 60 C · 70.38 MB/s
-- name: 美国|60|70.38|31
+# cleanip 60 C · 31.82 MB/s
+- name: 美国|60|31.82|31
   type: http
   server: 172.64.69.89
   port: 443
@@ -341,34 +341,34 @@ proxy-groups:
 - name: Fast
   type: select
   proxies:
-  - 台湾|98|0.99|01
+  - 台湾|98|0.74|01
   - 台湾|98|0|02
   - 香港|96|0|03
-  - 香港|95|0.03|04
-  - 越南|95|0|05
+  - 越南|95|1.96|04
+  - 香港|95|0.82|05
   - 香港|95|0|06
-  - 台湾|94|1.04|07
+  - 台湾|94|2.73|07
   - 台湾|94|0.12|08
-  - 台湾|94|0|09
-  - 台湾|92|3.2|10
+  - 台湾|94|0.01|09
+  - 台湾|92|1.01|10
   - 美国|91|0|11
-  - 瑞士|80|0.68|12
-  - 德国|75|0.53|13
-  - 德国|75|0|14
-  - 美国|73|0|15
-  - 德国|73|0|16
-  - 美国|73|0|17
-  - 泰国|72|2.44|18
-  - 泰国|71|0|19
+  - 瑞士|80|2.34|12
+  - 德国|75|2.14|13
+  - 德国|75|0.02|14
+  - 美国|73|2.91|15
+  - 美国|73|1.83|16
+  - 德国|73|0|17
+  - 泰国|72|2.23|18
+  - 泰国|71|1.55|19
   - 瑞典|69|0|20
-  - 新加坡|68|3.32|21
-  - 新加坡|68|3.26|22
+  - 新加坡|68|3.26|21
+  - 新加坡|68|3.08|22
   - 香港|68|0|23
-  - 美国|67|25.62|24
-  - 德国|67|6.26|25
-  - 巴西|65|5.07|26
-  - 法国|65|0|27
-  - 法国|64|0|28
-  - 加拿大|63|0|29
-  - 荷兰|62|0|30
-  - 美国|60|70.38|31
+  - 美国|67|16.68|24
+  - 德国|67|5.42|25
+  - 法国|65|5.09|26
+  - 巴西|65|4.37|27
+  - 法国|64|4.59|28
+  - 加拿大|63|13.53|29
+  - 荷兰|62|0.01|30
+  - 美国|60|31.82|31
