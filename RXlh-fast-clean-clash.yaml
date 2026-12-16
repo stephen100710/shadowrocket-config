@@ -102,7 +102,20 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 台湾|92|3.2|09
+- name: 台湾|94|0|09
+  type: vless
+  server: 154.9.247.40
+  port: 443
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 台湾|92|3.2|10
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -112,7 +125,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 美国|91|0|10
+  name: 美国|91|0|11
   network: tcp
   port: 2087
   reality-opts:
@@ -127,7 +140,7 @@ proxies:
   servername: www.cloudflare.com
 - client-fingerprint: chrome
   encryption: none
-  name: 瑞士|80|0.68|11
+  name: 瑞士|80|0.68|12
   network: tcp
   port: 443
   reality-opts:
@@ -140,20 +153,20 @@ proxies:
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   xudp: true
   servername: db66aft.ch1.h1clayd.click
-- name: 德国|75|0.53|12
+- name: 德国|75|0.53|13
   type: vless
   server: london1.herfeishoo20.com
   port: 443
   uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
   udp: true
   network: ws
-- name: 德国|75|0|13
+- name: 德国|75|0|14
   type: vless
   server: ci.cloudof1.ir
   port: 2053
   uuid: 870b0f3f-fb1b-400c-98e9-49a5ea0e9188
   udp: true
-- name: 美国|73|0|14
+- name: 美国|73|0|15
   network: tcp
   port: 58
   server: 129.146.138.113
@@ -162,7 +175,7 @@ proxies:
   uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
   xudp: true
   servername: xinxuanx.duckdns.org
-- name: 德国|73|0|15
+- name: 德国|73|0|16
   type: vless
   server: brookhaven.moltex.click
   port: 443
@@ -177,7 +190,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 美国|73|0|16
+  name: 美国|73|0|17
   network: tcp
   port: 23576
   reality-opts:
@@ -190,7 +203,7 @@ proxies:
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   xudp: true
   servername: fuck.rkn
-- name: 泰国|72|2.44|17
+- name: 泰国|72|2.44|18
   network: ws
   port: 80
   server: aisplay.ais.co.th
@@ -200,14 +213,14 @@ proxies:
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
     path: /ggf
-- name: 泰国|71|0|18
+- name: 泰国|71|0|19
   type: socks5
   server: 131.143.142.68
   port: 62000
   udp: true
   username: 91X6zEp7
   password: 4bnDELxq
-- name: 瑞典|69|0|19
+- name: 瑞典|69|0|20
   type: vless
   server: 109.66.98.59
   port: 443
@@ -220,28 +233,28 @@ proxies:
     short-id: 174f04d72624a174
   servername: e9cc2et.se-p1.hopnode.icu
   client-fingerprint: firefox
-- name: 新加坡|68|3.32|20
+- name: 新加坡|68|3.32|21
   type: ss
   server: 68.183.227.236
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
-- name: 新加坡|68|3.26|21
+- name: 新加坡|68|3.26|22
   type: ss
   server: 68.183.235.240
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
-- name: 香港|68|0|22
+- name: 香港|68|0|23
   type: anytls
   server: h1.woyaosongwaimai.top
   port: 55001
   password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
   udp: true
   sni: atlhk1.jueduibupao.top
-- name: 美国|67|25.62|23
+- name: 美国|67|25.62|24
   type: vless
   server: 207.244.243.12
   port: 443
@@ -254,7 +267,7 @@ proxies:
     short-id: d5f348390b201e86
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 德国|67|6.26|24
+- name: 德国|67|6.26|25
   type: vmess
   server: 91.107.169.224
   port: 80
@@ -268,7 +281,7 @@ proxies:
     v2ray-http-upgrade: true
     headers:
       Host: google.whatsapp.snapp.torob.basalam.dns-look.space.
-- name: 巴西|65|5.07|25
+- name: 巴西|65|5.07|26
   port: 443
   server: 134.65.17.77
   skip-cert-verify: true
@@ -276,7 +289,7 @@ proxies:
   type: http
 - alterId: '0'
   cipher: auto
-  name: 法国|65|0|26
+  name: 法国|65|0|27
   network: tcp
   port: 1270
   server: 162.19.82.57
@@ -289,7 +302,7 @@ proxies:
   servername: xmfhlpy.com
 - alterId: '0'
   cipher: auto
-  name: 法国|64|0|27
+  name: 法国|64|0|28
   network: tcp
   port: 1270
   server: 46.105.222.156
@@ -300,7 +313,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 加拿大|63|0|28
+- name: 加拿大|63|0|29
   type: vmess
   server: 178.93.212.80
   port: 1270
@@ -310,7 +323,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 荷兰|62|0|29
+- name: 荷兰|62|0|30
   type: vless
   server: f96eb7fd66d4.salzivo.ir
   port: 5531
@@ -322,7 +335,7 @@ proxies:
     short-id: 67d105061597d8aa
   servername: www.hetzner.com
   client-fingerprint: chrome
-- name: 美国|60|70.38|30
+- name: 美国|60|70.38|31
   type: http
   server: 172.64.69.89
   port: 443
@@ -342,28 +355,29 @@ proxy-groups:
       - 香港|95|0|06
       - 台湾|94|1.04|07
       - 台湾|94|0.12|08
-      - 台湾|92|3.2|09
-      - 美国|91|0|10
-      - 瑞士|80|0.68|11
-      - 德国|75|0.53|12
-      - 德国|75|0|13
-      - 美国|73|0|14
-      - 德国|73|0|15
-      - 美国|73|0|16
-      - 泰国|72|2.44|17
-      - 泰国|71|0|18
-      - 瑞典|69|0|19
-      - 新加坡|68|3.32|20
-      - 新加坡|68|3.26|21
-      - 香港|68|0|22
-      - 美国|67|25.62|23
-      - 德国|67|6.26|24
-      - 巴西|65|5.07|25
-      - 法国|65|0|26
-      - 法国|64|0|27
-      - 加拿大|63|0|28
-      - 荷兰|62|0|29
-      - 美国|60|70.38|30
+      - 台湾|94|0|09
+      - 台湾|92|3.2|10
+      - 美国|91|0|11
+      - 瑞士|80|0.68|12
+      - 德国|75|0.53|13
+      - 德国|75|0|14
+      - 美国|73|0|15
+      - 德国|73|0|16
+      - 美国|73|0|17
+      - 泰国|72|2.44|18
+      - 泰国|71|0|19
+      - 瑞典|69|0|20
+      - 新加坡|68|3.32|21
+      - 新加坡|68|3.26|22
+      - 香港|68|0|23
+      - 美国|67|25.62|24
+      - 德国|67|6.26|25
+      - 巴西|65|5.07|26
+      - 法国|65|0|27
+      - 法国|64|0|28
+      - 加拿大|63|0|29
+      - 荷兰|62|0|30
+      - 美国|60|70.38|31
 
 rules:
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
