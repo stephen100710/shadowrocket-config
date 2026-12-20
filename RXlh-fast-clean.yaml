@@ -161,7 +161,7 @@ proxies:
   name: 美国|74|0|16
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 185.155.103.209
+  server: 23.175.145.172
   type: ss
 # cleanip 74 B · 0 MB/s
 - cipher: aes-256-gcm
