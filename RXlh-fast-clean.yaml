@@ -1,4 +1,4 @@
-# 2026-12-19 add Belgium 80
+# 2026-12-20 merge chengaopan 70+ dedup
 
 proxies:
 # cleanip 98 A+ · 2.88 MB/s
@@ -19,8 +19,28 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
+# cleanip 97 A+ · 0 MB/s
+- client-fingerprint: chrome
+  name: 台湾|97|0|03
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+# cleanip 97 A+ · 0 MB/s
+- client-fingerprint: chrome
+  name: 台湾|97|0|04
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
 # cleanip 95 A+ · 2.91 MB/s
-- name: 越南|95|2.91|03
+- name: 越南|95|2.91|05
   type: socks5
   server: 221.133.22.51
   port: 62000
@@ -28,7 +48,7 @@ proxies:
   username: KUs4xRXd
   password: 480w0Yy4
 # cleanip 95 A+ · 0.52 MB/s
-- name: 香港|95|0.52|04
+- name: 香港|95|0.52|06
   type: anytls
   server: 56481.df6h451rh.xin
   port: 443
@@ -37,14 +57,14 @@ proxies:
   sni: images.ctfassets.net
   skip-cert-verify: true
 # cleanip 90 A+ · 0.26 MB/s
-- name: 越南|90|0.26|05
+- name: 越南|90|0.26|07
   password: jHsK2gqs
   port: 62000
   server: 103.184.113.164
   type: socks5
   username: qT46DZLv
 # cleanip 90 A+ · 0.13 MB/s
-- name: 台湾|90|0.13|06
+- name: 台湾|90|0.13|08
   client-fingerprint: chrome
   password: 0324fbc29561
   port: 443
@@ -54,7 +74,7 @@ proxies:
   type: anytls
   udp: true
 # cleanip 90 A+ · 0 MB/s
-- name: 比利时|90|0|07
+- name: 比利时|90|0|09
   type: vless
   server: 82.152.192.65
   port: 52014
@@ -70,7 +90,7 @@ proxies:
 # cleanip 80 A · 0.8 MB/s
 - client-fingerprint: chrome
   encryption: none
-  name: 瑞士|80|0.8|08
+  name: 瑞士|80|0.8|10
   network: tcp
   port: 443
   reality-opts:
@@ -84,7 +104,7 @@ proxies:
   xudp: true
   servername: db66aft.ch1.h1clayd.click
 # cleanip 80 A · 0 MB/s
-- name: 比利时|80|0|09
+- name: 比利时|80|0|11
   type: vmess
   server: 82.152.192.151
   port: 11371
@@ -95,8 +115,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   client-fingerprint: chrome
+# cleanip 76 B · 0 MB/s
+- cipher: aes-256-gcm
+  name: 以色列|76|0|12
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.176.255.18
+  type: ss
 # cleanip 75 B · 0.02 MB/s
-- name: 德国|75|0.02|10
+- name: 德国|75|0.02|13
   type: vless
   server: london1.herfeishoo20.com
   port: 443
@@ -104,7 +131,7 @@ proxies:
   udp: true
   network: ws
 # cleanip 74 B · 0 MB/s
-- name: 美国|74|0|11
+- name: 美国|74|0|14
   type: vless
   server: 76.9.109.79
   port: 52014
@@ -117,10 +144,51 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+# cleanip 74 B · 0 MB/s
+- alterId: 0
+  cipher: auto
+  name: 美国|74|0|15
+  port: 1270
+  server: 45.43.206.89
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+# cleanip 74 B · 0 MB/s
+- cipher: aes-256-gcm
+  name: 美国|74|0|16
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.155.103.209
+  type: ss
+# cleanip 74 B · 0 MB/s
+- cipher: aes-256-gcm
+  name: 美国|74|0|17
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.9
+  type: ss
+  udp: true
+# cleanip 74 B · 0 MB/s
+- alterId: '0'
+  cipher: auto
+  name: 美国|74|0|18
+  network: tcp
+  port: 1270
+  server: 95.215.201.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 # cleanip 73 B · 22.39 MB/s
 - alterId: '0'
   cipher: auto
-  name: 美国|73|22.39|12
+  name: 美国|73|22.39|19
   network: tcp
   port: 11371
   server: 40.160.12.168
@@ -134,7 +202,7 @@ proxies:
 # cleanip 73 B · 22.2 MB/s
 - alterId: 0
   cipher: auto
-  name: 加拿大|73|22.2|13
+  name: 加拿大|73|22.2|20
   network: tcp
   port: 1270
   server: 178.93.212.98
@@ -145,7 +213,7 @@ proxies:
 # cleanip 73 B · 8.17 MB/s
 - alterId: 0
   cipher: auto
-  name: 英国|73|8.17|14
+  name: 英国|73|8.17|21
   port: 11371
   server: 87.82.61.24
   skip-cert-verify: true
@@ -156,7 +224,7 @@ proxies:
   servername: xmfhlpy.com
 # cleanip 73 B · 7.84 MB/s
 - cipher: aes-256-gcm
-  name: 西班牙|73|7.84|15
+  name: 西班牙|73|7.84|22
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 93.177.115.81
@@ -164,7 +232,7 @@ proxies:
 # cleanip 73 B · 7.61 MB/s
 - alterId: 0
   cipher: auto
-  name: 法国|73|7.61|16
+  name: 法国|73|7.61|23
   port: 11371
   server: 91.134.35.39
   skip-cert-verify: true
@@ -176,7 +244,7 @@ proxies:
 # cleanip 73 B · 7.43 MB/s
 - client-fingerprint: chrome
   encryption: none
-  name: 法国|73|7.43|17
+  name: 法国|73|7.43|24
   network: xhttp
   port: 32202
   reality-opts:
@@ -196,7 +264,7 @@ proxies:
 # cleanip 73 B · 7.04 MB/s
 - alterId: '0'
   cipher: auto
-  name: 法国|73|7.04|18
+  name: 法国|73|7.04|25
   network: tcp
   port: 11371
   server: 91.134.35.19
@@ -211,7 +279,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 美国|73|4.06|19
+  name: 美国|73|4.06|26
   network: tcp
   port: 23576
   reality-opts:
@@ -225,7 +293,7 @@ proxies:
   xudp: true
   servername: fuck.rkn
 # cleanip 73 B · 0 MB/s
-- name: 德国|73|0|20
+- name: 德国|73|0|27
   type: vless
   server: 151.242.31.187
   port: 52014
@@ -239,7 +307,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 # cleanip 72 B · 64.03 MB/s
-- name: 美国|72|64.03|21
+- name: 美国|72|64.03|28
   server: 68.67.199.204
   port: 11371
   type: vmess
@@ -252,7 +320,7 @@ proxies:
 # cleanip 72 B · 35.94 MB/s
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 美国|72|35.94|22
+  name: 美国|72|35.94|29
   network: tcp
   port: 52014
   reality-opts:
@@ -265,7 +333,7 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 # cleanip 72 B · 2.16 MB/s
-- name: 泰国|72|2.16|23
+- name: 泰国|72|2.16|30
   network: ws
   port: 80
   server: aisplay.ais.co.th
@@ -276,7 +344,7 @@ proxies:
       Host: dz1wsoabehhmc.cloudfront.net
     path: /ggf
 # cleanip 72 B · 0 MB/s
-- name: 美国|72|0|24
+- name: 美国|72|0|31
   type: vless
   server: 173.232.182.7
   port: 52014
@@ -290,7 +358,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 # cleanip 72 B · 0 MB/s
-- name: 美国|72|0|25
+- name: 美国|72|0|32
   type: vmess
   server: 45.43.192.69
   port: 11371
@@ -301,10 +369,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   client-fingerprint: chrome
+# cleanip 72 B · 0 MB/s
+- cipher: aes-256-gcm
+  name: 西班牙|72|0|33
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.78.45
+  type: ss
+  udp: true
 # cleanip 71 B · 4.41 MB/s
 - client-fingerprint: chrome
   encryption: none
-  name: 瑞典|71|4.41|26
+  name: 瑞典|71|4.41|34
   network: tcp
   port: 443
   reality-opts:
@@ -317,33 +393,65 @@ proxies:
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   xudp: true
   servername: 6d0d3ct.se5.h1clayd.shop
+# cleanip 71 B · 0 MB/s
+- alterId: '0'
+  cipher: auto
+  name: 荷兰|71|0|35
+  network: tcp
+  port: 1270
+  server: 147.90.31.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+# cleanip 70 B · 0 MB/s
+- cipher: aes-256-gcm
+  name: 美国|70|0|36
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.63
+  type: ss
+  udp: true
 proxy-groups:
 - name: Fast
   type: select
   proxies:
   - 台湾|98|2.88|01
   - 台湾|98|0.26|02
-  - 越南|95|2.91|03
-  - 香港|95|0.52|04
-  - 越南|90|0.26|05
-  - 台湾|90|0.13|06
-  - 比利时|90|0|07
-  - 瑞士|80|0.8|08
-  - 比利时|80|0|09
-  - 德国|75|0.02|10
-  - 美国|74|0|11
-  - 美国|73|22.39|12
-  - 加拿大|73|22.2|13
-  - 英国|73|8.17|14
-  - 西班牙|73|7.84|15
-  - 法国|73|7.61|16
-  - 法国|73|7.43|17
-  - 法国|73|7.04|18
-  - 美国|73|4.06|19
-  - 德国|73|0|20
-  - 美国|72|64.03|21
-  - 美国|72|35.94|22
-  - 泰国|72|2.16|23
-  - 美国|72|0|24
-  - 美国|72|0|25
-  - 瑞典|71|4.41|26
+  - 台湾|97|0|03
+  - 台湾|97|0|04
+  - 越南|95|2.91|05
+  - 香港|95|0.52|06
+  - 越南|90|0.26|07
+  - 台湾|90|0.13|08
+  - 比利时|90|0|09
+  - 瑞士|80|0.8|10
+  - 比利时|80|0|11
+  - 以色列|76|0|12
+  - 德国|75|0.02|13
+  - 美国|74|0|14
+  - 美国|74|0|15
+  - 美国|74|0|16
+  - 美国|74|0|17
+  - 美国|74|0|18
+  - 美国|73|22.39|19
+  - 加拿大|73|22.2|20
+  - 英国|73|8.17|21
+  - 西班牙|73|7.84|22
+  - 法国|73|7.61|23
+  - 法国|73|7.43|24
+  - 法国|73|7.04|25
+  - 美国|73|4.06|26
+  - 德国|73|0|27
+  - 美国|72|64.03|28
+  - 美国|72|35.94|29
+  - 泰国|72|2.16|30
+  - 美国|72|0|31
+  - 美国|72|0|32
+  - 西班牙|72|0|33
+  - 瑞典|71|4.41|34
+  - 荷兰|71|0|35
+  - 美国|70|0|36
