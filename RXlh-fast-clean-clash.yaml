@@ -37,15 +37,14 @@ dns:
       - 240.0.0.0/4
 
 proxies:
-- name: 台湾|98|0.26|01
-  password: 2902c46c8493
+- name: 台湾|95|0|01
+  server: rtifgjdr.df6h451rh.xin
   port: 443
-  server: er8u54dh.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
   type: anytls
+  password: 2902c46c8493
   udp: true
-- name: 香港|97|0.52|02
+  skip-cert-verify: true
+- name: 香港|94|0.52|02
   type: anytls
   server: 56481.df6h451rh.xin
   port: 443
@@ -53,24 +52,16 @@ proxies:
   udp: true
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 香港|95|0|03
+- name: 香港|94|0|03
   type: anytls
-  server: 5641sdds.df6h451rh.xin
+  server: ibsdsf.df6h451rh.xin
   port: 443
-  password: 0324fbc29561
+  password: 2902c46c8493
   udp: true
-  sni: images.ctfassets.net
+  sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 香港|94|0|04
-  server: f01.fzvip1.com
-  port: 27120
-  type: trojan
-  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
 - client-fingerprint: chrome
-  name: 台湾|92|0|05
+  name: 台湾|90|0|04
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -78,13 +69,7 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: 越南|90|0.26|06
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.164
-  type: socks5
-  username: qT46DZLv
-- name: 台湾|90|0.13|07
+- name: 台湾|90|0.13|05
   client-fingerprint: chrome
   password: 0324fbc29561
   port: 443
@@ -93,46 +78,30 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 比利时|90|0|08
+- name: 台湾|83|0|06
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 美国|82|0|07
+  server: 137.175.6.35
+  port: 443
   type: vless
-  server: 82.152.192.65
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
+  uuid: d83ed898-35c6-4609-b818-2b96c26e253d
+  tls: true
   flow: xtls-rprx-vision
-  tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 台湾|87|0|09
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 2902c46c8493
-  udp: true
-  skip-cert-verify: true
-- name: 香港|85|0|10
-  type: anytls
-  server: ibsdsf.df6h451rh.xin
-  port: 443
-  password: 2902c46c8493
-  udp: true
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 比利时|80|0|11
-  type: vmess
-  server: 82.152.192.151
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: 757dc37bbfc27a79
+  servername: www.apple.com
   client-fingerprint: chrome
-- name: 台湾|76|2.88|12
+  network: tcp
+  udp: true
+- name: 台湾|76|2.88|08
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   port: 9444
   server: iikk.j7qe.47mb.a.rros.cc
@@ -141,14 +110,14 @@ proxies:
   type: trojan
   udp: true
 - cipher: aes-256-gcm
-  name: 以色列|76|0|13
+  name: 以色列|76|0|09
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.176.255.18
   type: ss
 - alterId: 0
   cipher: auto
-  name: 美国|74|0|14
+  name: 美国|74|0|10
   port: 1270
   server: 45.43.206.89
   servername: xmfhlpy.com
@@ -158,13 +127,13 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 美国|74|0|15
+  name: 美国|74|0|11
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.175.145.172
   type: ss
 - cipher: aes-256-gcm
-  name: 美国|74|0|16
+  name: 美国|74|0|12
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 76.9.109.9
@@ -172,7 +141,7 @@ proxies:
   udp: true
 - alterId: '0'
   cipher: auto
-  name: 美国|74|0|17
+  name: 美国|74|0|13
   network: tcp
   port: 1270
   server: 95.215.201.8
@@ -185,7 +154,7 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 美国|73|22.39|18
+  name: 美国|73|22.39|14
   network: tcp
   port: 11371
   server: 40.160.12.168
@@ -196,25 +165,15 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: 加拿大|73|22.2|19
-  network: tcp
-  port: 1270
-  server: 178.93.212.98
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 西班牙|73|7.84|20
+  name: 西班牙|73|7.84|15
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 93.177.115.81
   type: ss
 - alterId: 0
   cipher: auto
-  name: 法国|73|7.61|21
+  name: 法国|73|7.61|16
   port: 11371
   server: 91.134.35.39
   skip-cert-verify: true
@@ -225,7 +184,7 @@ proxies:
   servername: xmfhlpy.com
 - client-fingerprint: chrome
   encryption: none
-  name: 法国|73|7.43|22
+  name: 法国|73|7.43|17
   network: xhttp
   port: 32202
   reality-opts:
@@ -244,7 +203,7 @@ proxies:
   servername: www.amazon.com
 - alterId: '0'
   cipher: auto
-  name: 法国|73|7.04|23
+  name: 法国|73|7.04|18
   network: tcp
   port: 11371
   server: 91.134.35.19
@@ -255,7 +214,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 德国|73|0|24
+- name: 德国|73|0|19
   type: vless
   server: 151.242.31.187
   port: 52014
@@ -268,7 +227,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 美国|73|0|25
+- name: 美国|72|0|20
   type: vless
   server: 173.232.182.7
   port: 52014
@@ -281,7 +240,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 美国|72|64.03|26
+- name: 美国|72|64.03|21
   server: 68.67.199.204
   port: 11371
   type: vmess
@@ -291,56 +250,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 美国|72|35.94|27
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.186.43
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 美国|72|0|28
-  type: vmess
-  server: 45.43.192.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
 - cipher: aes-256-gcm
-  name: 西班牙|72|0|29
+  name: 西班牙|72|0|22
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.78.45
   type: ss
   udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 瑞典|71|4.41|30
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  server: 85.117.240.159
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  xudp: true
-  servername: 6d0d3ct.se5.h1clayd.shop
 - alterId: '0'
   cipher: auto
-  name: 荷兰|71|0|31
+  name: 荷兰|71|0|23
   network: tcp
   port: 1270
   server: 147.90.31.17
@@ -351,58 +270,34 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: 越南|70|2.91|32
-  type: socks5
-  server: 221.133.22.51
-  port: 62000
-  udp: true
-  username: KUs4xRXd
-  password: 480w0Yy4
-- cipher: aes-256-gcm
-  name: 美国|70|0|33
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.63
-  type: ss
-  udp: true
 
 proxy-groups:
   - name: Fast
     type: select
     proxies:
-      - 台湾|98|0.26|01
-      - 香港|97|0.52|02
-      - 香港|95|0|03
-      - 香港|94|0|04
-      - 台湾|92|0|05
-      - 越南|90|0.26|06
-      - 台湾|90|0.13|07
-      - 比利时|90|0|08
-      - 台湾|87|0|09
-      - 香港|85|0|10
-      - 比利时|80|0|11
-      - 台湾|76|2.88|12
-      - 以色列|76|0|13
-      - 美国|74|0|14
-      - 美国|74|0|15
-      - 美国|74|0|16
-      - 美国|74|0|17
-      - 美国|73|22.39|18
-      - 加拿大|73|22.2|19
-      - 西班牙|73|7.84|20
-      - 法国|73|7.61|21
-      - 法国|73|7.43|22
-      - 法国|73|7.04|23
-      - 德国|73|0|24
-      - 美国|73|0|25
-      - 美国|72|64.03|26
-      - 美国|72|35.94|27
-      - 美国|72|0|28
-      - 西班牙|72|0|29
-      - 瑞典|71|4.41|30
-      - 荷兰|71|0|31
-      - 越南|70|2.91|32
-      - 美国|70|0|33
+      - 台湾|95|0|01
+      - 香港|94|0.52|02
+      - 香港|94|0|03
+      - 台湾|90|0|04
+      - 台湾|90|0.13|05
+      - 台湾|83|0|06
+      - 美国|82|0|07
+      - 台湾|76|2.88|08
+      - 以色列|76|0|09
+      - 美国|74|0|10
+      - 美国|74|0|11
+      - 美国|74|0|12
+      - 美国|74|0|13
+      - 美国|73|22.39|14
+      - 西班牙|73|7.84|15
+      - 法国|73|7.61|16
+      - 法国|73|7.43|17
+      - 法国|73|7.04|18
+      - 德国|73|0|19
+      - 美国|72|0|20
+      - 美国|72|64.03|21
+      - 西班牙|72|0|22
+      - 荷兰|71|0|23
 
 rules:
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
