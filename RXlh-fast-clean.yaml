@@ -15,7 +15,18 @@ proxies:
   tls: true
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 美国|82|0|03
+- name: 香港|95|0|03
+  type: vless
+  server: 202.85.53.7
+  port: 48826
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  udp: true
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 202.85.53.7
+- name: 美国|82|0|04
   server: 137.175.6.36
   port: 443
   type: vless
@@ -29,7 +40,7 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 台湾|76|2.88|04
+- name: 台湾|76|2.88|05
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   port: 9444
   server: iikk.j7qe.47mb.a.rros.cc
@@ -38,14 +49,14 @@ proxies:
   type: trojan
   udp: true
 - cipher: aes-256-gcm
-  name: 美国v6|74|0|05
+  name: 美国v6|74|0|06
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.175.145.172
   type: ss
 - alterId: '0'
   cipher: auto
-  name: 美国|74|0|06
+  name: 美国|74|0|07
   network: tcp
   port: 1270
   server: 95.215.201.8
@@ -58,7 +69,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 美国|73|0|07
+  name: 美国|73|0|08
   port: 1270
   server: 45.43.206.89
   servername: xmfhlpy.com
@@ -68,14 +79,14 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 西班牙|73|7.84|08
+  name: 西班牙|73|7.84|09
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 93.177.115.81
   type: ss
 - client-fingerprint: chrome
   encryption: none
-  name: 法国v6|73|7.43|09
+  name: 法国v6|73|7.43|10
   network: xhttp
   port: 32202
   reality-opts:
@@ -93,14 +104,21 @@ proxies:
   xudp: true
   servername: www.amazon.com
 - cipher: aes-256-gcm
-  name: 西班牙|72|0|10
+  name: 西班牙|72|0|11
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.78.45
   type: ss
   udp: true
+- name: 美国|72|0|12
+  type: ss
+  server: 157.254.25.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - cipher: aes-256-gcm
-  name: 美国|71|0|11
+  name: 美国|71|0|13
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 76.9.109.9
@@ -108,7 +126,7 @@ proxies:
   udp: true
 - alterId: '0'
   cipher: auto
-  name: 美国v6|71|22.39|12
+  name: 美国v6|71|22.39|14
   network: tcp
   port: 11371
   server: 40.160.12.168
@@ -121,7 +139,7 @@ proxies:
   servername: xmfhlpy.com
 - alterId: '0'
   cipher: auto
-  name: 法国v6|71|7.04|13
+  name: 法国v6|71|7.04|15
   network: tcp
   port: 11371
   server: 91.134.35.19
@@ -132,7 +150,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
-- name: 美国|71|64.03|14
+- name: 美国|71|64.03|16
   server: 68.67.199.204
   port: 11371
   type: vmess
@@ -142,7 +160,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 德国|70|0|15
+- name: 德国|70|0|17
   type: vless
   server: 151.242.31.187
   port: 52014
@@ -155,3 +173,15 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 瑞典|70|0|18
+  type: vless
+  server: 109.66.98.61
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
