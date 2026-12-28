@@ -86,18 +86,26 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
+- name: 美国|77|0|06
+  type: hysteria2
+  server: cn2-1.biuioi.eu.org
+  port: 443
+  password: d5wo6l4OL1XFFKvuPsdgQ1RzA2y5Q3ogsgPtDGzshrU
+  sni: cn2-1.biuioi.eu.org
+  obfs: salamander
+  obfs-password: leFUknfESapoVBKprUHdvzumlf_E7KprhAFwOAsgnGI
 - alpn:
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: 捷克|76|0|06
+  name: 捷克|76|0|07
   port: 8443
   server: arubcheck2.footballfantasyforum.com
   servername: arubcheck2.footballfantasyforum.com
   tls: true
   type: vless
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-- name: 美国v6|75|0|07
+- name: 美国v6|75|0|08
   port: 443
   server: 162.217.114.50
   skip-cert-verify: true
@@ -106,7 +114,7 @@ proxies:
   udp: true
 - alterId: '0'
   cipher: auto
-  name: 美国|74|0|08
+  name: 美国|74|0|09
   network: tcp
   port: 1270
   server: 95.215.201.8
@@ -119,7 +127,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 美国|73|0|09
+  name: 美国|73|0|10
   port: 1270
   server: 45.43.206.89
   servername: xmfhlpy.com
@@ -129,14 +137,14 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 西班牙|73|7.84|10
+  name: 西班牙|73|7.84|11
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 93.177.115.81
   type: ss
 - client-fingerprint: chrome
   encryption: none
-  name: 法国v6|73|7.43|11
+  name: 法国v6|73|7.43|12
   network: xhttp
   port: 32202
   reality-opts:
@@ -155,7 +163,7 @@ proxies:
   servername: www.amazon.com
 - alterId: '0'
   cipher: auto
-  name: 美国v6|73|22.39|12
+  name: 美国v6|73|22.39|13
   network: tcp
   port: 11371
   server: 40.160.12.168
@@ -166,21 +174,64 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
   servername: xmfhlpy.com
+- name: 美国|73|0|14
+  type: vmess
+  server: ghus20.westmgreen.com
+  port: 443
+  uuid: 83e4e039-b9b3-4496-9d13-cb4a7771f43a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: ghus20.westmgreen.com
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: ghus20.westmgreen.com
+- name: 美国|73|0|15
+  type: vmess
+  server: ghus15.westmgreen.com
+  port: 443
+  uuid: 32694d0f-4858-4861-bb07-dc26655b269b
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: ghus15.westmgreen.com
+  network: ws
+  ws-opts:
+    path: /wes
+    headers:
+      Host: ghus15.westmgreen.com
+- name: 美国|73|0|16
+  type: vless
+  server: us-proxy.qpww.cn
+  port: 443
+  uuid: b1c2d3e4-f5a6-7b8c-9d0e-1f2a3b4c5d6e
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dhag4Zd4HT-GR5apUkGJy5jg7UizOsd4ksXqtJgt-B0
+    short-id: 331a219d
+  servername: www.microsoft.com
+  client-fingerprint: chrome
 - cipher: aes-256-gcm
-  name: 西班牙|72|0|13
+  name: 西班牙|72|0|17
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.78.45
   type: ss
   udp: true
-- name: 美国|72|0|14
+- name: 美国|72|0|18
   type: ss
   server: 157.254.25.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国|72|64.03|15
+- name: 美国|72|64.03|19
   server: 68.67.199.204
   port: 11371
   type: vmess
@@ -190,7 +241,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 新加坡|72|0|16
+- name: 新加坡|72|0|20
   port: 443
   server: 194.233.73.140
   skip-cert-verify: true
@@ -198,13 +249,13 @@ proxies:
   type: http
   udp: true
 - cipher: aes-256-gcm
-  name: 美国|71|0|17
+  name: 美国|71|0|21
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 76.9.109.9
   type: ss
   udp: true
-- name: 德国|70|0|18
+- name: 德国|70|0|22
   type: vless
   server: 151.242.31.187
   port: 52014
@@ -217,7 +268,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 德国v6|70|0|19
+- name: 德国v6|70|0|23
   port: 443
   server: 159.69.94.125
   skip-cert-verify: true
@@ -235,20 +286,24 @@ proxy-groups:
       - 香港|95|0|03
       - 台湾|90|2.88|04
       - 香港|85|0|05
-      - 捷克|76|0|06
-      - 美国v6|75|0|07
-      - 美国|74|0|08
-      - 美国|73|0|09
-      - 西班牙|73|7.84|10
-      - 法国v6|73|7.43|11
-      - 美国v6|73|22.39|12
-      - 西班牙|72|0|13
-      - 美国|72|0|14
-      - 美国|72|64.03|15
-      - 新加坡|72|0|16
-      - 美国|71|0|17
-      - 德国|70|0|18
-      - 德国v6|70|0|19
+      - 美国|77|0|06
+      - 捷克|76|0|07
+      - 美国v6|75|0|08
+      - 美国|74|0|09
+      - 美国|73|0|10
+      - 西班牙|73|7.84|11
+      - 法国v6|73|7.43|12
+      - 美国v6|73|22.39|13
+      - 美国|73|0|14
+      - 美国|73|0|15
+      - 美国|73|0|16
+      - 西班牙|72|0|17
+      - 美国|72|0|18
+      - 美国|72|64.03|19
+      - 新加坡|72|0|20
+      - 美国|71|0|21
+      - 德国|70|0|22
+      - 德国v6|70|0|23
 
 rules:
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
