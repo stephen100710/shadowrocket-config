@@ -1,3 +1,6 @@
+# RXlh-fast-clean.yaml - 干净节点订阅
+# 2026-12-30 每日三源检查自动合并：三源新节点测 464 个、老节点测 25 个，70 分以上合并去重后 21 个
+# 名字格式 地区|分数|速度|编号，分数为当日 CleanIP 评分（IPv6 出口标 v6），新节点速度 0
 proxies:
 - name: 法国v6|95|0|01
   port: 443
@@ -6,16 +9,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 台湾|95|0|02
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 香港|95|0|03
+- name: 香港|95|0|02
   type: vless
   server: 202.85.53.7
   port: 48826
@@ -26,7 +20,7 @@ proxies:
     path: /?ed=2560
     headers:
       Host: 202.85.53.7
-- name: 台湾|90|2.88|04
+- name: 台湾|90|2.88|03
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   port: 9444
   server: iikk.j7qe.47mb.a.rros.cc
@@ -38,59 +32,46 @@ proxies:
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: 捷克|78|0|05
+  name: 捷克|78|0|04
   port: 8443
   server: arubcheck2.footballfantasyforum.com
   servername: arubcheck2.footballfantasyforum.com
   tls: true
   type: vless
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-- name: 日本|76|0|06
+- name: 日本|76|0|05
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: jpgmo101-cdn-route.couldflare-cdn.com
   tls: true
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 美国v6|75|0|07
+- name: 美国v6|75|0|06
   port: 443
   server: 162.217.114.50
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 德国v6|75|0|08
-  server: zhenti.zalize.com
-  port: 443
+- name: 德国v6|75|0|07
+  server: grs3.camellora1.ir
+  port: 80
   type: vless
-  uuid: 97ff65fa-ce80-42ed-b546-1514829c4ce1
-  tls: true
-  encryption: mlkem768x25519plus.native.0rtt.L5jXw-7wN-AfP8yL2ZAcXrjC-ExaHJuPnOB6Q2p6BTg
-  servername: ded1.ircdn.lat
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /30262/api
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  tls: false
+  encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /api/v1/stream
     headers:
-      Host: ded1.ircdn.lat
-    v2ray-http-upgrade: true
+      Host:
+      - tgju.org
   udp: true
 - alterId: '0'
   cipher: auto
-  name: 美国|74|0|09
-  network: tcp
-  port: 1270
-  server: 95.215.201.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 美国v6|73|22.39|10
+  name: 美国v6|73|22.39|08
   network: tcp
   port: 11371
   server: 40.160.12.168
@@ -103,7 +84,7 @@ proxies:
   servername: xmfhlpy.com
 - client-fingerprint: chrome
   encryption: none
-  name: 法国v6|73|7.43|11
+  name: 法国v6|73|7.43|09
   network: xhttp
   port: 32202
   reality-opts:
@@ -120,9 +101,15 @@ proxies:
     path: /G3EEoH63
   xudp: true
   servername: www.amazon.com
+- cipher: aes-256-gcm
+  name: 西班牙|73|0|10
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.18
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 美国|73|0|12
+  name: 美国|73|0|11
   port: 1270
   server: 45.43.206.89
   servername: xmfhlpy.com
@@ -131,40 +118,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 美国|73|0|13
-  type: vless
-  server: us-proxy.qpww.cn
-  port: 443
-  uuid: b1c2d3e4-f5a6-7b8c-9d0e-1f2a3b4c5d6e
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: dhag4Zd4HT-GR5apUkGJy5jg7UizOsd4ksXqtJgt-B0
-    short-id: 331a219d
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-- name: 美国|73|0|14
-  server: 108.165.184.137
-  port: 443
-  type: vless
-  uuid: 8e8aed49-cd8c-4673-9673-28f274a1f861
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
-    short-id: a1b2c3d4e5f6
-  servername: usa.bunakov.site
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- cipher: aes-256-gcm
-  name: 西班牙|73|0|15
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 93.177.115.18
-  type: ss
-- name: 加拿大v6|73|0|16
+- name: 加拿大v6|73|0|12
   type: hysteria2
   server: 66.70.179.198
   port: 8444
@@ -173,52 +127,41 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: KCxd7iT2uwrrWvLM
-- name: 法国v6|73|0|17
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0289
-  tls: true
-  flow: xtls-rprx-vision
-  servername: prem.pythoncdn.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - cipher: aes-256-gcm
-  name: 西班牙|72|0|18
+  name: 西班牙|72|0|13
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.78.45
   type: ss
   udp: true
-- name: 美国|72|0|19
+- name: 美国|72|0|14
   type: ss
   server: 157.254.25.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 新加坡|72|0|20
+- name: 新加坡|72|0|15
   port: 443
   server: 194.233.73.140
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 美国v6|72|0|21
-  server: 182.16.69.42
-  port: 10001
-  type: vless
-  uuid: d7dbf340-7cba-4aad-9217-ab6d59e402b2
-  tls: true
-  reality-opts:
-    public-key: 6g5xTkAmPAL2tbii1ZP4b5b5oLEjkmMUtKauuanv614
-    short-id: 7ec8a63ec7d2138d
-  servername: cloudflare.com
-  client-fingerprint: firefox
+- alterId: '0'
+  cipher: auto
+  name: 美国|71|0|16
   network: tcp
+  port: 1270
+  server: 95.215.201.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
   udp: true
-- name: 荷兰|71|0|22
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: 荷兰|71|0|17
   server: 185.181.165.241
   port: 443
   type: vless
@@ -232,7 +175,7 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 芬兰|71|0|23
+- name: 芬兰|71|0|18
   server: r9.pythonmakemigreat.wiki
   port: 8443
   type: vless
@@ -249,7 +192,39 @@ proxies:
     mode: packet-up
     x-padding-bytes: 100-500
   udp: true
-- name: 德国|70|0|24
+- name: 法国|71|0|19
+  server: 193.148.253.228
+  port: 443
+  type: vless
+  uuid: 276cd6d9-d314-48b4-9834-eefb0b7b585f
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: mama2a.baklajann.ru
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: mama2a.baklajann.ru
+    mode: auto
+    sc-max-each-post-bytes: 524288
+  udp: true
+- name: 德国|71|0|20
+  server: banana.waldron.ir
+  port: 8080
+  type: vless
+  uuid: 357b8e71-d117-47f0-8ce6-c40b0d82fa1f
+  tls: false
+  encryption: mlkem768x25519plus.native.0rtt.q-9JU5G8qZ3ANz0caeDgtuK5vcIIeUGkTO3oz6XwG0E
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: Gt646Apxada0ZDI6C.zelmiko.ir
+    v2ray-http-upgrade: true
+  udp: true
+- name: 德国|70|0|21
   type: vless
   server: 151.242.31.187
   port: 52014
@@ -262,11 +237,3 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 德国v6|70|0|25
-  port: 443
-  server: 159.69.94.125
-  skip-cert-verify: true
-  sni: 159.69.94.125
-  tls: true
-  type: http
-  udp: true
