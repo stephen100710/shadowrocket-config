@@ -37,14 +37,22 @@ dns:
       - 240.0.0.0/4
 
 proxies:
-- name: 法国v6|95|0|01
+- name: 台湾|95|2.88|01
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  port: 9444
+  server: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
+  sni: iikk.j7qe.47mb.a.rros.cc
+  type: trojan
+  udp: true
+- name: 法国v6|95|0|02
   port: 443
   server: 82.66.235.221
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 香港|95|0|02
+- name: 香港|95|0|03
   type: vless
   server: 202.85.53.7
   port: 48826
@@ -55,40 +63,14 @@ proxies:
     path: /?ed=2560
     headers:
       Host: 202.85.53.7
-- name: 台湾|90|2.88|03
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  port: 9444
-  server: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
-  sni: iikk.j7qe.47mb.a.rros.cc
-  type: trojan
-  udp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 捷克|78|0|04
-  port: 8443
-  server: arubcheck2.footballfantasyforum.com
-  servername: arubcheck2.footballfantasyforum.com
-  tls: true
-  type: vless
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-- name: 日本|76|0|05
+- name: 日本|76|0|04
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: jpgmo101-cdn-route.couldflare-cdn.com
   tls: true
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 美国v6|75|0|06
-  port: 443
-  server: 162.217.114.50
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 德国v6|75|0|07
+- name: 德国v6|75|0|05
   server: grs3.camellora1.ir
   port: 80
   type: vless
@@ -106,7 +88,7 @@ proxies:
   udp: true
 - alterId: '0'
   cipher: auto
-  name: 美国v6|73|22.39|08
+  name: 美国v6|73|22.39|06
   network: tcp
   port: 11371
   server: 40.160.12.168
@@ -119,7 +101,7 @@ proxies:
   servername: xmfhlpy.com
 - client-fingerprint: chrome
   encryption: none
-  name: 法国v6|73|7.43|09
+  name: 法国v6|73|7.43|07
   network: xhttp
   port: 32202
   reality-opts:
@@ -136,81 +118,7 @@ proxies:
     path: /G3EEoH63
   xudp: true
   servername: www.amazon.com
-- cipher: aes-256-gcm
-  name: 西班牙|73|0|10
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 93.177.115.18
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 美国|73|0|11
-  port: 1270
-  server: 45.43.206.89
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 加拿大v6|73|0|12
-  type: hysteria2
-  server: 66.70.179.198
-  port: 8444
-  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: KCxd7iT2uwrrWvLM
-- cipher: aes-256-gcm
-  name: 西班牙|72|0|13
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.78.45
-  type: ss
-  udp: true
-- name: 美国|72|0|14
-  type: ss
-  server: 157.254.25.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 新加坡|72|0|15
-  port: 443
-  server: 194.233.73.140
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alterId: '0'
-  cipher: auto
-  name: 美国|71|0|16
-  network: tcp
-  port: 1270
-  server: 95.215.201.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: 荷兰|71|0|17
-  server: 185.181.165.241
-  port: 443
-  type: vless
-  uuid: c25d0d61-e7e1-4ff5-a93e-ec4096bb190a
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 8MdrTKtthdvEjsSBAQ1HdLvGbDk6UMEQGHUx-cU6GW4
-    short-id: ba641dc5b89780c3
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 芬兰|71|0|18
+- name: 芬兰|73|0|08
   server: r9.pythonmakemigreat.wiki
   port: 8443
   type: vless
@@ -227,39 +135,72 @@ proxies:
     mode: packet-up
     x-padding-bytes: 100-500
   udp: true
-- name: 法国|71|0|19
-  server: 193.148.253.228
+- name: 美国v6|73|0|09
   port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 法国|73|0|10
+  server: drdrqex.omegagr.online
+  port: 8443
   type: vless
-  uuid: 276cd6d9-d314-48b4-9834-eefb0b7b585f
+  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
   tls: true
   alpn:
   - h2
-  - http/1.1
-  servername: mama2a.baklajann.ru
+  servername: drdrqex.omegagr.online
   client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /
-    host: mama2a.baklajann.ru
-    mode: auto
-    sc-max-each-post-bytes: 524288
+    path: /orbit/23eeb53b95f6d87647c427f667c60530
+    host: drdrqex.omegagr.online
+    mode: stream-up
   udp: true
-- name: 德国|71|0|20
-  server: banana.waldron.ir
-  port: 8080
+- name: 美国v6|73|0|11
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 美国|72|0|12
+  type: ss
+  server: 157.254.25.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 荷兰|71|0|13
+  server: 185.181.165.241
+  port: 443
   type: vless
-  uuid: 357b8e71-d117-47f0-8ce6-c40b0d82fa1f
-  tls: false
-  encryption: mlkem768x25519plus.native.0rtt.q-9JU5G8qZ3ANz0caeDgtuK5vcIIeUGkTO3oz6XwG0E
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: Gt646Apxada0ZDI6C.zelmiko.ir
-    v2ray-http-upgrade: true
+  uuid: c25d0d61-e7e1-4ff5-a93e-ec4096bb190a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 8MdrTKtthdvEjsSBAQ1HdLvGbDk6UMEQGHUx-cU6GW4
+    short-id: ba641dc5b89780c3
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  network: tcp
   udp: true
-- name: 德国|70|0|21
+- alterId: '0'
+  cipher: auto
+  name: 美国|71|0|14
+  network: tcp
+  port: 1270
+  server: 95.215.201.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: 德国|70|0|15
   type: vless
   server: 151.242.31.187
   port: 52014
@@ -277,27 +218,21 @@ proxy-groups:
   - name: Fast
     type: select
     proxies:
-      - 法国v6|95|0|01
-      - 香港|95|0|02
-      - 台湾|90|2.88|03
-      - 捷克|78|0|04
-      - 日本|76|0|05
-      - 美国v6|75|0|06
-      - 德国v6|75|0|07
-      - 美国v6|73|22.39|08
-      - 法国v6|73|7.43|09
-      - 西班牙|73|0|10
-      - 美国|73|0|11
-      - 加拿大v6|73|0|12
-      - 西班牙|72|0|13
-      - 美国|72|0|14
-      - 新加坡|72|0|15
-      - 美国|71|0|16
-      - 荷兰|71|0|17
-      - 芬兰|71|0|18
-      - 法国|71|0|19
-      - 德国|71|0|20
-      - 德国|70|0|21
+      - 台湾|95|2.88|01
+      - 法国v6|95|0|02
+      - 香港|95|0|03
+      - 日本|76|0|04
+      - 德国v6|75|0|05
+      - 美国v6|73|22.39|06
+      - 法国v6|73|7.43|07
+      - 芬兰|73|0|08
+      - 美国v6|73|0|09
+      - 法国|73|0|10
+      - 美国v6|73|0|11
+      - 美国|72|0|12
+      - 荷兰|71|0|13
+      - 美国|71|0|14
+      - 德国|70|0|15
 
 rules:
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
