@@ -14,7 +14,29 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 香港|95|0|03
+- name: 新加坡|95|0|03
+  type: ss
+  server: 203.13.69.57
+  port: 8443
+  cipher: 2022-blake3-aes-128-gcm
+  password: weQth6GlWiM2xSPAtbqXzA==
+  udp: true
+- name: 香港|94|0|04
+  type: ss
+  server: 202.81.230.109
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: O4YwsBZpivojUY8c
+  udp: true
+- name: 日本|90|0|05
+  type: hysteria2
+  server: 13.159.19.63
+  port: 49307
+  password: q2gz76wp7x967wzh
+  sni: 3x-iu.huanghaha.ccwu.cc
+  obfs: salamander
+  obfs-password: 9mckbgfr60oe8ff5
+- name: 香港|88|0|06
   type: vless
   server: 202.85.53.7
   port: 48826
@@ -28,7 +50,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 越南|82|0|04
+  name: 越南|82|0|07
   network: tcp
   port: 443
   reality-opts:
@@ -42,14 +64,157 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: www.ubuntu.com
-- name: 日本|76|0|05
+- name: 香港|79|0|08
+  type: ss
+  server: 8.138.8.97
+  port: 443
+  cipher: 2022-blake3-aes-128-gcm
+  password: +H4crhFNvNrUlu03F+giEA==:nK2r8fJlheJu6SbXLRxznw==
+  udp: true
+- name: 美国|78|0|09
+  type: ss
+  server: 192.220.75.91
+  port: 23444
+  cipher: 2022-blake3-aes-256-gcm
+  password: +hhK4JEzVc6+fbWxtAy8b6nkdKDeIrHDjMcgwoO6mZw=
+  udp: true
+- name: 美国|78|0|10
+  type: ss
+  server: 216.36.111.121
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: tQGA5RwJU3pc2WK3
+  udp: true
+- name: 美国|78|0|11
+  type: ss
+  server: 192.204.39.211
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: WmNmbwg6TD78kxlq
+  udp: true
+- name: 美国|78|0|12
+  type: ss
+  server: 216.36.107.235
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: elDj2e2gD0gVQ5oM
+  udp: true
+- name: 美国|78|0|13
+  type: ss
+  server: 216.167.25.48
+  port: 2096
+  cipher: 2022-blake3-aes-256-gcm
+  password: rQ6ursiJYBK24dKrxfDIR6fkr2wcytkIUvJVJWiSpkw=
+  udp: true
+- name: 美国|78|0|14
+  type: vless
+  server: 216.36.104.172
+  port: 443
+  uuid: a28bb68e-eb8b-41b1-b6c8-5deaf2990752
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: PNSruSTZOrwZuhZY_ZWqT4sZLa_21a7liLtXD3yd1i4
+    short-id: a5a42e66edf5db1f
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 美国|78|0|15
+  type: hysteria2
+  server: 198.104.121.78
+  port: 8443
+  password: piFY4aTsACl4mfze
+  sni: us.bubulf.xyz
+- name: 美国|78|0|16
+  type: trojan
+  server: 216.167.38.175
+  port: 443
+  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
+  udp: true
+  sni: 216-167-38-175.sslip.io
+  alpn:
+  - http/1.1
+- name: 美国|78|0|17
+  type: vless
+  server: 158.101.28.101
+  port: 443
+  uuid: 994d73ed-b176-4b91-b9f1-576e6dd0576d
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: BLT_Es0zAAnPwjQhFJPvAKB0hkM9UTqRZ_VEAJ0cEis
+    short-id: 22d20fc56aa40064
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+- name: 美国|78|0|18
+  type: ss
+  server: 216.167.19.72
+  port: 2053
+  cipher: 2022-blake3-aes-128-gcm
+  password: S2XBOX+y9u4mppJp5CHGkw==
+  udp: true
+- name: 美国|78|0|19
+  type: vless
+  server: 216.167.91.169
+  port: 443
+  uuid: 31c94baf-cd77-41e0-b170-f1de6ae3d15c
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: BwbIjnL51uMHllelEScL3Z3ElRhF9p5y-yD61OQ-lVU
+    short-id: d6cd640b1c990d5a
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+- name: 美国|78|0|20
+  type: hysteria2
+  server: yukari.leeinx.com
+  port: 443
+  password: wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-
+  sni: yukari.leeinx.com
+  obfs: salamander
+  obfs-password: BD3BPJD7nH9xwVpq5flKpxK7p2q_7s1g2RPdCUH3b6B5NAcvmR8Hl-EjReSGD3hC
+- name: 美国|78|0|21
+  type: vless
+  server: 198.104.102.238
+  port: 8443
+  uuid: a4872779-b5f4-45bf-abf7-3fc9aa8c6aee
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: BrCeQcX1J-38EEgr-MIpRy9--GAWMwLbX6ipGirvQXA
+    short-id: daa478528df9af02
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+- name: 美国|77|0|22
+  type: vless
+  server: 163.192.30.5
+  port: 443
+  uuid: e3e201f8-2bf7-4745-959a-878eb7257f82
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Ga1gBlGokjDChhRbQnsw2giT-dgdbZTf2VHEna1S5GY
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 日本|76|0|23
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: jpgmo101-cdn-route.couldflare-cdn.com
   tls: true
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 德国v6|75|0|06
+- name: 美国|76|0|24
+  type: ss
+  server: 137.175.71.203
+  port: 8443
+  cipher: aes-256-gcm
+  password: 7eJB00qC6hgdXKBTPstfzA
+  udp: true
+- name: 德国v6|75|0|25
   server: grs3.camellora1.ir
   port: 80
   type: vless
@@ -65,199 +230,11 @@ proxies:
       Host:
       - tgju.org
   udp: true
-- alterId: '0'
-  cipher: auto
-  name: 美国v6|73|22.39|07
-  network: tcp
-  port: 11371
-  server: 40.160.12.168
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  servername: xmfhlpy.com
-- client-fingerprint: chrome
-  encryption: none
-  name: 法国v6|73|7.43|08
-  network: xhttp
-  port: 32202
-  reality-opts:
-    public-key: bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc
-    short-id: f57d8f26
-  server: 62.210.24.143
-  tls: true
-  type: vless
-  udp: true
-  uuid: 28148be2-61a7-4f36-8adb-030cc9f82bd0
-  xhttp-opts:
-    host: www.amazon.com
-    mode: auto
-    path: /G3EEoH63
-  xudp: true
-  servername: www.amazon.com
-- name: 芬兰|73|0|09
-  server: r9.pythonmakemigreat.wiki
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  tls: true
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-  servername: stream.study.golangwikito.cfd
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: stream.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  udp: true
-- name: 美国v6|73|0|10
+- name: 爱尔兰v6|75|0|26
+  type: hysteria2
+  server: ireland.ai133.dpdns.org
   port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 法国|73|0|11
-  server: drdrqex.omegagr.online
-  port: 8443
-  type: vless
-  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
-  tls: true
-  alpn:
-  - h2
-  servername: drdrqex.omegagr.online
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /orbit/23eeb53b95f6d87647c427f667c60530
-    host: drdrqex.omegagr.online
-    mode: stream-up
-  udp: true
-- name: 美国v6|73|0|12
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 美国|72|0|13
-  type: ss
-  server: 157.254.25.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 美国|72|0|14
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8Z0uSEL6CB7SD8HA6wcWo5g5aFugYwaeO2E8uDA4mGU
-    short-id: 1f0edd3675488f96
-  server: 38.180.90.30
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2f54800-2f9d-47e8-b358-823db05b6fb4
-  xudp: true
-  packet-encoding: xudp
-  servername: www.ubuntu.com
-- name: 荷兰|71|0|15
-  server: 185.181.165.241
-  port: 443
-  type: vless
-  uuid: c25d0d61-e7e1-4ff5-a93e-ec4096bb190a
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 8MdrTKtthdvEjsSBAQ1HdLvGbDk6UMEQGHUx-cU6GW4
-    short-id: ba641dc5b89780c3
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- alterId: '0'
-  cipher: auto
-  name: 美国|71|0|16
-  network: tcp
-  port: 1270
-  server: 95.215.201.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- cipher: aes-256-gcm
-  name: 西班牙|71|0|17
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 93.177.115.90
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 美国|71|0|18
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.63
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 美国v6|71|0|19
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 140.150.199.34
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 新加坡v6|71|0|20
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: nR5wnQRneBv-NV-NlHhbpbHFdn6JMMQvRXHJLoHk0DE
-    short-id: d073dd2e8fded097
-  server: 46.250.231.137
-  tls: true
-  type: vless
-  udp: true
-  uuid: 34e9c1d1-46ff-4561-bb56-4eafa8d3f195
-  xudp: true
-  packet-encoding: xudp
-  servername: www.ubuntu.com
-- name: 德国|70|0|21
-  type: vless
-  server: 151.242.31.187
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- alterId: '0'
-  cipher: auto
-  name: 美国|70|0|22
-  network: tcp
-  port: 1270
-  server: 173.232.201.35
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
+  password: ireland01.051d1127
+  sni: ireland.ai133.dpdns.org
+  obfs: salamander
+  obfs-password: 8b57153c524f119831a3922e1863c231
