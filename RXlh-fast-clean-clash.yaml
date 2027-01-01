@@ -59,22 +59,14 @@ proxies:
   cipher: 2022-blake3-aes-128-gcm
   password: weQth6GlWiM2xSPAtbqXzA==
   udp: true
-- name: 香港|94|0|04
+- name: 香港v6|94|0|04
   type: ss
   server: 202.81.230.109
   port: 8388
   cipher: chacha20-ietf-poly1305
   password: O4YwsBZpivojUY8c
   udp: true
-- name: 日本|90|0|05
-  type: hysteria2
-  server: 13.159.19.63
-  port: 49307
-  password: q2gz76wp7x967wzh
-  sni: 3x-iu.huanghaha.ccwu.cc
-  obfs: salamander
-  obfs-password: 9mckbgfr60oe8ff5
-- name: 香港|88|0|06
+- name: 香港|88|0|05
   type: vless
   server: 202.85.53.7
   port: 48826
@@ -88,7 +80,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 越南|82|0|07
+  name: 越南|82|0|06
   network: tcp
   port: 443
   reality-opts:
@@ -102,77 +94,21 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: www.ubuntu.com
-- name: 香港|79|0|08
-  type: ss
-  server: 8.138.8.97
-  port: 443
-  cipher: 2022-blake3-aes-128-gcm
-  password: +H4crhFNvNrUlu03F+giEA==:nK2r8fJlheJu6SbXLRxznw==
-  udp: true
-- name: 美国|78|0|09
+- name: 美国|78|0|07
   type: ss
   server: 192.220.75.91
   port: 23444
   cipher: 2022-blake3-aes-256-gcm
   password: +hhK4JEzVc6+fbWxtAy8b6nkdKDeIrHDjMcgwoO6mZw=
   udp: true
-- name: 美国|78|0|10
-  type: ss
-  server: 216.36.111.121
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: tQGA5RwJU3pc2WK3
-  udp: true
-- name: 美国|78|0|11
-  type: ss
-  server: 192.204.39.211
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: WmNmbwg6TD78kxlq
-  udp: true
-- name: 美国|78|0|12
-  type: ss
-  server: 216.36.107.235
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: elDj2e2gD0gVQ5oM
-  udp: true
-- name: 美国|78|0|13
+- name: 美国|78|0|08
   type: ss
   server: 216.167.25.48
   port: 2096
   cipher: 2022-blake3-aes-256-gcm
   password: rQ6ursiJYBK24dKrxfDIR6fkr2wcytkIUvJVJWiSpkw=
   udp: true
-- name: 美国|78|0|14
-  type: vless
-  server: 216.36.104.172
-  port: 443
-  uuid: a28bb68e-eb8b-41b1-b6c8-5deaf2990752
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PNSruSTZOrwZuhZY_ZWqT4sZLa_21a7liLtXD3yd1i4
-    short-id: a5a42e66edf5db1f
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 美国|78|0|15
-  type: hysteria2
-  server: 198.104.121.78
-  port: 8443
-  password: piFY4aTsACl4mfze
-  sni: us.bubulf.xyz
-- name: 美国|78|0|16
-  type: trojan
-  server: 216.167.38.175
-  port: 443
-  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
-  udp: true
-  sni: 216-167-38-175.sslip.io
-  alpn:
-  - http/1.1
-- name: 美国|78|0|17
+- name: 美国|78|0|09
   type: vless
   server: 158.101.28.101
   port: 443
@@ -185,14 +121,34 @@ proxies:
     short-id: 22d20fc56aa40064
   servername: www.microsoft.com
   client-fingerprint: chrome
-- name: 美国|78|0|18
+- name: 美国|78|0|10
+  type: ss
+  server: 216.36.111.121
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: tQGA5RwJU3pc2WK3
+  udp: true
+- name: 美国|78|0|11
   type: ss
   server: 216.167.19.72
   port: 2053
   cipher: 2022-blake3-aes-128-gcm
   password: S2XBOX+y9u4mppJp5CHGkw==
   udp: true
-- name: 美国|78|0|19
+- name: 美国|78|0|12
+  type: ss
+  server: 192.204.39.211
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: WmNmbwg6TD78kxlq
+  udp: true
+- name: 美国|78|0|13
+  type: hysteria2
+  server: 198.104.121.78
+  port: 8443
+  password: piFY4aTsACl4mfze
+  sni: us.bubulf.xyz
+- name: 美国|78|0|14
   type: vless
   server: 216.167.91.169
   port: 443
@@ -205,28 +161,16 @@ proxies:
     short-id: d6cd640b1c990d5a
   servername: www.microsoft.com
   client-fingerprint: chrome
-- name: 美国|78|0|20
-  type: hysteria2
-  server: yukari.leeinx.com
+- name: 美国|78|0|15
+  type: trojan
+  server: 216.167.38.175
   port: 443
-  password: wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-
-  sni: yukari.leeinx.com
-  obfs: salamander
-  obfs-password: BD3BPJD7nH9xwVpq5flKpxK7p2q_7s1g2RPdCUH3b6B5NAcvmR8Hl-EjReSGD3hC
-- name: 美国|78|0|21
-  type: vless
-  server: 198.104.102.238
-  port: 8443
-  uuid: a4872779-b5f4-45bf-abf7-3fc9aa8c6aee
+  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
   udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: BrCeQcX1J-38EEgr-MIpRy9--GAWMwLbX6ipGirvQXA
-    short-id: daa478528df9af02
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-- name: 美国|77|0|22
+  sni: 216-167-38-175.sslip.io
+  alpn:
+  - http/1.1
+- name: 美国|77|0|16
   type: vless
   server: 163.192.30.5
   port: 443
@@ -238,21 +182,14 @@ proxies:
     public-key: Ga1gBlGokjDChhRbQnsw2giT-dgdbZTf2VHEna1S5GY
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 日本|76|0|23
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 443
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 美国|76|0|24
+- name: 美国|76|0|17
   type: ss
   server: 137.175.71.203
   port: 8443
   cipher: aes-256-gcm
   password: 7eJB00qC6hgdXKBTPstfzA
   udp: true
-- name: 德国v6|75|0|25
+- name: 德国v6|75|0|18
   server: grs3.camellora1.ir
   port: 80
   type: vless
@@ -268,14 +205,102 @@ proxies:
       Host:
       - tgju.org
   udp: true
-- name: 爱尔兰v6|75|0|26
-  type: hysteria2
-  server: ireland.ai133.dpdns.org
+- name: 美国v6|75|0|19
   port: 443
-  password: ireland01.051d1127
-  sni: ireland.ai133.dpdns.org
+  server: 162.217.114.50
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 美国|73|0|20
+  server: 198.44.19.125
+  port: 8444
+  type: hysteria2
+  password: 9180a5d0c6d210deafd3
+  auth: 9180a5d0c6d210deafd3
+  sni: 198-44-19-125.sslip.io
+  skip-cert-verify: true
   obfs: salamander
-  obfs-password: 8b57153c524f119831a3922e1863c231
+  obfs-password: f8ceea3b22c936043d4e
+- name: 美国|73|0|21
+  server: 38.246.235.82
+  port: 2053
+  type: vless
+  uuid: 8e034402-8c46-486f-97fd-51d90b1e1fdd
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: W43MrIotT8mjxafOuCParPf_eScQl4yBhHLo7eYhFVE
+    short-id: f8296be629de3832
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- cipher: aes-256-gcm
+  name: 西班牙|73|0|22
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.99
+  type: ss
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: 法国|73|0|23
+  network: xhttp
+  port: 8443
+  server: drdrqex.omegagr.online
+  servername: drdrqex.omegagr.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+  xhttp-opts:
+    host: drdrqex.omegagr.online
+    mode: stream-up
+    path: /orbit/23eeb53b95f6d87647c427f667c60530
+- name: 香港|72|0|24
+  server: 39.109.101.59
+  port: 8443
+  type: vless
+  uuid: 938463b7-7a71-4d2a-872b-9db71009f440
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: gHy2BRFzbZlrW8568goKqlCQ-YpsG64iJuGMP_wtVTg
+    short-id: b23efa60
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 美国|72|0|25
+  server: 91.110.234.25
+  port: 8443
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: bKIHb0CgTGgMgRsBOqI02w==
+  udp: true
+- name: 法国v6|71|0|26
+  password: 0720c874-35e8-11ef-aa88-f23c913c8d2b
+  port: 443
+  server: 12587198-tcxds0-tdq4vj-1l0qa.fr.oshuawei.com
+  tls: true
+  type: http
+  udp: true
+  username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
+- name: 德国v6|71|0|27
+  server: openai.com
+  port: 2083
+  type: vless
+  uuid: 2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5
+  tls: true
+  servername: mizan.testupload.ir
+  client-fingerprint: unsafe
+  network: ws
+  ws-opts:
+    path: /ghortangooleh
+    headers:
+      Host: mizan.testupload.ir
+  udp: true
 
 proxy-groups:
   - name: Fast
@@ -284,11 +309,11 @@ proxy-groups:
       - 台湾|95|2.88|01
       - 法国v6|95|0|02
       - 新加坡|95|0|03
-      - 香港|94|0|04
-      - 日本|90|0|05
-      - 香港|88|0|06
-      - 越南|82|0|07
-      - 香港|79|0|08
+      - 香港v6|94|0|04
+      - 香港|88|0|05
+      - 越南|82|0|06
+      - 美国|78|0|07
+      - 美国|78|0|08
       - 美国|78|0|09
       - 美国|78|0|10
       - 美国|78|0|11
@@ -296,17 +321,18 @@ proxy-groups:
       - 美国|78|0|13
       - 美国|78|0|14
       - 美国|78|0|15
-      - 美国|78|0|16
-      - 美国|78|0|17
-      - 美国|78|0|18
-      - 美国|78|0|19
-      - 美国|78|0|20
-      - 美国|78|0|21
-      - 美国|77|0|22
-      - 日本|76|0|23
-      - 美国|76|0|24
-      - 德国v6|75|0|25
-      - 爱尔兰v6|75|0|26
+      - 美国|77|0|16
+      - 美国|76|0|17
+      - 德国v6|75|0|18
+      - 美国v6|75|0|19
+      - 美国|73|0|20
+      - 美国|73|0|21
+      - 西班牙|73|0|22
+      - 法国|73|0|23
+      - 香港|72|0|24
+      - 美国|72|0|25
+      - 法国v6|71|0|26
+      - 德国v6|71|0|27
 
 rules:
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
